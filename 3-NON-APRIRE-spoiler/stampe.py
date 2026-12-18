@@ -84,6 +84,15 @@ h1 { font-family: Georgia, serif; margin: 0 0 3mm; }
 .burn { width: 150mm; padding: 14mm 16mm 16mm; background: radial-gradient(ellipse at 50% 45%, #f4ead2 0%, #eadbb5 55%, #b98a4a 78%, #4a2a10 92%, #120800 100%);
   clip-path: polygon(3% 12%, 10% 4%, 22% 8%, 31% 1%, 44% 6%, 57% 2%, 66% 9%, 79% 3%, 93% 10%, 98% 24%, 95% 38%, 99% 52%, 94% 66%, 97% 81%, 88% 93%, 74% 97%, 61% 92%, 48% 99%, 33% 94%, 20% 98%, 9% 90%, 2% 76%, 5% 60%, 1% 45%, 4% 30%);
   font-family: "Bradley Hand ITC", cursive; color: #13803a; font-size: 15pt; font-weight: 700; line-height: 1.45; }
+.fridge { zoom: 1.22; position: relative; width: 150mm; height: 112.5mm; margin: 0 auto; overflow: hidden; border-radius: 2mm; }
+.fridge img, .burnphoto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fridge .pt { position: absolute; left: 42.5mm; top: 27mm; width: 67mm; height: 64mm; display: flex; flex-direction: column; justify-content: center;
+  font-family: "Bradley Hand ITC", "Segoe Print", cursive; color: #0f7a33; font-size: 19pt; line-height: 1.2; font-weight: 700; transform: rotate(-1deg); }
+.burnphoto { position: relative; width: 176mm; height: 132mm; margin: -2mm auto 0; overflow: hidden; }
+.burnphoto .bt { position: absolute; left: 27mm; right: 27mm; top: 25mm; bottom: 25mm; display: flex; flex-direction: column; justify-content: center;
+  font-family: "Bradley Hand ITC", cursive; color: #13803a; font-size: 14.5pt; font-weight: 700; line-height: 1.38; }
+.burnphoto .gap { color: #6b4a22; font-family: Georgia, serif; font-weight: 400; font-size: 11pt; }
+.burnphoto .faded { opacity: .45; }
 .burn .gap { color: #6b4a22; font-family: Georgia, serif; font-weight: 400; font-size: 11pt; }
 .burn .faded { opacity: .45; }
 table.score { border-collapse: collapse; width: 100%; font-size: 10pt; }
@@ -137,7 +146,7 @@ def page_istruzioni():
 <h1>Neve Rossa · istruzioni di stampa</h1>
 <p class="small">Questa pagina non contiene niente del gioco: puoi leggerla. <b>Le altre no</b> (tranne le ultime due, il «materiale di gioco»).</p>
 <ol class="steps">
-<li><b>Stampa tutto</b>: A4, solo fronte, scala 100% («dimensioni effettive», non «adatta alla pagina»). A colori se puoi; va bene anche in bianco e nero. Se hai carta più spessa (100 g), usala: si vede meno in controluce.</li>
+<li><b>Stampa tutto</b>: A4, solo fronte, scala 100% («dimensioni effettive», non «adatta alla pagina»). Le pagine 8 e 13-18 vanno <b>a colori</b>, le altre possono essere in bianco e nero. Se hai carta più spessa (100 g), usala: si vede meno in controluce.</li>
 <li><b>Non guardare i fogli</b> mentre escono: prendili a faccia in giù. Ogni foglio da piegare ha in alto una fascia grigia con un'<b>etichetta</b>: guarda solo quella.</li>
 <li><b>Piega ogni foglio in tre</b>, con le linee tratteggiate come guida:<br>
   ① porta il terzo in basso verso l'alto, sopra il terzo centrale (la stampa resta all'interno, vedi il retro bianco);<br>
@@ -200,8 +209,8 @@ def pages_documenti():
     out = []
     # D1 biglietto frigo
     out.append(doc_page("D1", "Si apre dall'ATTO 1", "Non aprire prima dell'Atto 1. Se lo trovi prima, rimettilo dov'era.", f"""
-<div class="postit">Il latte d'avena nel frigo è MIO.<br>Non è una richiesta,<br>è un'informazione.<br>Grazie. {SUN}</div>
-<p class="note" style="text-align:center;margin-top:12mm">Biglietto trovato in cucina. Scritto a penna, inchiostro verde. Niente firma: al suo posto, un piccolo sole disegnato.</p>"""))
+<div class="fridge"><img src="immagini/frigo.jpg"><div class="pt"><div>Il latte d'avena nel frigo è MIO.<br>Non è una richiesta,<br>è un'informazione.<br>Grazie. {SUN}</div></div></div>
+<p class="note" style="text-align:center;margin-top:5mm">Biglietto trovato in cucina. Scritto a penna, inchiostro verde. Niente firma: al suo posto, un piccolo sole disegnato.</p>"""))
     # D2 scontrino
     righe = [("TORTA DELLA NONNA SURG. 900G", "4,99")] * 4 + [("ZUCCHERO A VELO 250G", "0,79")] * 3 + [("PINOLI \"SCELTA PREMIUM\" 100G", "3,49")]
     r = "".join(f'<div class="r"><span>{e(a)}</span><span>{b}</span></div>' for a, b in righe)
@@ -252,12 +261,12 @@ chiusura: «Dieci anni dopo, siamo ancora una banda?»</div>
 <p class="note">Cartellina trovata nella camera di Ludo: dentro, un foglio di quaderno scritto da Ludo e una lettera del 2016 nella sua busta bianca.</p>"""))
     # D6 frammento bruciato
     out.append(doc_page("D6", "Si apre dall'ATTO 3", "Non aprire prima dell'Atto 3. Se lo trovi prima, rimettilo dov'era.", f"""
-<div class="burn-wrap"><div class="burn">
+<div class="burnphoto"><img src="immagini/carta-bruciata.jpg"><div class="bt"><div>
 <span class="gap">[…]</span> <span class="faded">…sa che non ho mai detto a nessuno.</span> Mentre Ludo dettava le dodici parole e tutti ballavano, io le scrivevo <span class="gap">[…]</span><br>
 <span class="gap">[…]</span> e prima di chiudere la busta verde ho fatto una foto. Di nascosto. Non so nemmeno perché. Forse per <span class="gap">[…]</span><br>
 <span class="gap">[…]</span> se tra dieci anni il Fondo varrà tanto, e io avrò bisogno <span class="gap">[…]</span><br>
 <span class="gap">[…]</span> nessuno lo saprà mai. {HALFSUN} <span class="gap">[… bruciato …]</span>
-</div></div>
+</div></div></div>
 <p class="note" style="text-align:center">Questo foglio rappresenta un frammento di carta recuperato con l'attizzatoio nella cenere della stufa del salotto, dietro la griglia, mezzo bruciato. Inchiostro verde.</p>"""))
     return out
 

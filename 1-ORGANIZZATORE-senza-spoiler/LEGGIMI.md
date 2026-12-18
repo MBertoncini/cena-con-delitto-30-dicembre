@@ -17,7 +17,7 @@ Una cena con delitto per **6 persone**, tutte giocanti, senza master. È ambient
 
 | | Con l'app | Su carta |
 |---|---|---|
-| Cosa serve | il file `neve-rossa.html` su ogni telefono + il PDF `stampe-NON-LEGGERE.pdf` (20 pagine) | solo il PDF `stampe-VERSIONE-CARTA-NON-LEGGERE.pdf` (69 pagine) |
+| Cosa serve | il file `neve-rossa.html` su ogni telefono + il PDF `stampe-NON-LEGGERE.pdf` (20 pagine) | solo il PDF `stampe-VERSIONE-CARTA-NON-LEGGERE.pdf` (82 pagine, cioè 41 fogli fronte-retro, tutto a colori) |
 | Telefoni | uno a testa, con l'app funzionante | nessuno, basta un timer qualsiasi |
 | Preparazione | più breve | più lunga: più fogli da piegare e da raggruppare |
 | Al tavolo | ognuno legge dal proprio telefono | ognuno legge dai propri pacchetti di carta |
@@ -33,10 +33,21 @@ Nella cartella `3-NON-APRIRE-spoiler/` ci sono trama, soluzione e script. Non ap
 - Procura quello che c'è in `lista-spesa.md`. È quasi tutto roba di casa.
 
 ### Stampa senza leggere
-- Apri il PDF, resta sulla prima pagina e premi subito Ctrl+P. A4, solo fronte, scala 100% («dimensioni effettive»), a colori se puoi.
+- Apri il PDF, resta sulla prima pagina e premi subito Ctrl+P. A4, scala 100% («dimensioni effettive»). **Versione su carta: tutto a colori, fronte-retro, capovolgi sul lato lungo.** Versione con l'app: solo fronte; a colori servono le pagine 8 e 13-18.
+- Se stampa un'altra persona, mandale solo il PDF e dille di partire dalla prima pagina. Se gioca anche lei, non deve guardare gli altri fogli: meglio qualcuno che non gioca.
 - Prendi i fogli a faccia in giù. Ogni foglio o pacchetto da piegare comincia con una fascia grigia in alto con un'etichetta: guarda solo quella.
 - La prima pagina spiega come piegare: il terzo in basso verso l'alto, con la stampa all'interno, poi tutto il blocco all'indietro, dietro l'etichetta. Chiudi con un pezzo di nastro.
 - Se ti cade l'occhio su qualcosa, continua: fuori contesto difficilmente si capisce. In alternativa fai stampare e piegare a qualcuno che non gioca.
+
+### Gli oggetti: cosa farne
+1. **Prima della cena** procura i 4 oggetti della lista. Attacca a ciascuno con il nastro il suo foglio REPERTO, piegato e chiuso (versione con l'app: il suo cartellino).
+2. Metti i fogli D3 e D4, piegati, nella scatola di latta.
+3. Metti nel sacchetto i 4 oggetti e i fogli D1, D2, D5, D6: **8 pezzi**. Non nascondere niente tu.
+4. **La sera** appoggia il sacchetto in salotto. Dopo l'estrazione dei personaggi, la scheda di ognuno dice che cosa prendere (una o due cose, non uno a testa), in quale zona nasconderlo e in quale turno.
+5. Si nasconde in due turni da tre persone, mentre le altre tre aspettano in un'altra stanza. Dopo il primo turno nel sacchetto restano 3 pezzi, dopo il secondo nessuno.
+6. **Durante la cena** si cercano: in ogni atto la busta dice in quali zone e quante cose ci sono. Chi trova un oggetto apre il foglio attaccato.
+
+Quali sono gli oggetti non è un segreto, quindi puoi portarli e vederli anche se giochi. Sono segreti il posto dove vengono nascosti e quello che c'è scritto nei fogli. Gli oggetti veri fanno solo da segnaposto: non devono somigliare alle foto.
 
 ## 4. Versione con l'app
 
@@ -56,21 +67,20 @@ Nella cartella `3-NON-APRIRE-spoiler/` ci sono trama, soluzione e script. Non ap
 
 ## 5. Versione su carta
 
-### Il PDF (69 pagine)
-La prima pagina elenca tutto. In sintesi, **41 pacchetti piegati** più 6 documenti e 2 fogli di materiale:
-- **REGOLE** (1 pacchetto): non si piega, si legge a tavola.
-- **PERSONAGGIO** (6 pacchetti identici, 2 fogli ciascuno): ognuno in una busta identica. Si mescolano e si pescano all'arrivo. Dentro, ognuno trova la lettera del proprio mazzetto.
+### Il PDF (82 pagine, 41 fogli fronte-retro)
+La prima pagina elenca tutto, con le pagine da tagliare a metà (61-82). Le 30 pagine con scritto «retro lasciato bianco» vanno lasciate: tengono ogni pacchetto sul proprio foglio. Le pagine 1-6 non contengono niente della storia: le puoi guardare. Cosa c'è dentro:
+- **Regole, schede di voto, verbale e tabellone** (pagine 2-6): non si piegano. Il verbale è dietro il foglio delle istruzioni. Si ritagliano solo le schede di voto.
+- **PERSONAGGIO** (6 pacchetti identici, un foglio ciascuno): ognuno in una busta identica. Si mescolano e si pescano all'arrivo. Dentro, ognuno trova la lettera del proprio mazzetto.
 - **Buste comuni** (6 pacchetti: Prologo, Atto 1, Atto 2, Atto 3, Telefono, Finale): le tiene chi organizza, si aprono quando lo dice l'etichetta.
-- **Pacchetti privati A-F** (24 pacchetti, 4 per lettera: Prologo, Atto 1, Atto 2, Atto 3). Fai **6 mazzetti**, uno per lettera, con un elastico o una graffetta, e scrivi sul mazzetto solo la lettera. I pacchetti dello stesso tipo hanno lo stesso numero di fogli: da fuori sono uguali.
-- **Reperti O1-O4** (4 fogli): ognuno, piegato, si attacca con il nastro all'oggetto indicato sull'etichetta. Sostituiscono i cartellini con il codice.
+- **Pacchetti privati A-F** (24 pacchetti, 4 per lettera: Prologo, Atto 1, Atto 2, Atto 3; quelli degli atti sono mezzi fogli). Fai **6 mazzetti**, uno per lettera, con un elastico o una graffetta, e scrivi sul mazzetto solo la lettera. I pacchetti dello stesso tipo hanno lo stesso numero di fogli: da fuori sono uguali.
+- **Reperti O1-O4** (4 mezzi fogli): ognuno, piegato, si attacca con il nastro all'oggetto indicato sull'etichetta. Sostituiscono i cartellini con il codice.
 - **Documenti D1-D6**: nel sacchetto degli oggetti, D3 e D4 dentro la scatola di latta.
-- **Materiale di gioco** (ultime 2 pagine): schede di voto da ritagliare, verbale e tabellone da lasciare interi.
 
-Alcuni fogli dicono «foglio di riempimento»: servono a rendere i pacchetti uguali. Non toglierli.
+Gli oggetti veri non sono nel PDF: cosa farne è spiegato nella sezione 3.
 
 ### Al tavolo
 - Ognuno pesca una busta PERSONAGGIO, la apre in disparte e prende il mazzetto con la propria lettera.
-- Quando si apre una busta comune, ognuno apre il proprio pacchetto con lo stesso nome.
+- La busta comune si legge tutti insieme, ad alta voce. Poi ognuno apre il proprio pacchetto con lo stesso nome e lo legge in silenzio.
 - Una delle buste comuni si apre a una condizione scritta sull'etichetta: chi la apre legge solo la prima riga per controllare, come spiegato nella busta dell'atto.
 - Per i 7 minuti delle perquisizioni basta il timer di un telefono qualsiasi o un orologio.
 
@@ -90,12 +100,12 @@ Alcuni fogli dicono «foglio di riempimento»: servono a rendere i pacchetti ugu
 
 Gli orari li decide la cena. Perquisizioni e verbale stanno bene nei tempi morti, mentre si prepara la portata successiva. Gli orari della storia non coincidono con quelli veri.
 
-## 7. Regole da sapere (le complete sono nell'app o nel pacchetto REGOLE)
+## 7. Regole da sapere (le complete sono nell'app o nei fogli delle Regole)
 - Chi è innocente può mentire solo sul proprio segreto. Su ciò che ha visto, sentito o toccato degli altri può tacere, ma se glielo chiedono direttamente risponde il vero. Chi è colpevole può mentire su tutto.
 - Su nascondigli, regole e punteggio nessuno mente, nemmeno chi è colpevole.
 - Il posto dove un oggetto è stato nascosto stasera non è un indizio.
 - In perquisizione chi trova qualcosa dice subito «trovato» e l'etichetta; il contenuto può tenerlo per sé fino alla portata successiva. Chi ha nascosto qualcosa può cercare, ma non tocca il proprio nascondiglio.
-- Durante perquisizioni e voto i reperti stanno nella ciotola al centro e non si toccano.
+- Durante perquisizioni e voto i reperti stanno al centro del tavolo (nella ciotola o accanto, se sono grandi) e non si toccano.
 - Le indicazioni «DEVI» vanno eseguite entro la fine della portata; se sono già state fatte, sono fatte.
 - Verbale: alla fine di ogni capitolo, al tre, ognuno indica chi sospetta di più. Si scrive l'indicazione di ciascuno.
 - Voto: colpevole +3, movente +2, prove fino a +3. Anche chi è colpevole compila la scheda, ma non ne prende punti.

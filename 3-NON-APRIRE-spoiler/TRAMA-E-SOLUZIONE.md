@@ -6,7 +6,7 @@
 - Baita reale, sera del 30 dicembre 2026, strada chiusa da una valanga. Sei personaggi, tutti giocanti, tutti di 27 anni, ex compagni di liceo: la «Banda della Baita».
 - Il 30/12/2016 i sette (6 + Ludo) passarono il Capodanno in questa baita e prepararono una **capsula del tempo** (scatola di latta) con una lettera a testa («la cosa che non hai mai detto a nessuno») e il **Fondo della Banda**: 700 € in Bitcoin, le 12 parole del portafoglio in una busta verde. Capsula murata in cantina, da aprire il 30/12/2026.
 - **Vittima (PNG):** Ludovico «Ludo» Zanardi, conduttore del podcast *Scheletri*. Voleva aprire la capsula in diretta a mezzanotte e rivelare i segreti di tutti.
-- **Colpevole:** **SASHA MORETTI** (insegnante di yoga). **Movente:** nel 2016 Sasha creò il portafoglio, scrisse le 12 parole (penna verde, soletti al posto dei puntini) e le fotografò di nascosto, confessandolo nella propria lettera. Il 14/11/2021 svuotò il Fondo (0,82 BTC ≈ 45.000 €) e aprì lo studio Respira. Ludo l'ha scoperto e le ha dato un ultimatum: 18:45 in cantina. **Mezzo:** il ferro da stiro in ghisa usato come fermaporta in cima alle scale della cantina. **Occasione:** il blackout 18:47–19:03 (causato per sbaglio da Gabri).
+- **Colpevole:** **SASHA MORETTI** (insegnante di yoga). **Movente:** nel 2016 Sasha creò il portafoglio, scrisse le 12 parole (penna verde, soletti al posto dei puntini) e le fotografò di nascosto, confessandolo nella propria lettera. Il 14/11/2021 svuotò il Fondo (0,82 BTC ≈ 45.000 €) e aprì lo studio Respira. Ludo l'ha scoperto e ha dato a Sasha un ultimatum: 18:45 in cantina. **Mezzo:** il ferro da stiro in ghisa usato come fermaporta in cima alle scale della cantina. **Occasione:** il blackout 18:47–19:03 (causato per sbaglio da Gabri).
 
 ## 2. Personaggi (neutri di genere)
 | Personaggio | Chi è | Segreto comico | Falsa pista (perché sembra colpevole) | Alibi vero durante il blackout |
@@ -30,12 +30,12 @@
 - 18:46 Sasha scende in cantina.
 - 18:47 Gabri sovraccarica la ciabatta → blackout. Fede è nel bagno del piano terra.
 - 18:50 Fede al quadro (scatta di nuovo a ogni tentativo: la stufetta di Gabri è ancora attaccata). Gabri scende.
-- 18:51 Sasha colpisce Ludo due volte da dietro col ferro; Ludo cade dalle scale.
-- 18:51 Fede resta un minuto in silenzio in piedi sulla panca della scarpiera (falsa pista per Dani). 18:52 Gabri attraversa il salotto con la ring light puntata a terra. Sente Fede imprecare.
+- 18:51 Sasha colpisce Ludo due volte da dietro col ferro; Ludo cade dalle scale e la porta, senza fermo, si chiude.
+- 18:51 Fede resta un minuto in silenzio in piedi sulla panca della scarpiera (falsa pista per Dani); sente i tonfi e la porta che sbatte (lo ricorda nell'Atto 1). 18:52 Gabri attraversa il salotto con la ring light puntata a terra. Sente Fede imprecare.
 - 18:53 Gabri urta Dani in cucina. Cuore di Ludo fermo (smartwatch).
 - 18:52–18:57 Sasha inscena la caduta, strappa la propria lettera dalla mano di Ludo, prende la capsula.
 - 18:55 torcia di Fede scarica. 18:58 Sasha risale (porta che cigola), passa accanto a Fede senza rispondere, latta che sbatacchia, odore di palo santo.
-- 18:59 lettera nella stufa (frammento resta dietro la griglia), capsula nascosta in salotto. 19:00 Sasha sul tappeto. Dani va in bagno di sopra. 19:01 Gabri stacca tutto.
+- 18:59 lettera nella stufa (frammento resta dietro la griglia), capsula nascosta in salotto. 19:00 Sasha sul tappeto. Dani è ancora in cucina (non passa mai dal salotto). 19:01 Gabri stacca tutto.
 - 19:03 luce («FATTO!»). 19:04 Alex e Vale escono dalla camera. 19:05 Vale vede Sasha e la carta incenerita.
 - 19:10 Gabri nasconde la ciabatta nella scarpiera.
 - 19:40 Dani scende a buttare la vaschetta, trova il corpo; nel panico la infila sotto un cuscino del salotto.
@@ -103,8 +103,8 @@ Gabri è l'unico non nominato nella capsula; nessun nascondiglio è una prova de
 ## 8. Rigenerare i file
 ```
 cd 3-NON-APRIRE-spoiler
-python genera.py        # app cifrata + stampe.html + PDF (Edge headless)
-python test_app.py      # test automatico dell'app in Edge headless
+python genera.py        # app cifrata + stampe.html + PDF (Chrome o Edge headless)
+python test_app.py      # test automatico dell'app in Chrome o Edge headless
 ```
 `contenuto.py` contiene tutti i testi; `stampe.py` i documenti stampati; `app_template.html` l'app. Ogni generazione cambia il salt di cifratura (i codici restano gli stessi).
 

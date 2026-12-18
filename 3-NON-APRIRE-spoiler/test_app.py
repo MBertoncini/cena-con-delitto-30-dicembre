@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Test automatico dell'app: inietta uno script di test nell'HTML generato e lo esegue in Edge headless."""
-import json, os, re, subprocess, sys, tempfile, html
+import json, os, re, sys, tempfile, html
 import contenuto as C
-from genera import APP_OUT, EDGE, norm
+from genera import APP_OUT, headless, norm
 
 TEST_JS = r"""
 <script>
@@ -90,9 +90,7 @@ def main():
     tmpdir = sys.argv[1] if len(sys.argv) > 1 else tempfile.gettempdir()
     path = os.path.join(tmpdir, "neve-rossa-TEST.html")
     open(path, "w", encoding="utf-8").write(page)
-    exe = next(p for p in EDGE if os.path.exists(p))
-    r = subprocess.run([exe, "--headless=new", "--disable-gpu", "--virtual-time-budget=60000", "--dump-dom",
-                        "file:///" + path.replace("\\", "/")], capture_output=True, timeout=240)
+    r = headless(["--virtual-time-budget=60000", "--dump-dom", "file:///" + path.replace("\\", "/")], timeout=240)
     dom = r.stdout.decode("utf-8", "replace")
     m = re.search(r'<pre id="TESTOUT">(.*?)</pre>', dom, re.S)
     print(html.unescape(m.group(1)) if m else "NESSUN RISULTATO\n" + dom[-2000:] + r.stderr.decode("utf-8", "replace")[-2000:])

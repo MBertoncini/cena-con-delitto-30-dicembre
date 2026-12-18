@@ -10,7 +10,7 @@ Cifratura: chiave = SHA-256 iterato (ITER volte) su parola normalizzata + salt g
 keystream = SHA-256(chiave || salt_blocco || contatore) in XOR; controllo = SHA-256(chiave||salt||"chk")[:8].
 Funziona in puro JS anche da file:// (niente crypto.subtle).
 """
-import base64, hashlib, html, json, os, random, re, subprocess, sys, unicodedata
+import base64, hashlib, html, json, os, random, re, subprocess, sys, tempfile, time, unicodedata
 import contenuto as C
 import stampe
 
@@ -20,9 +20,28 @@ APP_OUT = os.path.join(OUT, "neve-rossa.html")
 PDF_OUT = os.path.join(OUT, "stampe-NON-LEGGERE.pdf")
 PRINT_HTML = os.path.join(HERE, "stampe.html")
 ITER = 1500
-EDGE = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
-        r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
-        r"C:\Program Files\Google\Chrome\Application\chrome.exe"]
+EDGE = [r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+        r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+        r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"]
+
+def headless(args, timeout=90):
+    """Browser headless con un profilo temporaneo, separato da quello aperto dall'utente."""
+    exe = next((p for p in EDGE if os.path.exists(p)), None)
+    if not exe:
+        raise RuntimeError("Chrome o Edge non trovato")
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as prof:
+        return subprocess.run([exe, "--headless=new", "--disable-gpu", "--no-first-run", "--user-data-dir=" + prof] + args,
+                              capture_output=True, timeout=timeout)
+
+def stampa_pdf(html_path, pdf):
+    if os.path.exists(pdf):
+        os.remove(pdf)
+    headless(["--no-pdf-header-footer", "--virtual-time-budget=5000", "--print-to-pdf=" + pdf, "file:///" + html_path.replace("\\", "/")])
+    for _ in range(60):                    # alcune versioni di Edge scrivono il file dopo essere uscite
+        if os.path.exists(pdf) and os.path.getsize(pdf) > 0:
+            return pdf
+        time.sleep(0.5)
+    raise RuntimeError("PDF non generato: " + pdf)
 
 # ---------------------------------------------------------------- markup
 def inline(s):
@@ -192,6 +211,7 @@ SPOILER_WORDS = ["Ludo", "Sasha", "Moretti", "Bitcoin", "cantina", "capsula", "s
                  "VALANGA", "SCHELETRI", "MEZZANOTTE", "DISGELO", "301216", "LARICE", "PIUMINO"]
 def spoiler_check(path):
     txt = open(path, encoding="utf-8").read()
+    txt = re.sub(r"[A-Za-z0-9+/=]{60,}", "", txt)   # blocchi cifrati: lettere casuali, possono formare una parola per caso
     hits = [w for w in SPOILER_WORDS if w.lower() in txt.lower()]
     return hits
 
@@ -210,18 +230,7 @@ def build_print(pdf=True):
         f.write(doc)
     if not pdf:
         return n, None
-    exe = next((p for p in EDGE if os.path.exists(p)), None)
-    if not exe:
-        print("ATTENZIONE: Edge/Chrome non trovato, PDF non generato")
-        return n, None
-    url = "file:///" + PRINT_HTML.replace("\\", "/")
-    if os.path.exists(PDF_OUT):
-        os.remove(PDF_OUT)
-    cmd = [exe, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", "--print-to-pdf-no-header",
-           "--run-all-compositor-stages-before-draw", "--virtual-time-budget=5000",
-           "--print-to-pdf=" + PDF_OUT, url]
-    subprocess.run(cmd, capture_output=True, timeout=180)
-    return n, PDF_OUT if os.path.exists(PDF_OUT) else None
+    return n, stampa_pdf(PRINT_HTML, PDF_OUT)
 
 if __name__ == "__main__":
     app = build_app()

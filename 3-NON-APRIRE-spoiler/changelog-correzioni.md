@@ -69,3 +69,13 @@ Riferimento: `simulazione/analisi.md` (numeri tra parentesi = voci della sezione
 
 ## Test
 - `test_app.py`: 73 controlli (aggiunto: pianta e percorsi nel Prologo). Tutti superati.
+
+## Revisione del 18/12/2026 (prima della stampa)
+- Storia: Dani resta in cucina fino alle 19:03; Ludo aveva salvato l'indirizzo pubblico nel 2016; Fede ricorda i tonfi e la porta delle 18:51; cuffiette già sul cuscino prima delle 18:46; notifiche in ordine; testo di O4 allineato alla foto; ripetizioni tolte.
+- Versione su carta: 51 pagine invece di 69. Niente fogli di riempimento, atti privati e reperti su mezzi fogli, pagine in bianco e nero separate da quelle a colori, riferimenti all'app tolti dalle regole.
+- 17 immagini generate con Gemini in `immagini/` (a colori per buste comuni, D1, D6, telefono e reperti; in grigio per i Prologhi privati).
+- Corretto il rimpicciolimento al 93% fatto da Chrome: tagli e pieghe cadono ora a metà e a un terzo del foglio.
+- `genera.py` usa Chrome e aspetta che il PDF sia scritto; `stampe_carta.py` segnala testi tagliati e immagini mancanti.
+- Poi versione su carta in fronte-retro: 82 pagine su 41 fogli (51 pagine stampate, 31 retri bianchi). Ogni pacchetto comincia su una pagina dispari; sul retro il testo si ferma prima del terzo in basso, che dopo la piega resta all'esterno. I due fogli del TELEFONO hanno il retro bianco, così chi controlla il PIN non mostra il contenuto.
+- Ultima versione su carta: tutto a colori (le foto dei Prologhi privati non sono più in grigio), foto più grandi e quelle scure schiarite per la stampa, mezzi fogli tutti in fondo (pagine 61-82). Sempre 41 fogli fronte-retro; 52 pagine stampate, 30 retri bianchi.
+- Istruzioni sugli oggetti completate (prima pagina, Regole, LEGGIMI): dove sta il sacchetto, 8 pezzi (5 nel turno 1, 3 nel turno 2), cosa è segreto, gli oggetti veri come segnaposto, reperti grandi accanto alla ciotola.

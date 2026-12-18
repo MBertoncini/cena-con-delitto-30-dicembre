@@ -13,11 +13,12 @@
 
 | | Versione con l'app | Versione su carta |
 |---|---|---|
-| Fogli A4 (meglio da 100 g) | 20 | 69 |
+| Fogli A4 (meglio da 100 g) | 20 (solo fronte) | 41 (fronte-retro) |
 | Buste da lettera bianche non trasparenti, formato lungo (11 x 22 cm) | 11 (6 identiche + 5) | 6 identiche (più 6 facoltative per le buste comuni) |
 | Elastici o graffette | – | 6 |
+| Fogli a colori | 7 (pagine 8 e 13-18) | tutti |
 
-Stampante a colori se possibile.
+Nella versione con l'app le altre pagine vanno bene in bianco e nero.
 
 ## Per la serata
 - Nastro adesivo (meglio quello di carta) e forbici.

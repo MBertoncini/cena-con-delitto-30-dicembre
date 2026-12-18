@@ -69,6 +69,15 @@ h1 { font-family: Georgia, serif; margin: 0 0 3mm; }
 .burn { width: 150mm; padding: 14mm 16mm 16mm; background: radial-gradient(ellipse at 50% 45%, #f4ead2 0%, #eadbb5 55%, #b98a4a 78%, #4a2a10 92%, #120800 100%);
   clip-path: polygon(3% 12%, 10% 4%, 22% 8%, 31% 1%, 44% 6%, 57% 2%, 66% 9%, 79% 3%, 93% 10%, 98% 24%, 95% 38%, 99% 52%, 94% 66%, 97% 81%, 88% 93%, 74% 97%, 61% 92%, 48% 99%, 33% 94%, 20% 98%, 9% 90%, 2% 76%, 5% 60%, 1% 45%, 4% 30%);
   font-family: "Bradley Hand ITC", cursive; color: #13803a; font-size: 15pt; font-weight: 700; line-height: 1.45; }
+.fridge { zoom: 1.22; position: relative; width: 150mm; height: 112.5mm; margin: 0 auto; overflow: hidden; border-radius: 2mm; }
+.fridge img, .burnphoto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fridge .pt { position: absolute; left: 42.5mm; top: 27mm; width: 67mm; height: 64mm; display: flex; flex-direction: column; justify-content: center;
+  font-family: "Bradley Hand ITC", "Segoe Print", cursive; color: #0f7a33; font-size: 19pt; line-height: 1.2; font-weight: 700; transform: rotate(-1deg); }
+.burnphoto { position: relative; width: 176mm; height: 132mm; margin: -2mm auto 0; overflow: hidden; }
+.burnphoto .bt { position: absolute; left: 27mm; right: 27mm; top: 25mm; bottom: 25mm; display: flex; flex-direction: column; justify-content: center;
+  font-family: "Bradley Hand ITC", cursive; color: #13803a; font-size: 14.5pt; font-weight: 700; line-height: 1.38; }
+.burnphoto .gap { color: #6b4a22; font-family: Georgia, serif; font-weight: 400; font-size: 11pt; }
+.burnphoto .faded { opacity: .45; }
 .burn .gap { color: #6b4a22; font-family: Georgia, serif; font-weight: 400; font-size: 11pt; }
 .burn .faded { opacity: .45; }
 table.score { border-collapse: collapse; width: 100%; font-size: 10pt; }
@@ -87,7 +96,7 @@ table.score td:first-child { text-align: left; font-weight: 700; }
 <h1>Neve Rossa · istruzioni di stampa</h1>
 <p class="small">Questa pagina non contiene niente del gioco: puoi leggerla. <b>Le altre no</b> (tranne le ultime due, il «materiale di gioco»).</p>
 <ol class="steps">
-<li><b>Stampa tutto</b>: A4, solo fronte, scala 100% («dimensioni effettive», non «adatta alla pagina»). A colori se puoi; va bene anche in bianco e nero. Se hai carta più spessa (100 g), usala: si vede meno in controluce.</li>
+<li><b>Stampa tutto</b>: A4, solo fronte, scala 100% («dimensioni effettive», non «adatta alla pagina»). Le pagine 8 e 13-18 vanno <b>a colori</b>, le altre possono essere in bianco e nero. Se hai carta più spessa (100 g), usala: si vede meno in controluce.</li>
 <li><b>Non guardare i fogli</b> mentre escono: prendili a faccia in giù. Ogni foglio da piegare ha in alto una fascia grigia con un'<b>etichetta</b>: guarda solo quella.</li>
 <li><b>Piega ogni foglio in tre</b>, con le linee tratteggiate come guida:<br>
   ① porta il terzo in basso verso l'alto, sopra il terzo centrale (la stampa resta all'interno, vedi il retro bianco);<br>
@@ -132,16 +141,6 @@ table.score td:first-child { text-align: left; font-weight: 700; }
   <div class="label"><div class="inner"><div class="k">Neve Rossa</div><div class="t">PERSONAGGIO</div><div class="s">Pesca una busta a caso. Aprila in disparte.</div><div class="n">6 fogli identici · non aprire prima dell'estrazione</div></div></div>
   <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
   <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
-<div class="pname">Gabri Lanza</div>
-<div class="ptag">«Video su Instagram, una canzone in classifica.»</div>
-<div class="pw"><div class="l">Il tuo codice</div><div class="v">CIASPOLA-19</div></div>
-<ol class="steps"><li>Apri l'app <b>Neve Rossa</b> sul tuo telefono e inserisci il codice.</li><li>Non mostrare questo foglio a nessuno. Tienilo in tasca: se il telefono si spegne, ti servirà di nuovo.</li><li>Ritaglia il badge qui sotto e attaccalo addosso con una spilla o con il nastro.</li></ol>
-<div class="badge"><div class="hi">Ciao, sono</div><div class="nm">GABRI</div></div></div>
-</section>
-<section class="page">
-  <div class="label"><div class="inner"><div class="k">Neve Rossa</div><div class="t">PERSONAGGIO</div><div class="s">Pesca una busta a caso. Aprila in disparte.</div><div class="n">6 fogli identici · non aprire prima dell'estrazione</div></div></div>
-  <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
-  <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
 <div class="pname">Vale Bonetti</div>
 <div class="ptag">«Una pasticceria in Città Alta e una torta premiata.»</div>
 <div class="pw"><div class="l">Il tuo codice</div><div class="v">SLITTINO-33</div></div>
@@ -152,21 +151,11 @@ table.score td:first-child { text-align: left; font-weight: 700; }
   <div class="label"><div class="inner"><div class="k">Neve Rossa</div><div class="t">PERSONAGGIO</div><div class="s">Pesca una busta a caso. Aprila in disparte.</div><div class="n">6 fogli identici · non aprire prima dell'estrazione</div></div></div>
   <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
   <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
-<div class="pname">Fede Carraro</div>
-<div class="ptag">«Insegna sci in valle, volontariato nel Soccorso Alpino.»</div>
-<div class="pw"><div class="l">Il tuo codice</div><div class="v">SCARPONE-72</div></div>
+<div class="pname">Alex Ruggeri</div>
+<div class="ptag">«Una startup, un'app con l'IA e un incontro con gli investitori il 7 gennaio.»</div>
+<div class="pw"><div class="l">Il tuo codice</div><div class="v">LARICE-27</div></div>
 <ol class="steps"><li>Apri l'app <b>Neve Rossa</b> sul tuo telefono e inserisci il codice.</li><li>Non mostrare questo foglio a nessuno. Tienilo in tasca: se il telefono si spegne, ti servirà di nuovo.</li><li>Ritaglia il badge qui sotto e attaccalo addosso con una spilla o con il nastro.</li></ol>
-<div class="badge"><div class="hi">Ciao, sono</div><div class="nm">FEDE</div></div></div>
-</section>
-<section class="page">
-  <div class="label"><div class="inner"><div class="k">Neve Rossa</div><div class="t">PERSONAGGIO</div><div class="s">Pesca una busta a caso. Aprila in disparte.</div><div class="n">6 fogli identici · non aprire prima dell'estrazione</div></div></div>
-  <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
-  <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
-<div class="pname">Dani Ferrante</div>
-<div class="ptag">«Anestesia a Padova, ricette vegetali su Instagram.»</div>
-<div class="pw"><div class="l">Il tuo codice</div><div class="v">GENZIANA-64</div></div>
-<ol class="steps"><li>Apri l'app <b>Neve Rossa</b> sul tuo telefono e inserisci il codice.</li><li>Non mostrare questo foglio a nessuno. Tienilo in tasca: se il telefono si spegne, ti servirà di nuovo.</li><li>Ritaglia il badge qui sotto e attaccalo addosso con una spilla o con il nastro.</li></ol>
-<div class="badge"><div class="hi">Ciao, sono</div><div class="nm">DANI</div></div></div>
+<div class="badge" style="left:12mm;width:88mm"><div class="hi">Ciao, sono</div><div class="nm">ALEX</div></div><div class="slip"><b>BAITLY S.R.L. · LETTERA D'INTENTI</b><br>Le persone che firmano dichiarano il proprio interesse a investire in Baitly, l'app che prenota i rifugi con l'intelligenza artificiale, alle condizioni che verranno presentate il 7 gennaio 2027.<br><br>Firma 1: ______________________<br><br>Firma 2: ______________________<br><br>Firma 3: ______________________</div></div>
 </section>
 <section class="page">
   <div class="label"><div class="inner"><div class="k">Neve Rossa</div><div class="t">PERSONAGGIO</div><div class="s">Pesca una busta a caso. Aprila in disparte.</div><div class="n">6 fogli identici · non aprire prima dell'estrazione</div></div></div>
@@ -182,11 +171,31 @@ table.score td:first-child { text-align: left; font-weight: 700; }
   <div class="label"><div class="inner"><div class="k">Neve Rossa</div><div class="t">PERSONAGGIO</div><div class="s">Pesca una busta a caso. Aprila in disparte.</div><div class="n">6 fogli identici · non aprire prima dell'estrazione</div></div></div>
   <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
   <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
-<div class="pname">Alex Ruggeri</div>
-<div class="ptag">«Una startup, un'app con l'IA e un incontro con gli investitori il 7 gennaio.»</div>
-<div class="pw"><div class="l">Il tuo codice</div><div class="v">LARICE-27</div></div>
+<div class="pname">Dani Ferrante</div>
+<div class="ptag">«Anestesia a Padova, ricette vegetali su Instagram.»</div>
+<div class="pw"><div class="l">Il tuo codice</div><div class="v">GENZIANA-64</div></div>
 <ol class="steps"><li>Apri l'app <b>Neve Rossa</b> sul tuo telefono e inserisci il codice.</li><li>Non mostrare questo foglio a nessuno. Tienilo in tasca: se il telefono si spegne, ti servirà di nuovo.</li><li>Ritaglia il badge qui sotto e attaccalo addosso con una spilla o con il nastro.</li></ol>
-<div class="badge" style="left:12mm;width:88mm"><div class="hi">Ciao, sono</div><div class="nm">ALEX</div></div><div class="slip"><b>BAITLY S.R.L. · LETTERA D'INTENTI</b><br>Le persone che firmano dichiarano il proprio interesse a investire in Baitly, l'app che prenota i rifugi con l'intelligenza artificiale, alle condizioni che verranno presentate il 7 gennaio 2027.<br><br>Firma 1: ______________________<br><br>Firma 2: ______________________<br><br>Firma 3: ______________________</div></div>
+<div class="badge"><div class="hi">Ciao, sono</div><div class="nm">DANI</div></div></div>
+</section>
+<section class="page">
+  <div class="label"><div class="inner"><div class="k">Neve Rossa</div><div class="t">PERSONAGGIO</div><div class="s">Pesca una busta a caso. Aprila in disparte.</div><div class="n">6 fogli identici · non aprire prima dell'estrazione</div></div></div>
+  <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
+  <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
+<div class="pname">Fede Carraro</div>
+<div class="ptag">«Insegna sci in valle, volontariato nel Soccorso Alpino.»</div>
+<div class="pw"><div class="l">Il tuo codice</div><div class="v">SCARPONE-72</div></div>
+<ol class="steps"><li>Apri l'app <b>Neve Rossa</b> sul tuo telefono e inserisci il codice.</li><li>Non mostrare questo foglio a nessuno. Tienilo in tasca: se il telefono si spegne, ti servirà di nuovo.</li><li>Ritaglia il badge qui sotto e attaccalo addosso con una spilla o con il nastro.</li></ol>
+<div class="badge"><div class="hi">Ciao, sono</div><div class="nm">FEDE</div></div></div>
+</section>
+<section class="page">
+  <div class="label"><div class="inner"><div class="k">Neve Rossa</div><div class="t">PERSONAGGIO</div><div class="s">Pesca una busta a caso. Aprila in disparte.</div><div class="n">6 fogli identici · non aprire prima dell'estrazione</div></div></div>
+  <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
+  <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
+<div class="pname">Gabri Lanza</div>
+<div class="ptag">«Video su Instagram, una canzone in classifica.»</div>
+<div class="pw"><div class="l">Il tuo codice</div><div class="v">CIASPOLA-19</div></div>
+<ol class="steps"><li>Apri l'app <b>Neve Rossa</b> sul tuo telefono e inserisci il codice.</li><li>Non mostrare questo foglio a nessuno. Tienilo in tasca: se il telefono si spegne, ti servirà di nuovo.</li><li>Ritaglia il badge qui sotto e attaccalo addosso con una spilla o con il nastro.</li></ol>
+<div class="badge"><div class="hi">Ciao, sono</div><div class="nm">GABRI</div></div></div>
 </section>
 <section class="page">
   <div class="label"><div class="inner"><div class="k">Neve Rossa · busta</div><div class="t">PROLOGO</div><div class="s">Si apre all'APERITIVO</div><div class="n">Quando tutti hanno aperto la propria scheda e nascosto i propri oggetti</div></div></div>
@@ -224,8 +233,8 @@ table.score td:first-child { text-align: left; font-weight: 700; }
   <div class="label"><div class="inner"><div class="k">Neve Rossa · documento</div><div class="t">D1</div><div class="s">Si apre dall'ATTO 1</div><div class="n">Non aprire prima dell'Atto 1. Se lo trovi prima, rimettilo dov'era.</div></div></div>
   <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
   <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
-<div class="postit">Il latte d'avena nel frigo è MIO.<br>Non è una richiesta,<br>è un'informazione.<br>Grazie. <svg class="sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(0 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(45 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(90 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(135 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(180 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(225 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(270 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(315 20 20)"/></svg></div>
-<p class="note" style="text-align:center;margin-top:12mm">Biglietto trovato in cucina. Scritto a penna, inchiostro verde. Niente firma: al suo posto, un piccolo sole disegnato.</p></div>
+<div class="fridge"><img src="immagini/frigo.jpg"><div class="pt"><div>Il latte d'avena nel frigo è MIO.<br>Non è una richiesta,<br>è un'informazione.<br>Grazie. <svg class="sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(0 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(45 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(90 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(135 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(180 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(225 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(270 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(315 20 20)"/></svg></div></div></div>
+<p class="note" style="text-align:center;margin-top:5mm">Biglietto trovato in cucina. Scritto a penna, inchiostro verde. Niente firma: al suo posto, un piccolo sole disegnato.</p></div>
 </section>
 <section class="page">
   <div class="label"><div class="inner"><div class="k">Neve Rossa · documento</div><div class="t">D2</div><div class="s">Si apre dall'ATTO 1</div><div class="n">Non aprire prima dell'Atto 1. Se lo trovi prima, rimettilo dov'era.</div></div></div>
@@ -287,12 +296,12 @@ chiusura: «Dieci anni dopo, siamo ancora una banda?»</div>
   <div class="label"><div class="inner"><div class="k">Neve Rossa · documento</div><div class="t">D6</div><div class="s">Si apre dall'ATTO 3</div><div class="n">Non aprire prima dell'Atto 3. Se lo trovi prima, rimettilo dov'era.</div></div></div>
   <div class="fold f1"><span>piega qui</span></div><div class="fold f2"><span>piega qui</span></div>
   <div class="content"><div class="stop">⚠ stop · se stai piegando, non leggere oltre questa riga ⚠</div>
-<div class="burn-wrap"><div class="burn">
+<div class="burnphoto"><img src="immagini/carta-bruciata.jpg"><div class="bt"><div>
 <span class="gap">[…]</span> <span class="faded">…sa che non ho mai detto a nessuno.</span> Mentre Ludo dettava le dodici parole e tutti ballavano, io le scrivevo <span class="gap">[…]</span><br>
 <span class="gap">[…]</span> e prima di chiudere la busta verde ho fatto una foto. Di nascosto. Non so nemmeno perché. Forse per <span class="gap">[…]</span><br>
 <span class="gap">[…]</span> se tra dieci anni il Fondo varrà tanto, e io avrò bisogno <span class="gap">[…]</span><br>
 <span class="gap">[…]</span> nessuno lo saprà mai. <svg class="sun" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 13 A7 7 0 0 0 20 27" fill="none" stroke="currentColor" stroke-width="2.4"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(180 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(225 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(270 20 20)"/><line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(315 20 20)"/></svg> <span class="gap">[… bruciato …]</span>
-</div></div>
+</div></div></div>
 <p class="note" style="text-align:center">Questo foglio rappresenta un frammento di carta recuperato con l'attizzatoio nella cenere della stufa del salotto, dietro la griglia, mezzo bruciato. Inchiostro verde.</p></div>
 </section><section class="page"><div class="free" style="padding:10mm 12mm">
 <h1 style="font-size:16pt">Materiale di gioco 1/2 <span class="small">(senza spoiler: puoi guardarlo e ritagliarlo)</span></h1>

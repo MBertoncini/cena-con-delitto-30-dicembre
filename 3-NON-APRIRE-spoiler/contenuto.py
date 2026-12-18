@@ -61,7 +61,10 @@ RULES = """
 - Il codice si inserisce nell'app (nella versione su carta: si prende il pacchetto con la lettera indicata). Non mostrarlo a nessuno.
 
 ## Nascondigli, prima del Prologo
-- Due turni da tre persone, in zone diverse, tre minuti per turno. La scheda di ognuno dice turno, oggetto e zona.
+- Il sacchetto con le cose da nascondere sta in salotto. Dentro ci sono **8 pezzi**: 4 oggetti e 4 fogli piegati (D1, D2, D5, D6). I fogli D3 e D4 sono già dentro la scatola di latta.
+- Non si sceglie e non è uno a testa: la scheda del personaggio dice a ognuno che cosa prendere (una o due cose), in quale zona nasconderlo e in quale turno.
+- Due turni da tre persone, in zone diverse, tre minuti per turno. Si va al sacchetto uno alla volta, si prende solo il proprio e non si commenta. Dopo il turno 1 devono restare 3 pezzi, dopo il turno 2 nessuno.
+- Quali oggetti ci sono non è un segreto. Sono segreti **il posto** dove li nascondi e **il contenuto dei fogli**, che restano chiusi.
 - Turno 1: chi non nasconde aspetta nell'ingresso, rivolto verso la porta di casa (o fuori sulla porta). Turno 2: chi non nasconde aspetta in cucina con la porta chiusa. Meglio con un po' di musica.
 - Un nascondiglio deve essere a vista o quasi, trovabile in due o tre minuti senza spostare mobili. Mai vicino a stufe, camini, candele, forni, prese elettriche o balconi, mai in valigie o borse.
 
@@ -79,7 +82,7 @@ RULES = """
 
 ## Prendere un reperto dal tavolo
 - Alcune missioni chiedono di far sparire un reperto dal tavolo. Può farlo solo chi ha quella missione, e solo quando il reperto è già sul tavolo.
-- Durante le perquisizioni e mentre si compilano le schede di voto i reperti stanno tutti nella ciotola al centro del tavolo e nessuno li tocca.
+- Durante le perquisizioni e mentre si compilano le schede di voto i reperti stanno tutti al centro del tavolo, nella ciotola o accanto se sono grandi, e nessuno li tocca.
 - Chi vede qualcuno prendere un reperto lo dice subito ad alta voce: il reperto torna sul tavolo e quella missione è fallita. Contestazioni più tarde non valgono.
 
 ## Il verbale
@@ -159,7 +162,7 @@ Gli oggetti **O2** (scatola di latta con cartellino; dentro devono esserci i fog
 
 BASE["sasha"] = """
 ## Chi sei (da leggere ad alta voce alle presentazioni)
-> «Sono Sasha Moretti. Ho lavorato due anni in una società di consulenza a Milano, poi ho avuto un burnout e ho cambiato vita. Dal 2022 ho uno studio di yoga e meditazione, si chiama Respira. Oggi pomeriggio ho acceso un po' di palo santo in salotto, spero non vi abbia dato fastidio. Nel 2016 ero qui anch'io.»
+> «Sono Sasha Moretti. Ho lavorato un anno in una società di consulenza a Milano, poi ho avuto un burnout e ho cambiato vita. Dal 2022 ho uno studio di yoga e meditazione, si chiama Respira. Oggi pomeriggio ho acceso un po' di palo santo in salotto, spero non vi abbia dato fastidio. Nel 2016 ero qui anch'io.»
 
 ## Cosa indossare
 Il badge con il nome. Se vuoi, un braccialetto di perline o una sciarpa morbida. Parla piano.
@@ -421,8 +424,8 @@ Il latte d'avena ti fa schifo, ma tutti pensano che sia la tua bevanda preferita
 - 18:47. Salta la luce. Continui a mangiare al buio.
 - Dalle 18:50 fino al ritorno della luce senti **Fede all'ingresso che impreca contro il quadro elettrico**, quasi senza pause. C'è solo un minuto di silenzio, verso le 18:51. Un paio di volte la luce torna per un secondo e salta di nuovo.
 - 18:53 circa. Qualcuno arriva dal salotto con una luce fioca ad anello puntata sul pavimento e ti urta. Il cerchio è rigido, forse una ring light; la persona dice «scusa». Rispondi «scusa» con la bocca piena e non capisci chi sia. Profuma di vaniglia.
-- 19:00. Passi dal salotto e sali al bagno di sopra a lavarti i denti (alito da speck). Al buio non vedi niente. Alle 19:03 torna la luce.
-- 19:40. Con la vaschetta vuota dello speck in tasca apri la porta della cantina, che era chiusa, e scendi per buttarla nei bidoni della plastica dove nessuno guarda. In fondo alle scale c'è Ludo. Urli. Mentre gli altri scendono, infili la vaschetta sotto un cuscino del salotto.
+- 19:00 circa. Ti sciacqui la bocca al lavello (alito da speck), sempre al buio. Fino alle 19:03, quando torna la luce, non esci mai dalla cucina.
+- 19:40. Con la vaschetta vuota dello speck in tasca apri la porta della cantina, che era chiusa, e scendi per buttarla nei bidoni della plastica dove nessuno guarda. In fondo alle scale c'è Ludo. Urli e corri su a chiamare gli altri. Mentre scendono, infili la vaschetta sotto un cuscino del salotto, poi torni giù.
 - Controlli Ludo: è morto. Il referto lo racconterai nell'Atto 1.
 
 ## Cosa puoi dire
@@ -478,17 +481,17 @@ Nel 2016 eri la persona più nerd della Banda. **Il portafoglio Bitcoin del Fond
 Il 14 novembre 2021 avevi un burnout e molti debiti. **Hai svuotato il portafoglio**: 0,82 Bitcoin, circa 45.000 euro in quel momento. Hai pagato i debiti e hai aperto lo studio Respira. A chi chiede, dici che è stato un prestito di famiglia.
 
 ## Cosa aveva scoperto Ludo
-A dicembre Ludo ha controllato il portafoglio: l'indirizzo pubblico era scritto fuori dalla busta verde. Saldo zero dal 14 novembre 2021. Si è ricordato della penna verde e dei soli. Stamattina ha aperto la capsula, ha letto la tua lettera e alle 18:15 ti ha detto all'orecchio: «Alle 18:45 in cantina. Restituisci tutto, al valore di oggi, moltiplicato per sette. Altrimenti a mezzanotte lo sanno trecentomila persone.»
+A dicembre Ludo ha controllato il portafoglio: nel 2016 si era salvato l'indirizzo pubblico, lo stesso scritto fuori dalla busta verde. Saldo zero dal 14 novembre 2021. Si è ricordato della penna verde e dei soli. Stamattina ha aperto la capsula, ha letto la tua lettera e alle 18:15 ti ha detto all'orecchio: «Alle 18:45 in cantina. Restituisci tutto, al valore di oggi, moltiplicato per sette. Altrimenti a mezzanotte lo sanno trecentomila persone.»
 
 ## Cosa è successo davvero (non dirlo mai)
 - 17:50. In cucina attacchi al frigo un biglietto: «Il latte d'avena è MIO». Penna verde, un sole al posto della firma.
 - 18:46. Dal salotto passi nell'ingresso (la porta del bagno del piano terra è chiusa: dentro c'è Fede) e scendi in cantina. Ludo ha la capsula aperta su uno scaffale e la tua lettera in mano. Ride: «Anche Gabri passerà una brutta mezzanotte. La sua lettera ce l'ho già in camera.»
-- 18:47. Blackout. Ludo: «Perfetto, sembra già una puntata.» Discutete al buio, con la torcia del suo telefono.
+- 18:47. Blackout. Ludo: «Perfetto, sembra già una puntata.» Discutete a bassa voce, in fondo alla cantina, con la torcia del suo telefono.
 - 18:51 circa. Ludo ti volta le spalle per risalire. In cima alle scale c'è il ferro da stiro di nonna Pina, il fermaporta. Lo colpisci due volte. Ludo cade giù per le scale. La porta della cantina, senza fermaporta, si richiude.
 - Dalle 18:52 alle 18:57. Con la torcia del telefono sistemi la scena come una caduta. Gli togli di mano la tua lettera e prendi la capsula. Le altre lettere e la busta verde restano dentro.
 - 18:58. Riapri la porta della cantina, che cigola, e attraversi l'ingresso. Al buio, vicino al quadro elettrico, la voce di Fede dice: «Ludo? Sei tu? Fammi luce.» Non rispondi e vai in salotto. La scatola di latta sbatacchia.
 - 18:59. In salotto butti la lettera nella stufa e nascondi la capsula. Stasera, nella casa vera, l'ha nascosta un'altra persona: non sai dove.
-- 19:00. Ti siedi sul tappeto davanti alla stufa, gambe incrociate, occhi chiusi. Le cuffiette le lasci sul cuscino da meditazione.
+- 19:00. Ti siedi sul tappeto davanti alla stufa, gambe incrociate, occhi chiusi. Le cuffiette sono ancora sul cuscino da meditazione, dove le avevi lasciate prima di scendere.
 - 19:03. Torna la luce. 19:05, scende Vale: «Tutto bene?» Rispondi «Namasté».
 
 ## La tua versione
@@ -540,7 +543,7 @@ Mentre servite il primo, Dani riferisce quello che ha visto chinandosi su Ludo a
 - In fondo, la nicchia dietro i barattoli è vuota. Sullo scaffale accanto c'è un rettangolo senza polvere, grande come una scatola di biscotti. La capsula del tempo non c'è più.
 - Il telefono di Ludo era sotto il corpo. È bloccato, ma sullo schermo si leggono le ultime notifiche:
 
-<div class="phone">Mamma, 18:10: Ludo hai acceso la stufa?? Copriti<br>Gabri, 17:58: ti prego, non stasera. ne parliamo?<br>Alex, 18:31: Dobbiamo parlare del fondo. ADESSO.<br>Promemoria, 18:40: Cantina 18:45, ultima possibilità</div>
+<div class="phone">Gabri, 17:58: ti prego, non stasera. ne parliamo?<br>Mamma, 18:10: Ludo hai acceso la stufa?? Copriti<br>Alex, 18:31: Dobbiamo parlare del fondo. ADESSO.<br>Promemoria, 18:40: Cantina 18:45, ultima possibilità</div>
 
 Ludo aveva un appuntamento in cantina alle 18:45. Non è scritto con chi.
 
@@ -605,21 +608,15 @@ Se in cucina salta fuori un biglietto sul latte d'avena, guarderanno te. Non è 
 """
 PRIV["atto1"]["fede"] = """
 ## Un ricordo che adesso torna
-Lì per lì, con la testa sul quadro elettrico, non l'avevi collegato. Ora ti torna in mente: **verso le 18:58, al buio, hai sentito cigolare la porta della cantina** (cigola da sempre; nonna Pina diceva che era l'allarme di casa). Qualcuno è salito e ti è passato accanto, a un metro, verso il salotto. Hai detto: «Ludo? Sei tu? Fammi luce.» Nessuna risposta. Passi veloci e leggeri. Avevi pensato che fosse Ludo che faceva lo scemo.
+Con la testa sul quadro elettrico non l'avevi collegato. Ora ti torna in mente: **verso le 18:58, al buio, hai sentito cigolare la porta della cantina** (cigola da sempre). Qualcuno è salito e ti è passato accanto, a un metro, verso il salotto, con passi veloci e leggeri. Hai detto: «Ludo? Sei tu? Fammi luce.» Nessuna risposta. Avevi pensato che fosse Ludo che faceva lo scemo.
 
 !w **DEVI raccontarlo a tutti** entro la fine del primo. Puoi evitare di dire quanto conosci la casa.
 
-## Il quadro elettrico
-Quando hai riattaccato la luce, la leva generale era abbassata dal salvavita, non a mano: un sovraccarico. Qualcuno aveva attaccato troppa roba a una presa. Il blackout non sembra organizzato da chi ha ucciso: chi ha colpito ne ha approfittato. Puoi dirlo quando vuoi.
-
-## Un altro dettaglio
-Chi ti è passato accanto alle 18:58 aveva addosso l'odore di palo santo del salotto. Non dice molto: nel pomeriggio in salotto ci sono passati quasi tutti.
-
-## Le chiavi
-Non sai più dove sia il tuo mazzo di chiavi con il portachiavi del Soccorso Alpino.
-
-## Il 2016
-Ricordi che le dodici parole le scrisse a mano una sola persona, mentre gli altri ballavano «Andiamo a comandare». Ti viene in mente Ludo, ma Ludo aveva una scrittura orrenda.
+## Altri dettagli (puoi dirli quando vuoi)
+- **I tonfi.** Verso le 18:51, mentre tastavi dietro le giacche in silenzio, hai sentito dei tonfi e poi una porta che sbatteva. Avevi pensato a qualcuno che inciampava al buio. Era la porta della cantina: senza il ferro da stiro si chiude da sola.
+- L'interruttore generale era scattato per un sovraccarico, non l'aveva abbassato qualcuno: troppa roba attaccata a una presa. Il blackout non sembra organizzato da chi ha ucciso, che ne ha approfittato.
+- Chi ti è passato accanto alle 18:58 sapeva di palo santo. Non dice molto: nel pomeriggio in salotto ci sono passati quasi tutti.
+- Non sai più dove sia il tuo mazzo di chiavi con il portachiavi del Soccorso Alpino.
 """
 PRIV["atto1"]["sasha"] = """
 ## Situazione
@@ -633,14 +630,10 @@ Nell'Atto 1 Fede potrebbe ricordare che alle 18:58 qualcuno è salito dalla cant
 ## La capsula
 È in salotto. Se la trovano nell'Atto 2, dentro mancherà la tua lettera. Storia possibile: «Ludo stamattina mi ha detto di averla tolta per leggerla in diretta. Magari l'ha fatto anche con altre.» È vero per Gabri. Questo lo sai solo tu.
 
-## Se esce la ciabatta bruciata
-Indica Gabri: un blackout casuale proprio mentre Ludo era in cantina.
-
-## Il biglietto del latte d'avena
-Se salta fuori, è tuo. Se qualcuno dice che è di Dani, non correggere.
-
-## Se qualcuno nota la mano vuota di Ludo
-«Avrà avuto in mano il telefono.» Il telefono era sotto il corpo, ma non tutti ci arrivano.
+## Se saltano fuori
+- **La ciabatta bruciata**: indica Gabri. Un blackout casuale proprio mentre Ludo era in cantina.
+- **Il biglietto del latte d'avena**: è tuo. Se qualcuno dice che è di Dani, non correggere.
+- **La mano vuota di Ludo**: «Avrà avuto in mano il telefono.» Era sotto il corpo, ma non tutti ci arrivano.
 """
 
 # ---------------------------------------------------------------------------
@@ -657,12 +650,9 @@ Arriva il secondo. Sono quasi le dieci. A mezzanotte Ludo avrebbe aperto la caps
 - **Perquisizione.** Zone: salotto e zona notte (solo spazi comuni, niente valigie). Ci sono **3 cose** da trovare. Sette minuti. In salotto e in zona notte potreste trovare un foglio con l'etichetta «Atto 3»: dite «trovato, è dell'Atto 3» e rimettetelo dov'era, chiuso.
 - **Verbale.**
 
-!g **Fatti accertati**
-- Ludo è stato colpito in cantina tra le 18:48 e le 18:53, durante il blackout, da dietro, con il ferro da stiro.
-- Ludo aveva un appuntamento in cantina alle 18:45.
+!g **Fatti accertati.** Restano validi quelli dell'Atto 1. Si aggiungono:
 - Durante la serata qualcuno ha frugato nella camera di Ludo.
-- La capsula è sparita dalla cantina.
-- È stata una persona tra voi sei, senza complici.
+- Chi ha ucciso ha agito senza complici.
 
 Ora ognuno legge la propria parte privata dell'Atto 2.
 """
@@ -719,7 +709,7 @@ Prima di cena hai aggiunto un ciocco nella stufa del salotto. Dietro la griglia 
 Con il portachiavi del Soccorso Alpino: è tuo. Ludo te l'aveva dato nel 2016 per le emergenze, ed è vero. Sulla chiave della cassetta della posta puoi inventare.
 
 ## Il 2016
-Ripensandoci: la busta del Fondo era verde, con un piccolo sole disegnato sopra. Le parole non le scrisse Ludo: Ludo le dettava ridendo e un'altra persona scriveva. Chi fosse non lo ricordi.
+Ripensandoci: la busta del Fondo era verde, con un piccolo sole disegnato sopra. Le parole non le scrisse Ludo, che aveva una scrittura orrenda: Ludo le dettava ridendo e un'altra persona scriveva, mentre gli altri ballavano «Andiamo a comandare». Chi fosse non lo ricordi.
 
 !w **DEVI chiedere** entro la fine del secondo, se non l'hai già fatto, a Sasha: «Alle 18:58 hai sentito qualcuno entrare in salotto?»
 """
@@ -735,9 +725,7 @@ Dentro ci sono le lettere di Alex, Dani, Vale, Fede e Ludo, e la busta verde con
 ## Se saltano fuori
 - **La vaschetta di speck**: è di Dani. Lascia che se ne accorgano da soli.
 - **Il mazzo di chiavi**: è di Fede. «Fede ha le chiavi della baita? Allora poteva entrare e uscire quando voleva, anche dalla cantina.»
-
-## Se qualcuno ammette di aver frugato nella camera di Ludo
-«Cercavate la capsula. Magari l'avete trovata, in cantina.»
+- **Chi ha frugato nella camera di Ludo**: «Cercavate la capsula. Magari l'avete trovata, in cantina.»
 """
 
 # ---------------------------------------------------------------------------
@@ -848,10 +836,10 @@ Nel 2016 fu Sasha a creare il portafoglio del Fondo e a scrivere le dodici parol
 Il 14 novembre 2021, con un burnout e molti debiti, Sasha svuotò il Fondo: 0,82 Bitcoin, circa 45.000 euro. Con quei soldi aprì lo studio Respira, raccontandolo come un prestito di famiglia. A dicembre Ludo trovò il portafoglio vuoto, si ricordò della penna verde, aprì la capsula in anticipo, lesse la lettera e diede a Sasha un ultimatum: alle 18:45 in cantina.
 
 ## Come è andata
-- 17:50. Sasha attacca al frigo il biglietto sul latte d'avena, in verde, con un sole al posto della firma. Vale la vede dalla porta del salotto.
+- 17:50. Sasha attacca al frigo il biglietto sul latte d'avena, in verde, con un sole al posto della firma. Vale vede la scena dal salotto, attraverso la porta aperta.
 - 18:46. Sasha passa dall'ingresso (in quel momento Fede è nel bagno del piano terra) e scende in cantina. Ludo ha la capsula aperta e la lettera di Sasha in mano.
 - 18:47. Blackout, causato per sbaglio da Gabri con la ciabatta sovraccarica. Ludo e Sasha discutono al buio.
-- 18:51 circa. Ludo si gira per risalire. Sasha prende il ferro da stiro in cima alle scale e lo colpisce due volte. Ludo cade. Il cuore si ferma alle 18:53. (Nello stesso minuto Fede, in silenzio, tasta dietro le giacche in piedi sulla panca.)
+- 18:51 circa. Ludo si gira per risalire. Sasha prende il ferro da stiro in cima alle scale e lo colpisce due volte. Ludo cade. Il cuore si ferma alle 18:53. La porta, senza più il fermo, sbatte e si chiude. (Nello stesso minuto Fede, in silenzio, tasta dietro le giacche in piedi sulla panca: sente i tonfi e la porta, e pensa a qualcuno che inciampa.)
 - Dalle 18:52 alle 18:57. Sasha sistema la scena come una caduta, toglie la propria lettera dalla mano di Ludo (la mano vuota notata da Dani) e prende la capsula. Intanto Gabri attraversa due volte il salotto vuoto.
 - 18:58. Sasha risale, la porta cigola, passa accanto a Fede al buio senza rispondere. La latta sbatte.
 - 18:59. In salotto la lettera finisce nella stufa (il pezzo rimasto dietro la griglia, la carta bruciata vista da Vale) e la capsula in un nascondiglio.
@@ -861,11 +849,12 @@ Il 14 novembre 2021, con un burnout e molti debiti, Sasha svuotò il Fondo: 0,82
 - **L'ora.** Smartwatch alle 18:53, blackout dalle 18:47 alle 19:03: il delitto avviene al buio.
 - **Gli alibi degli innocenti.** Alex e Vale erano insieme nella camera di Ludo (e conoscevano la scaletta prima che venisse trovata). Gabri e Dani si scontrano in cucina alle 18:53. Fede impreca all'ingresso per quasi tutto il blackout, e lo sentono sia Dani sia Gabri; un minuto di silenzio non basta per il delitto, e chi risale alle 18:58 passa accanto a Fede.
 - **L'alibi di Sasha non regge.** Alle 18:54 Gabri vede il salotto vuoto, con le cuffiette sul cuscino. Alle 18:58 qualcuno sale dalla cantina e va in salotto (Fede). Alle 19:05 dalla stufa esce carta bruciata (Vale), e dietro la griglia resta un pezzo di carta (Fede).
-- **La scrittura.** Il biglietto del frigo, la busta verde e il frammento bruciato hanno lo stesso inchiostro verde e gli stessi soli. I soli sono di Sasha (la tazza di Respira, Gabri), la penna verde era di Sasha (Alex), e Vale l'ha vista scrivere il biglietto.
+- **La scrittura.** Il biglietto del frigo, la busta verde e il frammento bruciato hanno lo stesso inchiostro verde e gli stessi soli. I soli sono di Sasha (la tazza di Respira, Gabri), la penna verde era di Sasha (Alex), e Vale ha visto Sasha scrivere il biglietto.
 - **Il movente.** Il telefono di Ludo (PIN 140816, la notte in cui scrisse «Neve a dicembre», come dice la sua lettera nella capsula): Fondo vuoto dal 2021, appuntamento alle 18:45 con chi aveva scritto le parole. La foto delle 9:14 mostra sette lettere. Quella di Gabri era nella camera di Ludo. Quella di Sasha era nella stufa.
 
 ## I segreti degli altri (per le missioni)
 Per i punti basta aver scritto la sostanza.
+
 - **Alex**: BaitBot non è un'intelligenza artificiale. Risponde Alex, e di notte il cugino Ivano.
 - **Dani**: non è vegan, mangia carne di nascosto (lo speck travestito da tofu).
 - **Gabri**: «Neve a dicembre» l'ha scritta Ludo. (Il blackout causato da Gabri non basta per la missione di Dani.)
@@ -919,9 +908,9 @@ Sul mazzo c'è anche una chiave piccola con un'etichetta scritta a mano: **«cas
 Entro l'arrivo del dolce l'oggetto va sul tavolo.
 """},
     "O4": {"atto": "atto2", "title": "Reperto: la vaschetta", "html": """
-Una vaschetta vuota di **speck dell'Alto Adige, 500 grammi**, ripulita fino all'ultima fetta. Era sotto un cuscino del salotto, con dentro la pellicola appallottolata.
+Una vaschetta vuota di **speck dell'Alto Adige, 500 grammi**. Resta solo un pezzetto di cotenna. Era sotto un cuscino del salotto, con dentro la pellicola appallottolata.
 
-Sul fondo ci sono impronte di dita unte e un pezzo di stagnola con scritto a pennarello **«TOFU AFFUMICATO»**.
+Sul fondo ci sono impronte di dita unte. Insieme c'era un pezzo di stagnola con scritto a pennarello **«TOFU AFFUMICATO»**.
 
 Per la cena di stasera nessuno ha comprato speck.
 
