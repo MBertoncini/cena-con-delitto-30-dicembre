@@ -61,4 +61,4 @@ I dettagli sono in `3-NON-APRIRE-spoiler/simulazione-3/`, con spoiler completi.
 
 ## Dopo questa serata
 
-Tutti i punti di «Cosa non va ancora» sono stati affrontati nei testi, nelle regole e nelle immagini. I voti in alto si riferiscono alla versione precedente: quella attuale non è ancora stata provata con una partita.
+Tutti i punti di «Cosa non va ancora» sono stati affrontati nei testi, nelle regole e nelle immagini. I voti in alto si riferiscono alla versione precedente. Quella corretta è stata provata nella quarta serata: vedi `recensione-simulazione-4.md`.

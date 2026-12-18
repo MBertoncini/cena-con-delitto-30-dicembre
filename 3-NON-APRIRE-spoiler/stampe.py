@@ -80,17 +80,14 @@ h1 { font-family: Georgia, serif; margin: 0 0 3mm; }
 .letters { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
 .letter { padding: 5mm 5mm 4mm; background: #fffdf6; border: .3mm solid #d8d2c0; box-shadow: .6mm .8mm 1.2mm rgba(0,0,0,.18); font-size: 11.2pt; line-height: 1.32; }
 .letter .who { font-family: "Segoe UI", sans-serif; font-size: 7.5pt; letter-spacing: .15em; text-transform: uppercase; color: #777; margin-bottom: 1.5mm; }
-.lt-alex { font-family: "Ink Free", cursive; color: #138a3c; transform: rotate(-.8deg); }
+.letters.grandi .letter { font-size: 1.22em; padding: 7mm 6mm; }
+.letters.grandi { margin-top: 8mm; align-items: start; }
 .lt-dani { font-family: "Comic Sans MS", sans-serif; color: #555; text-transform: uppercase; font-size: 9.6pt; transform: rotate(.7deg); }
 .lt-vale { font-family: "Kristen ITC", cursive; color: #6a2a8a; font-size: 10.4pt; transform: rotate(.5deg); }
 .lt-fede { font-family: "Segoe Print", cursive; color: #111; font-size: 10.2pt; transform: rotate(-.6deg); }
 .w, .w i { display: inline-block; font-style: normal; }
 .lt-ludo { font-family: "Mistral", "Rage Italic", cursive; color: #111; font-size: 13.2pt; line-height: 1.18; transform: rotate(.4deg); }
 .lt-gabri { font-family: "Segoe Script", cursive; color: #c0186a; font-size: 11pt; }
-.green-env { background: #1f7a3f; color: #fff; padding: 4mm 5mm; border-radius: 1mm; box-shadow: .6mm .8mm 1.2mm rgba(0,0,0,.25); }
-.green-env .top { font-family: "Bradley Hand ITC", cursive; font-size: 15pt; font-weight: 700; }
-.seed { background: #fffef4; color: #138a3c; padding: 3mm 4mm; margin-top: 3mm; font-family: "Bradley Hand ITC", cursive; font-size: 14pt; font-weight: 700; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1mm 4mm; }
-.seed .sun { width: 5mm; height: 5mm; }
 .capsule-h { text-align: center; font-family: Georgia, serif; font-size: 12pt; letter-spacing: .2em; text-transform: uppercase; margin-bottom: 4mm; }
 .notebook { background: #fffef8; border: .3mm solid #d8d2c0; border-left: 1mm solid #e88; padding: 3mm 5mm 3mm 7mm; box-shadow: .6mm .8mm 1.2mm rgba(0,0,0,.18);
   font-family: "Mistral", "Rage Italic", cursive; font-size: 13.4pt; line-height: 1.42; color: #111; }
@@ -117,7 +114,7 @@ table.score td:first-child { text-align: left; font-weight: 700; }
 .ballot { border: .4mm dashed #555; padding: 2.5mm 4mm; font-size: 8.4pt; height: 58mm; }
 .mappa svg { width: 100%; max-width: 120mm; display: block; margin: 2mm auto; color: #111; }
 .ballot b { font-size: 10pt; }
-.ballot .ln { border-bottom: .3mm solid #999; height: 5mm; }
+.ballot .ln { border-bottom: .3mm solid #999; height: 4.4mm; }
 .tags { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-bottom: 6mm; }
 .tag { border: .5mm dashed #333; padding: 3mm 4mm; font-size: 9pt; }
 .tag .c { font-family: Consolas, monospace; font-size: 16pt; font-weight: 800; letter-spacing: .1em; }
@@ -181,7 +178,7 @@ def page_istruzioni():
 <p class="small" style="margin-top:5mm">Totale: 20 pagine. Se una pagina esce storta o tagliata, ristampa solo quella (senza guardarla).</p>
 </div></section>"""
 
-SLIP_ALEX = """<div class="slip"><b>BAITLY S.R.L. · LETTERA D'INTENTI</b><br>Le persone che firmano dichiarano il proprio interesse a investire in Baitly, l'app che prenota i rifugi con l'intelligenza artificiale, alle condizioni che verranno presentate il 7 gennaio 2027.<br><br>Firma 1: ______________________<br><br>Firma 2: ______________________<br><br>Firma 3: ______________________</div>"""
+SLIP_ALEX = """<div class="slip"><b>BAITLY S.R.L. · LETTERA D'INTENTI</b><br>Chi firma vuole investire in Baitly, l'app che prenota i rifugi con l'intelligenza artificiale.<br><b>Dividendo:</b> se alla fine Alex risulta innocente, chi ha firmato prima dell'Atto 3 prende 1 punto.<br><br>Firma 1: ______________________<br><br>Firma 2: ______________________<br><br>Firma 3: ______________________</div>"""
 
 def page_personaggio(cid):
     name = C.NAMES[cid]; short = name.split()[0]
@@ -211,8 +208,8 @@ def pages_buste():
     out.append(page_busta("Neve Rossa · busta", "ATTO 2", "Si apre quando arriva il SECONDO", "Non prima", "atto2", """
 <ol class="steps"><li>App, capitolo <b>Atto 2</b>, parola d'ordine.</li><li>Una persona legge ad alta voce. Poi ognuno legge la propria parte privata.</li><li>Prima del dolce: perquisizione e verbale.</li></ol>"""))
     out.append(page_busta("Neve Rossa · busta", "ATTO 3", "Si apre quando arriva il DOLCE", "Non prima", "atto3", """
-<ol class="steps"><li>App, capitolo <b>Atto 3</b>, parola d'ordine.</li><li>Una persona legge ad alta voce. Si sblocca il telefono e si legge a tutti. <b>Solo dopo</b> ognuno legge la propria parte privata.</li><li>Poi: perquisizione (4 minuti), verbale, un minuto di arringa a testa, voto sulle schede.</li></ol>"""))
-    out.append(page_busta("Neve Rossa · busta", "FINALE", "Si apre SOLO DOPO IL VOTO", "Prima di aprirla leggete le schede ad alta voce e contate i voti", "finale", """
+<ol class="steps"><li>App, capitolo <b>Atto 3</b>, parola d'ordine.</li><li>Una persona legge ad alta voce. Si sblocca il telefono e si legge a tutti. <b>Solo dopo</b> ognuno legge la propria parte privata.</li><li>Poi: perquisizione (4 minuti), arringhe (fino a un minuto a testa), voto sulle schede.</li></ol>"""))
+    out.append(page_busta("Neve Rossa · busta", "FINALE", "Si apre SOLO DOPO IL VOTO", "Prima leggete i nomi sulle schede, contate i voti e ascoltate chi vuole confessare", "finale", """
 <ol class="steps"><li>App, capitolo <b>Rivelazione</b>, parola d'ordine.</li><li>Una persona preme il pulsante e legge a tutti.</li><li>Conteggio dei punti sul tabellone (ultima pagina del materiale).</li></ol>"""))
     return out
 
@@ -244,33 +241,27 @@ def _pages_documenti():
     out.append(doc_page("D2", "Si apre dall'ATTO 1", "Non aprire prima dell'Atto 1. Se lo trovi prima, rimettilo dov'era.", f"""
 <div style="display:flex;gap:8mm;align-items:flex-start;justify-content:center">
 <div class="receipt"><div class="c"><b>MEGASCONTO</b><br>discount alimentare<br>Via dei Mille 12 · Bergamo<br>P.IVA 01234567890</div><hr>
-<div class="r"><span>29/12/2026 07:42</span><span>CASSA 3</span></div><hr>{r}<hr>
+<div class="r"><span>05/12/2026 07:42</span><span>CASSA 3</span></div><hr>{r}<hr>
 <div class="r"><b>TOTALE EURO</b><b>25,82</b></div><div class="r"><span>CONTANTI</span><span>30,00</span></div><div class="r"><span>RESTO</span><span>4,18</span></div><hr>
 <div class="c">CARTA FEDELTÀ: BONETTI V.<br>Punti 2026: 18.420<br>Livello: CLIENTE PLATINO ★<br>Grazie per la fedeltà!<br>«Il vero lusso è risparmiare»</div></div>
 <div style="width:60mm"><div class="scribble">trovato nel cestino sul retro di Dolce Vale<br>puntata: «Dolce Vita?»<br>L.</div>
 <p class="note">Scontrino trovato in cucina. Sul retro, una scritta a penna blu.</p></div></div>"""))
-    # D3 lettere (Alex, Dani, Vale)
+    # D3 lettere (Dani, Vale)
     out.append(doc_page("D3", "Si apre dall'ATTO 2", "Sta dentro la scatola di latta. Si apre quando la scatola viene trovata.", """
 <div class="capsule-h">Capsula del tempo · Banda della Baita · 30/12/2016</div>
-<div class="letters">
-<div class="letter lt-alex"><div class="who">lettera · Alex</div>30/12/2016<br>Alex del futuro, ciao. La cosa che non ho mai detto a nessuno: il mio record a Flappy Bird non è 312. È 9. NOVE. Lo screenshot l'ho preso dal telefono di mio cugino Ivano.<br>Altra cosa: fra dieci anni voglio fare i milioni senza fare niente. Se ce l'hai fatta, chiamami. Se no, chiama Ivano.<br>(la penna verde non è mia, la sto rubando a qualcuno ahah)</div>
+<div class="letters grandi">
 <div class="letter lt-dani"><div class="who" style="text-transform:uppercase">lettera · Dani</div>30-12-2016. LA COSA CHE NON HO MAI DETTO A NESSUNO: IL VASO CINESE DI NONNA PINA, QUELLO NELL'INGRESSO, L'HO ROTTO IO CON UNA PALLONATA AD AGOSTO. HO DATO LA COLPA AL GATTO, BRONTOLO. BRONTOLO, PERDONAMI.<br>P.S. DA GRANDE STUDIERÒ MEDICINA E MANGERÒ SANO. SECONDO ME NO.<br>— DANI</div>
-<div class="letter lt-vale" style="grid-column:1 / span 2"><div class="who">lettera · Vale</div>30 dicembre 2016 ✿ La cosa che non ho mai detto a nessuno: in gita a Barcellona il prof. Vianello non ha «perso» il portafoglio. L'ho trovato io sul pullman e con i suoi soldi ho comprato quattordici churros. Poi l'ho rimesso nella sua giacca. Ogni volta che vedo un churro mi sento in colpa.<br>Da grande aprirò una pasticceria e farò tutto con le mie mani. TUTTO. Giuro. — Vale ✿</div>
+<div class="letter lt-vale"><div class="who">lettera · Vale</div>30 dicembre 2016 ✿ La cosa che non ho mai detto a nessuno: in gita a Barcellona il prof. Vianello non ha «perso» il portafoglio. L'ho trovato io sul pullman e con i suoi soldi ho comprato quattordici churros. Poi l'ho rimesso nella sua giacca. Ogni volta che vedo un churro mi sento in colpa.<br>Da grande aprirò una pasticceria e farò tutto con le mie mani. TUTTO. Giuro. — Vale ✿</div>
 </div>
 <p class="note">Lettere trovate nella capsula, ognuna nella sua busta bianca con il nome. Continua nel foglio D4.</p>"""))
-    # D4 lettere (Fede, Ludo) + busta verde
-    words = ["baita", "slitta", "fiocco", "mirtillo", "stufa", "cometa", "abete", "rifugio", "cioccolata", "scintilla", "lanterna", "polenta"]
-    seed = "".join('<div>%s</div>' % mano('%d%s %s' % (i + 1, SUN, w), 40 + i) for i, w in enumerate(words))
-    out.append(doc_page("D4", "Si apre dall'ATTO 2", "Sta dentro la scatola di latta. Si apre quando la scatola viene trovata.", f"""
+    # D4 lettere (Fede, Ludo). La busta verde non c'e': l'ha bruciata Sasha
+    out.append(doc_page("D4", "Si apre dall'ATTO 2", "Sta dentro la scatola di latta. Si apre quando la scatola viene trovata.", """
 <div class="capsule-h">Capsula del tempo · Banda della Baita · 30/12/2016</div>
-<div class="letters">
+<div class="letters grandi">
 <div class="letter lt-fede"><div class="who">lettera · Fede</div>30/12/16 — Ok. Confesso. Non so frenare con gli sci. So scendere, ma frenare no. Ogni volta mi butto per terra e dico che è «una tecnica di arresto avanzata». Ci cascano tutti.<br>Da grande insegnerò sci, così nessuno scoprirà mai la verità. — Fede ⛷</div>
-<div class="letter lt-ludo"><div class="who">lettera · Ludo</div>30/12/2016 — Io, Ludo, custode della capsula. Fra dieci anni saremo famosi, ricchi, o almeno simpatici. Il Fondo della Banda: 700 euro in Bitcoin, idea mia (ridete, ridete). Le dodici parole sono nella busta verde: le ha scritte chi ha la calligrafia più bella, quindi non io. Nessuno le tocchi fino al 2026!<br>La cosa che non ho mai detto a nessuno: la canzone di stasera, «Neve a dicembre», l'ho scritta quest'estate, la notte del 14 agosto, sul balcone di questa baita, per una persona di questa stanza. Non dirò mai per chi. — Ludo</div>
+<div class="letter lt-ludo"><div class="who">lettera · Ludo</div>30/12/2016 — Io, Ludo, custode della capsula. Fra dieci anni saremo famosi, ricchi, o almeno simpatici. Il Fondo della Banda: 700 euro in Bitcoin, idea mia (ridete, ridete). Le dodici parole sono nella busta verde, qui dentro: le ha scritte chi ha la calligrafia più bella, quindi non io. Nessuno le tocchi fino al 2026!<br>La cosa che non ho mai detto a nessuno: la canzone di stasera, «Neve a dicembre», l'ho scritta quest'estate, la notte del 14 agosto, sul balcone di questa baita, per una persona di questa stanza. Non dirò mai per chi. — Ludo</div>
 </div>
-<div class="green-env" style="margin-top:5mm"><div class="top">FONDO DELLA BANDA {SUN} NON APRIRE FINO AL 30/12/2026</div>
-<div style="font-size:8pt;opacity:.9">indirizzo pubblico: 1BnDa7xQe4LmZ2pK9wR3tYv8sHcJ6uF5zK</div>
-<div class="seed">{seed}</div></div>
-<p class="note">Busta verde trovata nella capsula, con dentro un cartoncino: dodici parole scritte a penna verde, un piccolo sole accanto a ogni numero.</p>"""))
+<p class="note">Lettere trovate nella capsula, ognuna nella sua busta bianca con il nome. Nella scatola non c'è altro.</p>"""))
     # D5 cartellina: scaletta + lettera di Gabri
     out.append(doc_page("D5", "Si apre dall'ATTO 3", "Non aprire prima dell'Atto 3. Se lo trovi prima, rimettilo dov'era.", """
 <div style="display:grid;grid-template-columns:1.35fr 1fr;gap:5mm">
@@ -280,12 +271,13 @@ def _pages_documenti():
 2) VALE: lo scontrino!!<br>
 3) DANI: porchetta-gate<br>
 4) FEDE: bolletta di febbraio?!<br>
-5) GABRI: la canzone (lettera presa)<br>
+5) GABRI: la canzone<br>
 6) FINALE: la busta verde e il FONDO.<br>&nbsp;&nbsp;&nbsp;ultima possibilità alle 18:45, se no in diretta<br>
+da leggere in onda: le lettere di Alex e di Gabri. Le altre restano giù<br>
 chiusura: salutare mamma, ringraziare lo sponsor (materassi)</div>
 <div class="letter lt-gabri"><div class="who">lettera · Gabri</div>30.12.2016 ♡ La cosa che non ho mai detto a nessuno: stasera Ludo ha suonato una canzone sua, «Neve a dicembre», ed è la cosa più bella che abbia mai sentito. Mentre tutti cantavano l'ho ricopiata sul diario, parola per parola.<br><i>«Neve a dicembre, cadi piano, / che domani non c'è, / tieni il tempo nella mano / come un fiocco su di te»</i><br>Un giorno la canterò io, su un palco vero, e Ludo non se lo ricorderà nemmeno. Scusa Ludo. Pentimento: zero. ♡ Gabri</div>
 </div>
-<p class="note">Cartellina trovata nella camera di Ludo: dentro, un foglio di quaderno scritto da Ludo e una lettera del 2016 nella sua busta bianca.</p>"""))
+<p class="note">Cartellina trovata nella camera di Ludo: dentro, un foglio di quaderno scritto da Ludo e una sola lettera del 2016, nella sua busta bianca.</p>"""))
     # D6 frammento bruciato: il testo continua sotto la bruciatura, che lo taglia davvero
     righe = ["La cosa che non ho mai detto a nessuno. Mentre Ludo dettava",
              "ridendo e tutti ballavano, le dodici parole le scrivevo io,",
@@ -297,36 +289,37 @@ chiusura: salutare mamma, ringraziare lo sponsor (materassi)</div>
              "Scherzo. Tanto nessuno lo sapr\u00e0 mai. Ciao, " + SUN]
     out.append(doc_page("D6", "Si apre dall'ATTO 3", "Non aprire prima dell'Atto 3. Se lo trovi prima, rimettilo dov'era.", f"""
 <div class="burnphoto"><div class="bt">{"<br>".join(mano(r, 60 + n, .6) for n, r in enumerate(righe))}</div><img src="immagini/bruciatura.png"></div>
-<p class="note" style="text-align:center">Recuperato dalla stufa del salotto, dietro la griglia. Inchiostro verde.</p>"""))
+<p class="note" style="text-align:center">Recuperato dalla stufa del salotto, dietro la griglia. Inchiostro verde. Lì accanto, un pezzetto di busta verde.</p>"""))
     return out
 
 # ---------------------------------------------------------------------------
 def ballots_html():
     b = ""
     for i in range(6):
-        b += """<div class="ballot"><b>SCHEDA DI VOTO</b><div class="small">Il mio personaggio:</div><div class="ln"></div>
+        b += """<div class="ballot"><b>SCHEDA DI VOTO</b> <span class="small">(sul retro le risposte delle missioni)</span><div class="small">Il mio personaggio:</div><div class="ln"></div>
 <div class="small">Chi è colpevole (+3). Se sei tu: la persona che cerchi di far accusare.</div><div class="ln"></div><div class="small">Movente (+2):</div><div class="ln"></div>
-<div class="small">Tre prove (+1 l'una): oggetti, orari, testimoni.</div><div class="ln"></div><div class="ln"></div><div class="small">Sul retro: le risposte richieste dalle missioni.</div></div>"""
+<div class="small">Tre prove (+1 l'una): oggetti, orari, testimoni.</div><div class="ln"></div><div class="ln"></div><div class="small">Spareggio, somma dei sei totali (30-90): __________</div></div>"""
     return b
 
 def verbale_tabellone_page(titolo):
     nomi = [C.NAMES[c].split()[0] for c in C.ORDER_BASE]
     head = "".join(f"<th>{e(n)}</th>" for n in nomi)
-    vrows = "".join(f"<tr><td>{a}</td>" + "".join("<td style='height:13mm'></td>" for _ in nomi) + "<td></td></tr>" for a in ("Prologo", "Atto 1", "Atto 2", "Atto 3"))
+    vrows = "".join(f"<tr><td>{a}</td>" + "".join("<td style='height:13mm'></td>" for _ in nomi) + "<td></td></tr>" for a in ("Prologo", "Atto 1", "Atto 2"))
     rows = "".join(f"<tr><td>{e(C.NAMES[c])}</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>" for c in C.ORDER_BASE)
     return f"""<section class="page"><div class="free" style="padding:9mm 11mm">
 <h1 style="font-size:15pt">{titolo}</h1>
 <h3 style="margin:1mm 0">Verbale per i carabinieri</h3>
-<p class="small">Alla fine di ogni capitolo, prima della portata successiva: al tre ognuno indica con il dito la persona che sospetta di più. Nella riga del capitolo si scrive, sotto il nome di ciascuno, chi ha indicato. Nell'ultima colonna il nome più indicato (a pari merito, tutti). Il foglio resta sul tavolo: alla fine serve per i punti.</p>
+<p class="small">Alla fine del Prologo, dell'Atto 1 e dell'Atto 2, prima della portata successiva: al tre ognuno indica con il dito la persona che sospetta di più. Nella riga del capitolo si scrive, sotto il nome di ciascuno, chi ha indicato. Nell'ultima colonna il nome più indicato (a pari merito, tutti). Il foglio resta sul tavolo: alla fine serve per i punti.</p>
 <table class="score" style="font-size:9pt"><tr><th style="width:18mm">Capitolo</th>{head}<th>A verbale</th></tr>{vrows}</table>
 <h3 style="margin:5mm 0 1mm">Tabellone dei punti</h3>
 <table class="score" style="font-size:9.5pt"><tr><th>Personaggio</th><th>Colpevole<br>(+3)</th><th>Movente<br>(+2)</th><th>Prove<br>(max +3)</th><th>Fiuto, Atti 1 e 2<br>(max +2)</th><th>Missioni</th><th>Totale</th></tr>{rows}</table>
 <ul class="steps" style="margin-top:3mm;font-size:9.5pt">
-<li><b>Scheda di voto</b>: confrontata con la Rivelazione. Chi è colpevole non prende punti dalla scheda: conta solo per la sua missione.</li>
+<li><b>Scheda di voto</b>: confrontata con la Rivelazione. Chi è colpevole non prende punti dalla scheda né dal verbale, solo dalle missioni.</li>
 <li><b>Fiuto</b>: un punto per l'Atto 1 e uno per l'Atto 2, se nel verbale hai indicato la persona colpevole.</li>
 <li><b>Missioni</b>: ognuno legge le proprie e dichiara quali ha completato; si applica il criterio scritto nella missione.</li>
 <li><b>Reperti presi dal tavolo</b>: valgono solo se nessuno ha detto subito «ti ho visto». Durante perquisizioni e voto i reperti stanno nella ciotola e non si toccano.</li>
-<li><b>Parità</b>: vince chi aveva indicato la persona colpevole già nel Prologo; poi ex aequo.</li>
+<li><b>Segreti</b>: scritto giusto +2, giusto a metà +1. Nei casi dubbi decide il tavolo.</li>
+<li><b>Spareggio</b>: si sommano i punti di tutti e sei. A parità vince chi sulla scheda ha scritto il numero più vicino.</li>
 </ul>
 </div></section>"""
 

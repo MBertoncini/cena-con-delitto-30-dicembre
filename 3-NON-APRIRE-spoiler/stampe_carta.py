@@ -130,7 +130,7 @@ def foto(nome, h, cap=""):
     return f'<div class="foto"><img src="immagini/{nome}.jpg" style="height:{h}mm">{c}</div>'
 
 MEMO = {
-    "alex": ("alex", "BaitBot non dorme mai. Tu ogni tanto sì.", 72),
+    "alex": ("alex", "Ore 3:12. BaitBot è in linea.", 72),
     "dani": ("dani", "La sagra, ottobre. «Il corpo è un tempio.»", 100),
     "gabri": ("gabri", "30 dicembre 2016. Il diario era il tuo, la canzone no.", 84),
     "vale": ("vale", "Prima e dopo. La differenza è 27 euro.", 74),
@@ -217,7 +217,7 @@ def build():
     parts = []
     # ---- 1. senza spoiler, B/N
     parts.append(con_mark(stampe.verbale_tabellone_page("Verbale e tabellone"), "VERBALE"))   # retro delle istruzioni
-    parts.append('<section class="pkt regole"><span class="mk">PKTID-REGOLE-END</span><h2>Neve Rossa · regole</h2>' + md(regole_carta()) + md(C.HOWTO) + '</section>')
+    parts.append('<section class="pkt regole"><span class="mk">PKTID-REGOLE-END</span><h2>Neve Rossa · regole</h2>' + md(regole_carta()) + md(C.HOWTO.split('\nGli orari')[0]) + '</section>')
     parts.append(con_mark(f"""<section class="page"><div class="free" style="padding:10mm 12mm">
 <h1 style="font-size:16pt">Schede di voto <span class="small">(senza spoiler)</span></h1>
 <p class="small">Da ritagliare: una a testa, si compilano dopo il dolce.</p>
@@ -258,7 +258,7 @@ def build():
     parts.append(pkt("PUB-TELEFONO", comune, "TELEFONO", "Si apre solo nell'Atto 3", "Quando qualcuno dice ad alta voce un PIN di sei cifre. Chi apre legge solo la prima riga.",
                      f'<div class="big">PIN giusto: {C.PIN}</div><p style="text-align:center"><b>Se il PIN detto ad alta voce non è questo, richiudete subito senza leggere oltre.</b></p><p style="text-align:center">Se è giusto, il contenuto è sul foglio successivo.</p></section>' + RETRO + '<section class="pkt"><h2>Il telefono di Ludo</h2><p>Chi ha aperto la busta legge tutto ad alta voce.</p>'
                      + md(C.PHONE) + foto("telefono", 108)) + RETRO)
-    parts.append(pkt("PUB-FINALE", comune, "FINALE", "Si apre SOLO DOPO IL VOTO", "Prima di aprirla leggete le schede ad alta voce e contate i voti",
+    parts.append(pkt("PUB-FINALE", comune, "FINALE", "Si apre SOLO DOPO IL VOTO", "Prima leggete i nomi sulle schede, contate i voti e ascoltate chi vuole confessare",
                      "<h2>Rivelazione</h2>" + adatta(md(C.FINALE_SHARED.split("!w")[0])) + sub(md(C.FINALE_REVEAL), [("<h3>Dopo</h3>", '<h3 style="break-before:page">Dopo</h3>')])) + RETRO)
     for i, d in enumerate(stampe.pages_documenti()):
         parts.append(con_mark(d, f"DOC-D{i + 1}") + RETRO)
@@ -340,7 +340,7 @@ def controlla(doc_html):
 
 def zone(pdf):
     st, tot = page_index(pdf)
-    bianche = sum("retro lasciato bianco" in t for t in testi(pdf))
+    bianche = sum("retro lasciato bianco" in t for t in testi(pdf)[1:])   # la prima pagina nomina la scritta ma non e' bianca
     primo_mezzo = min(v for k, v in st.items() if re.fullmatch(r"P[A-F]-atto\d", k))
     z = {"libere": st["SCHEDE"] + 2, "interi": primo_mezzo, "tot": tot, "bianche": bianche}
     return z, st

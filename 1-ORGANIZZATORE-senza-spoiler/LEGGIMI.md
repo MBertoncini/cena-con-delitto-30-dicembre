@@ -68,7 +68,7 @@ Quali sono gli oggetti non è un segreto, quindi puoi portarli e vederli anche s
 ## 5. Versione su carta
 
 ### Il PDF (82 pagine, 41 fogli fronte-retro)
-La prima pagina elenca tutto, con le pagine da tagliare a metà (61-82). Le 30 pagine con scritto «retro lasciato bianco» vanno lasciate: tengono ogni pacchetto sul proprio foglio. Le pagine 1-6 non contengono niente della storia: le puoi guardare. Cosa c'è dentro:
+La prima pagina elenca tutto, con le pagine da tagliare a metà (61-82). Le 29 pagine con scritto «retro lasciato bianco» vanno lasciate: tengono ogni pacchetto sul proprio foglio. Le pagine 1-6 non contengono niente della storia: le puoi guardare. Cosa c'è dentro:
 - **Regole, schede di voto, verbale e tabellone** (pagine 2-6): non si piegano. Il verbale è dietro il foglio delle istruzioni. Si ritagliano solo le schede di voto.
 - **PERSONAGGIO** (6 pacchetti identici, un foglio ciascuno): ognuno in una busta identica. Si mescolano e si pescano all'arrivo. Dentro, ognuno trova la lettera del proprio mazzetto.
 - **Buste comuni** (6 pacchetti: Prologo, Atto 1, Atto 2, Atto 3, Telefono, Finale): le tiene chi organizza, si aprono quando lo dice l'etichetta.
@@ -94,9 +94,9 @@ Gli oggetti veri non sono nel PDF: cosa farne è spiegato nella sezione 3.
 | 20:05 | Aperitivo, Prologo | Busta del Prologo, lettura, parti private, presentazioni, un giro di domande (una a testa, ognuno a una persona diversa), verbale. |
 | 20:45 | Primo, Atto 1 | Busta, lettura, parti private. Prima del secondo: perquisizione e verbale. |
 | 21:35 | Secondo, Atto 2 | Come sopra. Mentre si sparecchia si nascondono gli ultimi due fogli. |
-| 22:20 | Dolce, Atto 3 | Busta, lettura, telefono. Solo dopo il telefono le parti private. Poi perquisizione breve (4 minuti) e verbale. |
-| 23:05 | Arringhe e voto | Un minuto a testa: chi accusi, perché, e il tuo secondo nome. Poi le schede nella ciotola. |
-| 23:25 | Rivelazione | Prima si leggono le schede e si contano i voti, poi busta finale, soluzione, conteggio dei punti. Fine verso le 23:50. |
+| 22:20 | Dolce, Atto 3 | Busta, lettura, telefono. Solo dopo il telefono le parti private. Poi perquisizione breve (4 minuti). Niente verbale: si passa alle arringhe. |
+| 23:05 | Arringhe e voto | Fino a un minuto a testa: chi accusi e perché, senza ripetere le prove già dette. Poi le schede nella ciotola. |
+| 23:25 | Rivelazione | Prima si leggono i nomi sulle schede e si contano i voti, poi busta finale, soluzione, conteggio dei punti. Fine verso le 23:50. |
 
 Gli orari li decide la cena. Perquisizioni e verbale stanno bene nei tempi morti, mentre si prepara la portata successiva. Gli orari della storia non coincidono con quelli veri.
 
@@ -107,11 +107,12 @@ Gli orari li decide la cena. Perquisizioni e verbale stanno bene nei tempi morti
 - In perquisizione chi trova qualcosa dice subito «trovato» e l'etichetta; finita la ricerca lo legge a tutti. Chi ha nascosto qualcosa può cercare, ma non tocca il proprio nascondiglio.
 - Durante perquisizioni e voto i reperti stanno al centro del tavolo (nella ciotola o accanto, se sono grandi) e non si toccano.
 - Le indicazioni «DEVI» vanno eseguite entro la fine della portata; se sono già state fatte, sono fatte. «Una domanda per te» è solo un suggerimento.
-- Verbale: alla fine di ogni capitolo, al tre, ognuno indica chi sospetta di più. Si scrive l'indicazione di ciascuno.
-- Voto: colpevole +3, movente +2, fino a tre prove (+1 ciascuna). Anche chi è colpevole compila la scheda, ma non ne prende punti.
+- Verbale: alla fine del Prologo, dell'Atto 1 e dell'Atto 2, al tre, ognuno indica chi sospetta di più. Si scrive l'indicazione di ciascuno.
+- Voto: colpevole +3, movente +2, fino a tre prove (+1 ciascuna). Anche chi è colpevole compila la scheda, ma non prende punti né da quella né dal verbale: solo dalle proprie missioni.
 - Il proprio segreto si può confessare quando si vuole: costa solo i punti di quella missione.
 - Fiuto: +1 per l'Atto 1 e +1 per l'Atto 2 a chi nel verbale aveva indicato la persona colpevole.
-- Parità: vince chi l'aveva indicata già nel Prologo; poi ex aequo.
+- Segreto di un altro scritto giusto: +2. Giusto a metà: +1. Nei casi dubbi decide il tavolo.
+- Spareggio: sulla scheda ognuno scrive quanto farà la somma dei punti di tutti e sei. A parità vince chi ci è andato più vicino.
 - La stessa domanda non si fa due volte alla stessa persona nello stesso capitolo.
 
 ## 8. La casa

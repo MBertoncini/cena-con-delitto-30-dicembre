@@ -160,5 +160,41 @@ Riferimento: `simulazione-3/analisi.md`. Colpevole e movente non cambiano.
 ## Non corretto
 - I segreti dei personaggi restano costruiti allo stesso modo: cambiarli vuol dire riscrivere il gioco.
 
+## Verifica
+- La versione 5 è stata provata nella quarta serata: vedi `simulazione-4/analisi.md`.
+
+
+# Versione 6, dopo la quarta simulazione (SPOILER)
+
+Riferimento: `simulazione-4/analisi.md`. Colpevole e movente non cambiano.
+
+## Il dubbio fino al dolce
+- **La busta verde non è più nella capsula**: Sasha l'ha bruciata. Nell'Atto 2 nessuno può confrontare la scrittura, e chi l'ha presa sembra voler il Fondo. Risolve anche l'errore più segnalato (perché lasciarla lì).
+- **Nella capsula mancano tre lettere**, non due. Quella di Alex è in tasca ad Alex: l'ha trovata in camera di Ludo, Vale l'ha visto. È in verde e dice «Se il Fondo varrà qualcosa, me lo prendo tutto io».
+- **La scatola era nel sottoscala**, dove passa chiunque vada di sopra, non accanto al tappeto di Sasha.
+- **Atto 3 in tre tempi**: telefono, poi lettera di Alex e altre testimonianze, poi perquisizione. Il video di Gabri si racconta solo dopo la perquisizione.
+- **Perché non Alex**: alle 16:00 voleva ancora dividere il Fondo (Fede l'ha sentito). La scaletta dice che Ludo aveva tolto solo due lettere.
+- **Meno prove**: via la carta bruciata di Vale e il coperchio di Fede nell'Atto 3. I duecento euro di Sasha sono a scelta di Alex.
+
+## Errori
+- Ferro: è Ludo a chiedere di portarlo giù. Rivelazione: spiegati scatola, busta verde e «dirglielo a voce».
+- Lettera e straccio bruciati alle 18:59, non nei due minuti dopo le 19:03.
+- Sasha: nuove risposte su lettera mancante e mano chiusa.
+- Ludo era alla baita dal giorno prima (foto delle 9:14). Buste con i nomi scritti da nonna Pina. Scontrino del 5 dicembre.
+- Speck con la sua vaschetta. Segreto di Alex: i soldi non ne fanno parte. Dani non anticipa più la deduzione sulle 18:58.
+
+## Regole e punti
+- Il colpevole non prende punti dal verbale: scritto nelle Regole. Fiuto riscritto.
+- Segreto giusto a metà: +1. Definito che cosa vuol dire ammetterlo. «Te la compro se…» vale.
+- Investitori: chi firma prima dell'Atto 3 scommette su Alex e prende +1.
+- Sasha: «Fumo negli occhi» vale +2 per capitolo; «Il finale» (confessione, +2) al posto dell'«Avvocato».
+- Spareggio: somma dei punti di tutti e sei, scritta sulla scheda.
+
+## Tagli
+- Secondo nome, verbale dell'Atto 3, «Fatti accertati» dell'Atto 2, lettura integrale delle schede, frasi segnalate.
+
+## Non corretto
+- Restano la simmetria tra i personaggi, le foto di ferro e camera, i grassetti nei fogli privati e le scritture da carattere tipografico.
+
 ## Non verificato
-- La versione 5 non è stata provata con una partita.
+- La versione 6 non è stata provata con una partita.

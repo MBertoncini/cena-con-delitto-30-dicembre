@@ -5,7 +5,7 @@ Markup leggero (convertito da genera.py):
   # Titolo -> h2      ## Sottotitolo -> h3      - voce -> elenco      > citazione
   !! box verde       !w box rosso              !g box oro            ---  riga
   **grassetto**  *corsivo*      righe che iniziano con <  -> HTML grezzo
-Versione 5 (correzioni dopo la terza simulazione): vedi changelog-correzioni.md
+Versione 6 (correzioni dopo la quarta simulazione): vedi changelog-correzioni.md
 """
 
 TITLE = "Neve Rossa"
@@ -64,7 +64,7 @@ RULES = """
 
 ## Nascondigli, prima del Prologo
 - Il sacchetto con le cose da nascondere sta in salotto. Dentro ci sono **8 pezzi**: 4 oggetti e 4 fogli piegati (D1, D2, D5, D6). I fogli D3 e D4 sono già dentro la scatola di latta.
-- Non si sceglie e non è uno a testa: la scheda del personaggio dice a ognuno che cosa prendere (una o due cose), in quale zona nasconderlo e in quale turno.
+- La scheda del personaggio dice a ognuno che cosa prendere (una o due cose), in quale zona nasconderlo e in quale turno.
 - I fogli D5 e D6 si prendono subito, ma chi li ha li tiene in tasca, chiusi, e li nasconde solo mentre si sparecchia il secondo.
 - Due turni da tre persone, in zone diverse, tre minuti per turno. Si va al sacchetto uno alla volta, si prende solo il proprio e non si commenta. Dopo il turno 1 devono restare 3 pezzi, dopo il turno 2 nessuno.
 - Quali oggetti ci sono non è un segreto. Sono segreti **il posto** dove li nascondi e **il contenuto dei fogli**, che restano chiusi.
@@ -73,9 +73,9 @@ RULES = """
 
 ## Capitoli e domande
 - Prologo con l'aperitivo, Atto 1 con il primo, Atto 2 con il secondo, Atto 3 con il dolce. Poi voto e Rivelazione.
-- «DEVI dire»: va detto entro la fine della portata. Se l'hai già detto, è fatto.
+- «DEVI dire»: va detto entro la fine della portata, o nel momento scritto sul foglio. Se l'hai già detto, è fatto.
 - «Una domanda per te»: è un suggerimento. Se l'ha già fatta qualcuno, saltala o fanne un'altra.
-- La stessa domanda non si fa due volte alla stessa persona nello stesso capitolo: chi ha già risposto dice «già detto».
+- La stessa domanda non si ripete alla stessa persona nello stesso capitolo: «già detto».
 - Le informazioni si riferiscono a voce. Lo schermo o il foglio privato non si mostrano.
 
 ## Perquisizioni
@@ -91,18 +91,18 @@ RULES = """
 - Chi vede qualcuno prendere un reperto lo dice subito ad alta voce: il reperto torna sul tavolo e quella missione è fallita. Contestazioni più tarde non valgono.
 
 ## Il verbale
-- Alla fine di ogni capitolo, prima della portata successiva, si compila il verbale (foglio stampato). Al tre ognuno indica con il dito la persona che sospetta di più, e nella riga del capitolo si scrive l'indicazione di ciascuno.
-- Va «a verbale» il nome più indicato (a pari merito, tutti i nomi pari).
+- Alla fine del Prologo, dell'Atto 1 e dell'Atto 2, prima della portata successiva, si compila il verbale (foglio stampato). Nell'Atto 3 no: si passa alle arringhe. Al tre ognuno indica con il dito la persona che sospetta di più. Si scrivono l'indicazione di ciascuno e il nome più indicato (a pari merito, tutti).
 
 ## Voto
-- Dopo il dolce, un minuto di arringa a testa: chi accusi, perché, e chi sarebbe il tuo secondo nome. Poi ognuno compila la scheda di voto: chi è colpevole (+3), il movente (+2), fino a tre prove (+1 ciascuna). Una prova è un oggetto, un orario o una testimonianza che porta a quella persona. Sul retro le risposte richieste dalle missioni.
-- Anche chi è colpevole compila la scheda, così nessuno se ne accorge, ma ci scrive la persona che ha cercato di far accusare. Dalla scheda non prende punti: guadagna con le proprie missioni.
+- Dopo il dolce, fino a un minuto di arringa a testa: chi accusi e perché. Non ripetere le prove già dette da altri. Poi ognuno compila la scheda di voto: chi è colpevole (+3), il movente (+2), fino a tre prove (+1 ciascuna). Una prova è un oggetto, un orario o una testimonianza che porta a quella persona. Sul retro le risposte richieste dalle missioni.
+- Anche chi è colpevole compila la scheda, così nessuno se ne accorge, ma ci scrive la persona che ha cercato di far accusare. Non prende punti dalla scheda né dal verbale, solo dalle proprie missioni.
 
 ## Punti
-- Si contano la scheda di voto, il verbale e le missioni di ciascuno (sono nella parte privata del Prologo). Ognuno legge le proprie e dichiara quali ha completato; gli altri controllano con il criterio scritto nella missione.
-- **Fiuto**: +1 per ogni capitolo tra Atto 1 e Atto 2 in cui hai indicato la persona colpevole. Prologo e Atto 3 non danno punti.
+- Si contano la scheda di voto, il verbale e le missioni (sono nella parte privata del Prologo). Ognuno legge le proprie e dichiara quali ha completato.
+- **Fiuto**: +1 se hai indicato la persona colpevole nel verbale dell'Atto 1, +1 se l'hai indicata in quello dell'Atto 2.
+- **Ammettere un segreto** vuol dire dirlo tu, con parole tue. Se lo dice un altro e tu neghi, scherzi o cambi discorso, non l'hai ammesso. Un segreto scritto giusto a metà vale 1 punto invece di 2. Nei casi dubbi decide il tavolo.
 - Il proprio segreto si può confessare quando si vuole: costa solo i punti della missione. Anche chi è colpevole può confessare: i voti restano validi.
-- A parità vince chi aveva indicato la persona colpevole già nel Prologo; poi ex aequo.
+- **Spareggio**: sulla scheda di voto ognuno scrive quanto farà la somma dei punti di tutti e sei. A parità vince chi ci è andato più vicino.
 
 ## Altro
 - Chi ha ucciso ha agito senza complici. Nessuno è entrato da fuori.
@@ -113,15 +113,15 @@ HOWTO = """
 ## Scaletta (circa quattro ore e mezza)
 - **Arrivo, 15 minuti.** Si leggono le regole essenziali (il riquadro in cima alle Regole).
 - **Estrazione, 10 minuti.** Sei buste uguali, mescolate. Ognuno ne pesca una, si apparta e apre la propria scheda.
-- **Nascondigli, 10 minuti.** Due turni da tre persone, come scritto nelle schede.
+- **Nascondigli, 10 minuti.** Due turni da tre persone.
 - **Aperitivo, Prologo, 40 minuti.** Busta del Prologo, lettura, parti private, presentazioni, un giro ordinato di domande, verbale.
 - **Primo, Atto 1, 50 minuti.** Busta, lettura, parti private. Prima del secondo: perquisizione e verbale.
 - **Secondo, Atto 2, 45 minuti.** Come sopra. Mentre si sparecchia, chi ha in tasca D5 o D6 li nasconde.
-- **Dolce, Atto 3, 45 minuti.** Busta, lettura, telefono, parti private, perquisizione breve, verbale.
-- **Arringhe e voto, 20 minuti.** Un minuto a testa, poi le schede nella ciotola.
+- **Dolce, Atto 3, 45 minuti.** Busta, lettura, telefono, parti private, perquisizione breve.
+- **Arringhe e voto, 15 minuti.** Fino a un minuto a testa, poi le schede nella ciotola.
 - **Rivelazione e punti, 25 minuti.**
 
-Gli orari li decide la cena. Quelli della storia (18:47, 19:40…) non coincidono con l'ora vera.
+Gli orari della storia (18:47, 19:40…) non coincidono con l'ora vera.
 """
 
 # ---------------------------------------------------------------------------
@@ -249,11 +249,11 @@ FATTI_0 = """
 PROLOGO_SHARED = """
 Sono le otto passate del 30 dicembre 2026. Alle cinque una valanga ha chiuso la strada al tornante del Crocifisso. Fino a domattina non sale e non scende nessuno.
 
-Il 30 dicembre 2016 eravate in sette, tutti con diciassette anni, a passare il Capodanno qui, nella baita della nonna di Ludo: la Banda della Baita. Quella sera Ludo propose una capsula del tempo, una scatola di latta dei biscotti in cui ognuno mise una lettera con una cosa mai detta a nessuno. Propose anche il Fondo della Banda: cento euro a testa in Bitcoin, da dividere dopo dieci anni. Le dodici parole che servono per accedere al portafoglio finirono in una busta dentro la scatola. Chi creò il portafoglio e chi scrisse le parole, ognuno lo ricorda a modo suo. La scatola finì in una nicchia in fondo alla cantina, nascosta da una cassetta di marmellate di nonna Pina: NON APRIRE FINO AL 30/12/2026.
+Il 30 dicembre 2016 eravate in sette, tutti con diciassette anni, a passare il Capodanno qui, nella baita della nonna di Ludo: la Banda della Baita. Quella sera Ludo propose una capsula del tempo, una scatola di latta dei biscotti in cui ognuno mise una lettera con una cosa mai detta a nessuno. Propose anche il Fondo della Banda: cento euro a testa in Bitcoin, da dividere dopo dieci anni. Le dodici parole che servono per accedere al portafoglio finirono in una busta verde, dentro la scatola. Chi creò il portafoglio e chi scrisse le parole, ognuno lo ricorda a modo suo. La scatola finì in una nicchia in fondo alla cantina, nascosta da una cassetta di marmellate di nonna Pina: NON APRIRE FINO AL 30/12/2026.
 
 Ludovico Zanardi, Ludo, oggi conduce Scheletri, il podcast più ascoltato del paese: gente comune che gli confessa i propri segreti, e lui che li racconta. A novembre vi ha scritto uno per uno: stessa baita, stessa data, si apre la capsula.
 
-Siete arrivati nel pomeriggio. Ludo ha aperto con la sua chiave: «Ne esistono due, questa e quella di mia madre. Chi esce a fumare resta fuori.» Alle 17:30 Ludo vi ha chiamato in salotto, dove Sasha aveva acceso il palo santo, ha distribuito la cioccolata calda e ha detto:
+Siete arrivati nel pomeriggio. Ludo era qui da ieri e vi ha aperto la porta: «Di chiavi ne esistono due, la mia e quella di mia madre. Chi esce a fumare resta fuori.» Alle 17:30 Ludo vi ha chiamato in salotto, dove Sasha aveva acceso il palo santo, ha distribuito la cioccolata calda e ha detto:
 
 > «Stanotte a mezzanotte apriamo la capsula, in diretta. Puntata speciale di Scheletri, trecentomila persone in ascolto. Tranquilli, le lettere non le ho lette. Quasi tutte.»
 
@@ -265,7 +265,7 @@ Alle 18:47 è saltata la corrente in tutta la casa, Wi-Fi compreso. Restavano la
 
 Nessuno ha cercato Ludo: stava registrando. Alle 19:40 Dani ha urlato dalla cantina. Ludo era ai piedi delle scale, a faccia in giù, con una ferita alla nuca. Accanto c'era il vecchio ferro da stiro in ghisa di nonna Pina, quello che si usa come fermaporta. Era morto.
 
-Alle 19:50 avete chiamato il 112. Strada chiusa: i carabinieri salgono all'alba con il gatto delle nevi. Non toccate niente e non uscite. Alle 20:00 il vento ha fatto saltare l'antenna e da allora non c'è linea. Fede ha controllato con la torcia frontale da ogni porta e finestra: attorno alla casa la neve caduta fino alle 18:30 è intatta. Chi ha ucciso Ludo è una delle sei persone a questo tavolo. All'alba i carabinieri vorranno un verbale.
+Alle 19:50 avete chiamato il 112. Strada chiusa: i carabinieri salgono all'alba con il gatto delle nevi. Non toccate niente e non uscite. Alle 20:00 il vento ha fatto saltare l'antenna e da allora non c'è linea. Fede ha controllato con la torcia frontale da ogni porta e finestra: attorno alla casa la neve caduta fino alle 18:30 è intatta. Nessuno è entrato e nessuno è uscito. All'alba i carabinieri vorranno un verbale.
 """ + MAPPA + PERCORSI + """
 !w **Adesso**
 1. Appendete il cartello SCENA DEL CRIMINE alla porta della cantina. Se la casa non ha una cantina, scegliete una porta chiusa: da ora è quella.
@@ -282,11 +282,11 @@ PRIV["prologo"] = {}
 
 def missioni_segreto(cosa):
     return ("1. **Il tuo segreto (+1 e +1).** Qualcuno al tavolo ha la missione di scoprire " + cosa + ". "
-            "Un punto se non lo ammetti mai fino al voto, qualunque cosa salti fuori. Un punto se quella persona non lo scrive, o lo sbaglia. "
-            "*Verifica: il tavolo, la sua scheda di voto e la Rivelazione.*")
+            "Un punto se fino al voto non lo ammetti mai. Un punto se quella persona lo sbaglia, o ne scrive solo metà. "
+            "*Verifica: alla Rivelazione si legge il retro della sua scheda.*")
 
 def missioni_duello(nome):
-    return ("2. **Il segreto di " + nome + " (+2).** Scoprilo e scrivilo sul retro della scheda di voto. Basta la sostanza. "
+    return ("2. **Il segreto di " + nome + " (+2).** Scoprilo e scrivilo sul retro della scheda di voto. Giusto a metà: +1. "
             "*Verifica: la Rivelazione.*")
 
 PRIV["prologo"]["alex"] = """
@@ -307,7 +307,8 @@ Alle 18:35, in salotto, hai detto a Sasha una frase che adesso suona male: «Se 
 - 18:40. Con Vale decidete di perquisire la camera di Ludo per trovare la capsula. Tu vuoi le dodici parole del Fondo. Vale dice di dover recuperare «una cosa» e non spiega cosa. Aspettate nel corridoio del piano di sopra.
 - 18:43. Ludo esce dalla camera e scende con il telefono in mano. 18:45, entrate. Sul letto c'è lo zaino del podcast.
 - 18:47. Salta la luce. Continuate con le torce dei telefoni.
-- La capsula non c'è. Sulla scrivania c'è una cartellina: dentro, **una busta bianca del 2016 con scritto «Gabri»**, che non aprite, e un foglio di Ludo, «SCALETTA DIRETTA, MEZZANOTTE». Lo fotografi, ma la foto è mossa. Si leggono solo le prime righe:
+- La capsula non c'è. Sulla scrivania c'è una cartellina con due buste bianche del 2016, **«Gabri» e «Alex»**. Quella di Gabri la lasciate lì. **La tua te la infili in tasca**: «Roba mia.» Sai che cosa c'è scritto: «Se il Fondo varrà qualcosa, me lo prendo tutto io.» Stasera non fa ridere.
+- Nella cartellina c'è anche un foglio di Ludo, «SCALETTA DIRETTA, MEZZANOTTE». Lo fotografi, ma la foto è mossa. Si leggono solo le prime righe:
 <div class="phone">1) ALEX: chi c'è davvero dietro il bot?<br>2) VALE: lo scontrino!!<br>3) DANI: porchetta-gate<br>(il resto è illeggibile)</div>
 - **18:49. Ti scrive un cliente.** Dici a Vale «guardo di là» e ti chiudi nel ripostiglio in fondo al corridoio. Al buio non trovi i tasti, quindi detti la risposta a voce, da BaitBot. Poi un'altra, e un'altra ancora. Verso le 18:55 senti qualcuno correre in corridoio: non sai chi.
 - 19:00 circa. Torni da Vale e dici: «Di là niente.» 19:03, torna la luce. 19:04, uscite di corsa e lasciate i cassetti aperti: prima Vale, che scende in salotto, poi tu, verso la tua camera.
@@ -315,7 +316,7 @@ Alle 18:35, in salotto, hai detto a Sasha una frase che adesso suona male: «Se 
 **Il tuo alibi ha un buco di undici minuti.** Puoi dire che eri al piano di sopra con Vale, ma non «sempre»: sarebbe una bugia su Vale. E dire che cosa facevi nel ripostiglio vuol dire BaitBot.
 
 ## Cosa sai
-- Ludo aveva in camera la lettera del 2016 di Gabri, tolta dalla capsula.
+- Ludo aveva tolto dalla capsula almeno due lettere, quella di Gabri e la tua. La tua ce l'hai in tasca.
 - Vale e Dani hanno qualcosa da nascondere (righe 2 e 3 della scaletta).
 
 ## Cosa puoi dire
@@ -323,7 +324,7 @@ Puoi mentire sul tuo segreto e su cosa facevi. Non puoi inventare fatti sugli al
 
 ## Missioni
 """ + missioni_segreto("chi è davvero BaitBot") + "\n" + missioni_duello("Fede") + """
-3. **Gli investitori (+1).** Nella tua busta c'è una lettera d'intenti di Baitly da ritagliare. Falla firmare da almeno due persone prima del voto. *Verifica: mostri il foglio con le due firme.*
+3. **Gli investitori (+1).** Nella tua busta c'è una lettera d'intenti di Baitly da ritagliare. Falla firmare da almeno due persone prima che si apra la busta dell'Atto 3. A chi firma conviene, se ti crede innocente: c'è scritto sul foglio. *Verifica: mostri le due firme.*
 
 !g **Una domanda per te**, a Dani: «Che cosa ci facevi in cantina, alle 19:40?»
 """
@@ -348,7 +349,8 @@ Nella capsula c'è la tua lettera. In gita a Barcellona il portafoglio del profe
 - 18:40. Con Alex decidete di perquisire la camera di Ludo. Alex cerca la capsula e le dodici parole del Fondo. Tu cerchi lo scontrino, o qualunque cosa Ludo abbia su di te.
 - 18:43. Ludo esce dalla camera e scende con il telefono in mano. 18:45, entrate. Sul letto c'è lo zaino del podcast.
 - 18:47. Salta la luce. Continuate con le torce dei telefoni.
-- Niente capsula, niente scontrino. Sulla scrivania c'è una cartellina: dentro, **una busta bianca del 2016 con scritto «Gabri»**, che non aprite, e un foglio di Ludo, «SCALETTA DIRETTA, MEZZANOTTE». Leggi solo le prime righe: «1) ALEX… 2) VALE: lo scontrino!! 3) DANI: porchetta-gate».
+- Niente capsula, niente scontrino. Sulla scrivania c'è una cartellina: dentro, una busta bianca del 2016 con scritto «Gabri», che non aprite. **Un'altra busta bianca se l'è infilata in tasca Alex**, di fretta: «Roba mia.» Il nome sopra non l'hai letto.
+- Nella cartellina c'è anche un foglio di Ludo, «SCALETTA DIRETTA, MEZZANOTTE». Leggi solo le prime righe: «1) ALEX… 2) VALE: lo scontrino!! 3) DANI: porchetta-gate».
 - **18:49. Alex dice «guardo di là» ed esce.** Tu resti a rovistare nei cassetti, brontolando. Verso le 18:55 senti qualcuno correre in corridoio: non sai chi.
 - **19:00 circa. Alex torna**, di fretta, con il telefono in mano. Dice: «Di là niente.»
 - 19:03, torna la luce. 19:04, uscite di corsa e lasciate i cassetti aperti. Tu scendi la scala che porta in salotto.
@@ -361,7 +363,7 @@ Puoi mentire sul tuo segreto e su cosa facevi. Non puoi inventare fatti sugli al
 
 ## Missioni
 """ + missioni_segreto("che cosa vendi davvero") + "\n" + missioni_duello("Dani") + """
-3. **L'ordinazione (+1).** Prima del voto fai promettere ad almeno due persone, ad alta voce, che compreranno la tua Torta della Nonna. *Verifica: quelle due persone lo confermano.*
+3. **L'ordinazione (+1).** Prima del voto fai promettere ad almeno due persone, ad alta voce, che compreranno la tua Torta della Nonna. Va bene anche «te la compro se…». *Verifica: quelle due persone lo confermano.*
 
 !w **DEVI dire** durante l'aperitivo, quando si parla del blackout: «Alle 19:05 ho visto Sasha in salotto che meditava.» È vero. Non hai l'obbligo di dire da dove arrivavi.
 
@@ -411,7 +413,7 @@ PRIV["prologo"]["dani"] = """
 Al liceo Ludo ti portava a tutte le sagre. A ottobre ti ha mandato una foto: tu, a una sagra, con un panino alla porchetta grande come un avambraccio. Sotto aveva scritto «il corpo è un tempio». Da allora ogni tanto ti scrive «porchetta-gate». Se quella foto esce, il contratto con VegaVita, lo sponsor che ti paga 2.000 euro al mese, salta.
 
 ## Il tuo segreto
-**Non sei vegan.** Ci hai provato per tre settimane nel 2021. Da allora fingi. In valigia hai portato mezzo chilo di speck e l'hai messo in frigo avvolto nella stagnola, con scritto sopra «TOFU AFFUMICATO». Anche il latte d'avena ti fa schifo, ma tutti pensano che sia la tua bevanda preferita.
+**Non sei vegan.** Ci hai provato per tre settimane nel 2021. Da allora fingi. In valigia hai portato mezzo chilo di speck e l'hai messo in frigo con la sua vaschetta, avvolta nella stagnola, e sopra hai scritto «TOFU AFFUMICATO». Anche il latte d'avena ti fa schifo, ma tutti pensano che sia la tua bevanda preferita.
 
 ## Il pomeriggio
 Alle 17:40, in corridoio, hai visto Ludo prendere Gabri per un braccio e dire qualcosa all'orecchio. Gabri ha cambiato faccia.
@@ -447,6 +449,8 @@ Nel 2016 Ludo ti diede una copia delle chiavi della baita, «per le emergenze, v
 ## Le 16:30
 Dietro la legnaia Ludo ti ha detto: «Tre inverni gratis. O paghi, o lo dico a mia madre. E a mezzanotte lo dico in diretta.» Voleva seimila euro. Hai risposto a denti stretti: **«Prova a farlo e vedi.»** Con Ludo non avevi nessun altro appuntamento.
 
+Mezz'ora prima, alle 16:00, portavi in casa la legna e hai sentito Alex chiedere a Ludo: «Il Fondo stanotte lo dividiamo, vero?» Ludo ha riso: «Il Fondo? Vedrai a mezzanotte.»
+
 ## Il blackout
 - 18:47. Sei nel bagno del piano terra, che dà sull'ingresso, con l'acqua aperta. Buio.
 - 18:50. Esci nell'ingresso. Sai dov'è il quadro elettrico, dietro le giacche appese. Rialzi l'interruttore e scatta di nuovo, due o tre volte. Imprechi a voce alta.
@@ -481,13 +485,14 @@ Nel 2016 Ludo si era salvato l'indirizzo del portafoglio. A dicembre, per prepar
 
 ## Cosa è successo davvero (non dirlo mai)
 - 17:50. In cucina attacchi al frigo un biglietto: «Il latte d'avena nel frigo è MIO». Penna verde, un sole al posto della firma.
-- 18:46. Dal salotto passi nell'ingresso (Fede è in bagno, con l'acqua aperta). Dal fondo della cantina Ludo ti dice di chiudere la porta. Sposti il ferro da stiro che la tiene aperta, la porta si chiude, e il ferro te lo porti giù senza pensarci. In fondo lo posi per terra, accanto a te.
+- 18:46. Dal salotto passi nell'ingresso (Fede è in bagno, con l'acqua aperta). Dal fondo della cantina Ludo ti dice di chiudere la porta. «E quel ferro portalo giù, che ci si inciampa.» Togli il ferro da stiro che tiene aperta la porta, scendi e lo posi per terra, accanto a te.
 - Ludo ha la capsula aperta su uno scaffale e la tua lettera in mano. Ride: «Anche Gabri passerà una brutta mezzanotte.»
 - 18:47. Blackout. Discutete a bassa voce, con la torcia del suo telefono.
 - 18:51 circa. Ludo si volta verso lo scaffale. Il ferro è lì, accanto ai tuoi piedi. Lo colpisci due volte.
-- Dalle 18:52 alle 18:57. Lo sistemi ai piedi delle scale, come se fosse caduto. Strofini il ferro con uno straccio. Gli togli di mano la tua lettera. Non sai che cos'altro ci sia di tuo nella capsula e non hai tempo di guardare: prendi tutta la scatola. Il coperchio ti cade e fa rumore.
+- Dalle 18:52 alle 18:57. Lo sistemi ai piedi delle scale, come se fosse caduto. Strofini il ferro con uno straccio. Gli strappi di mano la tua lettera. Nella scatola c'è anche la busta verde, scritta da te: al buio non la trovi, quindi prendi tutta la scatola. Il coperchio ti cade e fa rumore.
 - 18:58. Risali. La porta cigola. Nell'ingresso, al buio, la voce di Fede dice: «Ludo? Sei tu? Fammi luce.» Non rispondi e vai in salotto.
-- Nascondi la capsula in salotto. Stasera, nella casa vera, l'ha nascosta un'altra persona: non sai dove. 19:03, torna la luce: butti nella stufa la lettera e lo straccio e ti siedi sul tappeto, gambe incrociate, occhi chiusi. Le cuffiette sono ancora sul cuscino, dove le avevi lasciate.
+- 18:59. In salotto, alla luce della stufa, trovi la busta verde. **Nel fuoco finiscono la tua lettera, la busta verde e lo straccio.** La scatola la infili nel sottoscala, dietro le coperte. (Nella casa vera l'ha nascosta un'altra persona: non sai dove.)
+- 19:03. Torna la luce. Ti siedi sul tappeto, gambe incrociate, occhi chiusi. Le cuffiette sono ancora sul cuscino, dove le avevi lasciate.
 - 19:05. Scende Vale: «Tutto bene?» Rispondi «Namasté».
 
 ## La tua versione
@@ -505,15 +510,15 @@ Puoi mentire su tutto, tranne su nascondigli, regole e punti. I suggerimenti di 
 - **Gabri**, se si scopre chi ha fatto saltare la luce: proprio mentre Ludo era in cantina.
 - **Alex**: alle 18:35 ti ha detto «Se il Fondo vale quello che penso, stasera me lo prendo, con o senza Ludo». È vero, puoi ripeterlo. Tienilo per quando serve.
 
-Se ti chiedono chi creò il portafoglio: «Mi sembra Ludo. O forse Alex, era roba da startup.»
+Se ti chiedono chi creò il portafoglio o chi scrisse le parole: «Mi sembra Ludo. O forse Alex, era roba da startup.» La busta verde non c'è più: nessuno può confrontare la scrittura.
 
 !g **Una domanda per te**, a Fede: «Che cosa vi siete detti tu e Ludo, dietro la legnaia?»
 
 ## Missioni
 1. **Farla franca (+3).** Non essere la persona più votata. Se sei a pari merito al primo posto: +1. *Verifica: lo spoglio.*
 2. **Voti sbagliati (+1 per voto).** Un punto per ogni altra persona che non vota te, e un punto in più se vota proprio il nome che hai scritto tu. Il tuo voto non conta, e sulla tua scheda non scrivi mai il tuo nome. *Verifica: lo spoglio.*
-3. **Fumo negli occhi (+1 per capitolo).** Un punto per ogni capitolo del verbale in cui almeno due persone, contando anche te, indicano qualcuno che non sei tu. *Verifica: il verbale.*
-4. **L'avvocato (+2).** Prima del voto qualcuno deve dire ad alta voce, parlando di te, che tu non puoi aver ucciso Ludo. Va bene anche se poi cambia idea. *Verifica: alla Rivelazione dici chi l'ha detto e quando.*
+3. **Fumo negli occhi (+2 per capitolo).** Due punti per ogni riga del verbale (Prologo, Atto 1, Atto 2) in cui il nome più indicato non è il tuo. Se sei a pari merito: +1. *Verifica: il verbale.*
+4. **Il finale (+2).** Confessa davanti a tutti, con parole tue: che cosa hai fatto e perché. Puoi farlo nell'arringa, oppure dopo lo spoglio, prima che qualcuno apra la busta finale. *Verifica: il tavolo.*
 """
 
 
@@ -525,7 +530,7 @@ Mentre servite il primo, Dani riferisce quello che ha visto chinandosi su Ludo a
 
 ## Il referto di Dani
 - Due colpi alla nuca, dati da dietro. Ludo non è caduto dalle scale: qualcuno l'ha sistemato lì perché sembrasse un incidente.
-- La ferita ha la forma della punta del ferro da stiro. Ha sanguinato poco. Il ferro è stato strofinato con uno straccio, che non si trova.
+- La ferita ha la forma della punta del ferro da stiro. Il sangue è rimasto tra i capelli e sul pavimento. Il ferro è stato strofinato con uno straccio, che non si trova.
 - Nessun segno di lotta. Ludo dava le spalle a chi l'ha colpito.
 - Lo smartwatch di Ludo ha registrato l'ultimo battito alle 18:53, pochi minuti dopo i colpi: è successo durante il blackout.
 
@@ -553,7 +558,7 @@ Ora ognuno legge la propria parte privata dell'Atto 1.
 PRIV["atto1"] = {}
 PRIV["atto1"]["alex"] = """
 ## Il tuo messaggio
-Il messaggio delle 18:31 adesso l'hanno visto tutti. Una risposta vera: volevi sapere se il Fondo c'era ancora. Perché ti servono i soldi è il tuo segreto.
+Il messaggio delle 18:31 adesso l'hanno visto tutti. Una risposta vera: volevi sapere se stanotte lo avreste diviso. Che Baitly ha soldi solo per due mesi non è il tuo segreto: se te lo chiedono, o lo dici o rispondi «non te lo dico».
 
 ## Ivano
 Alle 19:58, due minuti prima che cadesse l'antenna, ti è arrivato un messaggio di tuo cugino:
@@ -618,7 +623,7 @@ Se dice che era di sopra con Vale, chiedi a Vale: «Sempre? Perché verso le set
 ## Se saltano fuori
 - **La ciabatta bruciata**: indica Gabri.
 - **Il biglietto del latte d'avena**: è tuo. Se qualcuno dice che è di Dani, non correggere. Se te lo chiedono, ammettilo ridendo: non è un delitto.
-- **La mano chiusa di Ludo**: «Avrà tenuto in mano il telefono.»
+- **La mano chiusa di Ludo**: «Cadendo si stringono i pugni. O no, Dani?»
 """
 
 # ---------------------------------------------------------------------------
@@ -637,31 +642,25 @@ Siete saliti insieme nella camera di Ludo. I cassetti della scrivania sono apert
 - **Verbale.**
 - Mentre si sparecchia, chi ha in tasca i fogli D5 e D6 li nasconde.
 
-!g **Fatti accertati** (da tenere sott'occhio, non serve leggerli ad alta voce). Restano validi quelli dell'Atto 1. Si aggiungono:
-- Ludo pretendeva 6.000 euro da Fede entro stasera.
-- Ludo doveva dire ad Alex qualcosa sul Fondo.
-- Chi ha ucciso ha agito senza complici.
-
 Ora ognuno legge la propria parte privata dell'Atto 2.
 """
 
 PRIV["atto2"] = {}
 PRIV["atto2"]["alex"] = """
 ## La foto mossa
-Hai schiarito la foto della scaletta di Ludo. Adesso si legge una riga in più:
+Hai schiarito la foto della scaletta di Ludo, e si legge una riga in più. Puoi dirla a tutti o tenertela.
 
 <div class="phone">4) FEDE: bolletta di febbraio?!</div>
 
-Che cosa vuol dire? Puoi dirlo a tutti o tenertelo. Per spiegare da dove viene la foto devi ammettere di aver frugato nella camera di Ludo.
+## La tua lettera
+Nella capsula non c'è: ce l'hai in tasca, intera, scritta in verde. È questa:
 
-## Se trovano la capsula
-Dentro c'è la tua lettera del 2016, quella del record a Flappy Bird. Puoi leggerla tu ad alta voce. È scritta in verde: quella sera la penna l'avevi presa a Sasha. Se te lo chiedono, dillo.
+> «30/12/2016. La cosa che non ho mai detto a nessuno: il mio record a Flappy Bird non è 312. È 9. NOVE. E fra dieci anni voglio i milioni senza fare niente. Se il Fondo varrà qualcosa, me lo prendo tutto io, ahah. (La penna verde non è mia, la sto rubando a Sasha.)»
+
+Puoi leggerla subito, oppure dire che non sai dov'è. Ma Vale ti ha visto prendere una busta.
 
 ## Gli undici minuti
-I cassetti li avete lasciati aperti tu e Vale, e adesso Vale deve raccontare che dalle 18:49 alle 19:00 non eri nella stanza. Di' pure che eri nel ripostiglio. Il motivo vero è il tuo segreto: se lo nascondi, sarai tra i primi sospetti.
-
-## «Dirglielo a voce»
-Nessuno ti ha detto niente. Non sai che cosa volesse dirti Ludo sul Fondo.
+Adesso Vale deve raccontare che dalle 18:49 alle 19:00 non eri nella stanza. Di' pure che eri nel ripostiglio. Il motivo vero è il tuo segreto.
 """
 PRIV["atto2"]["vale"] = """
 ## I cassetti
@@ -684,8 +683,8 @@ PRIV["atto2"]["dani"] = """
 ## Lo scontro al buio
 Se non l'hai ancora raccontato, pensaci: alle 18:53 qualcuno ti è venuto addosso in cucina. È l'unica persona che può dire dov'eri.
 
-## Chi è passato alle 18:58
-In cucina non è entrato nessuno, di questo puoi dare la tua parola. Quindi chi è salito dalla cantina è andato in salotto, e dal salotto parte la scala.
+## Le 18:58
+Dopo quello scontro in cucina non è entrato più nessuno. Puoi dare la tua parola.
 
 ## La vaschetta
 Se in salotto salta fuori una vaschetta di speck vuota, è tua. Puoi provare a dire che era di Ludo.
@@ -707,10 +706,10 @@ PRIV["atto2"]["sasha"] = """
 È il tuo momento migliore: «Seimila euro entro stasera, cantina alle 18:45. Mi sembra chiaro.» Non insistere: lo diranno gli altri.
 
 ## La capsula
-Dentro ci sono le lettere di Alex, Dani, Vale, Fede e Ludo, e la busta verde con le dodici parole, scritte da te con i tuoi soli. Mancano la tua lettera (bruciata) e quella di Gabri (in camera di Ludo).
+Dentro ci sono le lettere di Dani, Vale, Fede e Ludo. **Ne mancano tre: la tua, quella di Gabri e quella di Alex.** La tua l'hai bruciata. Quella di Gabri l'aveva tolta Ludo. Di quella di Alex non sai niente. Manca anche la busta verde, bruciata da te.
 
-- «La mia l'aveva tolta Ludo. Voleva leggerla in diretta, come quella di Gabri.»
-- Se notano che la busta verde somiglia al biglietto sul frigo, ammettilo con naturalezza: «Le parole le ho scritte io, avevo la scrittura più leggibile. Ludo dettava, eravamo tutti lì.» Nessuno sa ancora che il Fondo è vuoto. Puoi chiedere: «Allora stanotte lo dividiamo?»
+- Aspetta che Gabri dica che la sua l'aveva presa Ludo. Poi: «Allora avrà tolto anche la mia.» È un'ipotesi, non devi spiegare come lo sai.
+- «La busta con le parole non c'è. Chi l'ha presa vuole il Fondo. Chi ne parlava, oggi?» Nessuno sa ancora che il Fondo è vuoto.
 
 ## Se saltano fuori
 - **Gli undici minuti di Alex**: «Torna verso le sette, di corsa. Fede che cosa ha sentito, due minuti prima?» E ricorda a tutti la frase delle 18:35.
@@ -735,9 +734,9 @@ Se dopo cinque minuti nessuno ci arriva: la data è in una delle lettere della c
 
 ## Poi
 - **Parti private.** Ognuno legge la propria **solo dopo che il telefono è stato letto a tutti**.
-- **Perquisizione breve.** Zone: zona notte e salotto. Ci sono **2 fogli** da trovare. La stufa vera non si apre: quello che serve è nascosto nella stanza. Quattro minuti.
-- **Verbale.**
-- **Arringhe.** Un minuto a testa: chi accusi, perché, e chi sarebbe il tuo secondo nome.
+- **Perquisizione breve.** Zone: zona notte e salotto. Ci sono **2 fogli** da trovare. La stufa vera non si apre: quello che serve è nascosto nella stanza. Quattro minuti. Leggete i fogli a tutti.
+- **Ultima cosa.** Qualcuno ha un «DEVI» da dire solo adesso, dopo la perquisizione. Ascoltate.
+- **Arringhe.** Fino a un minuto a testa, seduti al tavolo. Chi accusi e perché, senza ripetere le prove già dette da altri.
 - **Voto.** Schede compilate, piegate, nella ciotola. Poi si apre la busta finale.
 """
 
@@ -750,27 +749,28 @@ PHONE = """
 
 <div class="phone"><b>Galleria: ultima foto</b><br>30/12/2026, 09:14</div>
 
-La capsula, senza coperchio, su uno scaffale della cantina. Ci sono **sette buste bianche**, con i nomi scritti da Ludo: Alex, Dani, Fede, Gabri, Ludo, Sasha e Vale. E c'è **una busta verde**.
+La capsula, senza coperchio, su uno scaffale della cantina. Ci sono **sette buste bianche**, con i nomi scritti da nonna Pina: Alex, Dani, Fede, Gabri, Ludo, Sasha e Vale. E c'è **una busta verde**, con un piccolo sole disegnato.
 """
 
 PRIV["atto3"] = {}
 PRIV["atto3"]["alex"] = """
-## Novembre 2021
-Chi aveva bisogno di soldi? Tu avviavi Baitly: i primi ventimila euro li ha messi tuo padre, ed è vero. Vale cercava il locale per la pasticceria. Sasha ad aprile ti aveva chiesto duecento euro in prestito, e a dicembre ti ha detto che apriva uno studio con i soldi di famiglia.
+## La tua lettera
+!w **DEVI leggerla a tutti** prima della perquisizione, se non l'hai già fatto. Il testo è nel tuo foglio dell'Atto 2. «Se il Fondo varrà qualcosa, me lo prendo tutto io» suonerà come la confessione di cui parla Ludo. Tu però il Fondo non l'hai toccato: oggi volevi ancora dividerlo. E la tua lettera è intera, non manca nessun angolo.
 
-!w **DEVI dire a tutti** entro la fine del dolce la parte di Sasha: aprile, duecento euro; dicembre, uno studio.
+## Novembre 2021
+Chi aveva bisogno di soldi? Tu avviavi Baitly: i primi ventimila euro li ha messi tuo padre, ed è vero. Anche Vale e Sasha stavano per aprire un'attività. Sasha ad aprile ti aveva chiesto duecento euro in prestito, e a dicembre ti ha detto che apriva uno studio con i soldi di famiglia. Puoi dirlo quando ti serve.
 
 ## Il ripostiglio
 Qualcuno potrebbe averti sentito mentre dettavi. Sarebbe il tuo alibi, e la fine di BaitBot.
 """
 PRIV["atto3"]["vale"] = """
-## Davanti alla stufa
-Portando il dolce hai attraversato il salotto, quello della storia. Sul tappeto davanti alla stufa ci sono **dei pezzetti di carta bruciata**. Non è giornale: i giornali vecchi sono nel cesto lì accanto, **ancora tutti legati con lo spago**.
-
-!w **DEVI dirlo a tutti** entro la fine del dolce.
+## La busta in tasca
+!w **DEVI dirlo a tutti** prima della perquisizione, se non l'hai già fatto: in camera di Ludo, durante il blackout, Alex ha preso dalla cartellina una busta bianca del 2016 e se l'è infilata in tasca. Ha detto «roba mia».
 
 ## Novembre 2021
-Stavi cercando il locale per la pasticceria. I soldi sono un mutuo: ne hai ancora per diciassette anni. Puoi dirlo.
+Stavi per aprire la pasticceria, con un mutuo della banca. Se guardano te, dillo.
+
+!g **Una domanda per te**, a Sasha: «Tu i soldi per lo studio da dove li hai presi?»
 """
 PRIV["atto3"]["gabri"] = """
 ## Il video
@@ -786,17 +786,19 @@ Nello stesso momento si sentono due cose:
 - dalla camera di Ludo, la voce di **Vale**: «Ma dove l'ha messo…»;
 - da dietro la porta del ripostiglio, la voce di **Alex**, lenta e gentilissima: «Buonasera, sono BaitBot, come posso aiutarti?»
 
-!w **DEVI raccontare a tutti** entro la fine del dolce che cosa si vede alle 18:54 e quali voci si sentono, e dove. Le parole esatte di Alex puoi tenerle per te. I primi secondi del video, se vuoi, tienili per te. Sulla canzone puoi continuare a tacere.
+!w **DEVI raccontarlo a tutti, ma solo dopo la perquisizione**, prima delle arringhe: che cosa si vede alle 18:54, quali voci si sentono, e dove. Prima di' soltanto che il telefono si sta caricando. Le parole esatte di Alex puoi tenerle per te. I primi secondi del video, se vuoi, tienili per te. Sulla canzone puoi continuare a tacere.
 """
 PRIV["atto3"]["dani"] = """
 ## La mano di Ludo
 Prima del dolce hai coperto Ludo con una coperta e gli hai aperto la mano destra. Nella piega del pollice era rimasto **un angolo di carta strappata, con un trattino di inchiostro verde**.
 
-!w **DEVI dirlo a tutti** entro la fine del dolce.
+!w **DEVI dirlo a tutti** prima della perquisizione.
 """
 PRIV["atto3"]["fede"] = """
-## Il rumore delle 18:58
-Adesso che hai visto la scatola di latta ne hai la certezza: **quello che sbatacchiava in mano a quella persona era il suo coperchio.** Chi ti è passato accanto portava su la capsula. Puoi dirlo quando vuoi.
+## Alle 16:00
+Portando in casa la legna hai sentito Alex chiedere a Ludo: «Il Fondo stanotte lo dividiamo, vero?» Ludo ha riso: «Il Fondo? Vedrai a mezzanotte.»
+
+!w **DEVI dirlo a tutti** prima della perquisizione, se non l'hai già fatto. Che cosa vuol dire, decidetelo voi.
 
 ## Quello che cercavi
 Se salta fuori che durante il blackout frugavi nelle giacche, puoi ammettere che cercavi un mazzo di chiavi. Perché le avevi tu, e che cosa ci facevi, è ancora il tuo segreto.
@@ -806,12 +808,13 @@ PRIV["atto3"]["sasha"] = """
 In salotto c'è un pezzo della tua lettera: inchiostro verde e mezzo sole. Gabri durante il blackout girava con una luce e un telefono: potrebbe avere un video.
 
 ## Come difenderti
-- Se dicono che il tappeto era vuoto, passa alla seconda versione: «Ero sul divano, in fondo. Davanti alla stufa si scoppiava. Non l'ho detto perché sapevo che sarebbe suonato male.»
-- «Novembre 2021? Nel 2022 abbiamo aperto un'attività in tre: io, Alex e Vale. Chiedete a tutti e tre dei soldi.»
-- **Solo dopo che è uscito il foglio bruciato**, non prima: «Le parole le ho scritte io, e allora? La busta è rimasta aperta sul tavolo tutta la sera. Chiunque poteva fotografarle. E chi ha ucciso Ludo ha bruciato la mia lettera per incastrarmi.»
+- **Alex è la tua via d'uscita**: voleva il Fondo, ha undici minuti vuoti e manca la sua lettera. «Ludo parla di una confessione del 2016. Vediamo la tua, Alex.»
+- **Il sole sulla busta verde**: «Sì, quella sera la busta l'ho decorata io. Non ci pensavo più.» Se esce la lettera bruciata: «Le parole le ho scritte io, e allora? La busta è rimasta aperta sul tavolo tutta la sera. E chi ha ucciso Ludo ha bruciato la mia lettera per incastrarmi.» Non parlare di carta bruciata prima che la trovino.
+- **I soldi**: «Nel 2022 abbiamo aperto un'attività in tre: io, Alex e Vale. Chiedete a tutti e tre.»
+- **Se dicono che il tappeto era vuoto**: «Ero sul divano, in fondo. Davanti alla stufa si scoppiava. Non l'ho detto perché suonava male.»
 
 ## L'arringa
-Accusa qualcuno con decisione e scrivi quel nome sulla tua scheda. Se preferisci confessare, fallo: perdi quasi tutti i punti, ma è un bel finale.
+Accusa qualcuno con decisione e scrivi quel nome sulla tua scheda. Se preferisci confessare, fallo: vale la missione «Il finale».
 """
 
 # ---------------------------------------------------------------------------
@@ -820,7 +823,7 @@ Accusa qualcuno con decisione e scrivi quel nome sulla tua scheda. Se preferisci
 FINALE_SHARED = """
 È mezzanotte. La diretta di Scheletri non è mai partita.
 
-!w **Prima di tutto** prendete le schede dalla ciotola, leggetele ad alta voce una per una e contate i voti. Poi aprite la soluzione.
+!w **Prima di tutto** prendete le schede dalla ciotola, leggete ad alta voce solo i nomi accusati e contate i voti. Se chi è colpevole vuole confessare, è il momento. Poi aprite la soluzione.
 
 <div data-w="reveal"></div>
 """
@@ -828,26 +831,28 @@ FINALE_SHARED = """
 FINALE_REVEAL = """
 <p class="big">Ha ucciso Ludo:<br>Sasha Moretti</p>
 
-Sasha, adesso puoi confessare. Poi qualcun altro legga il resto.
+Sasha, se non l'hai già raccontato, adesso tocca a te. Poi qualcun altro legga il resto.
 
 ## Il movente
 Nel 2016 fu Sasha a creare il portafoglio del Fondo e a scrivere le dodici parole. Prima di chiudere la busta le fotografò, e lo confessò nella lettera per la capsula. Nel novembre 2021, con un burnout e molti debiti, svuotò il Fondo: circa 45.000 euro. Con quei soldi aprì lo studio Respira. A dicembre Ludo controllò il saldo per preparare la puntata e lo trovò a zero. Aprì la capsula, lesse la lettera e diede a Sasha un ultimatum: alle 18:45 in cantina.
 
 ## Come è andata
-- 18:46. Sasha scende in cantina mentre Fede è in bagno. Ludo chiede di chiudere la porta: Sasha sposta il ferro da stiro che la tiene aperta, se lo porta giù e lo posa per terra.
+- 18:46. Sasha scende in cantina mentre Fede è in bagno. Ludo chiede di chiudere la porta: Sasha toglie il ferro da stiro che la tiene aperta, lo porta giù, come vuole Ludo, e lo posa per terra.
 - 18:47. Blackout: è la stufetta di Gabri. Ludo e Sasha discutono a bassa voce alla luce di un telefono.
 - 18:51. Ludo si volta verso lo scaffale. Sasha prende il ferro e lo colpisce due volte da dietro. Di sopra Fede ha smesso di imprecare e fruga nelle giacche in cerca delle sue chiavi: sente i tonfi e pensa a qualcuno che inciampa.
-- Dalle 18:52 alle 18:57. Sasha sistema la scena, strappa la propria lettera dalla mano di Ludo e prende la capsula. Il coperchio cade: è il rumore nel video di Gabri.
-- 18:58. Sasha risale, passa accanto a Fede senza rispondere e nasconde la capsula in salotto.
-- 19:03. Torna la luce. Sasha brucia nella stufa la lettera e lo straccio e si siede sul tappeto. Alle 19:05 Vale trova Sasha in meditazione.
+- Dalle 18:52 alle 18:57. Sasha sistema la scena, strappa la propria lettera dalla mano di Ludo. Nella scatola c'è anche la busta verde, scritta da Sasha: al buio non si trova, quindi prende tutta la scatola. Il coperchio cade: è il rumore nel video di Gabri.
+- 18:58. Sasha risale, passa accanto a Fede senza rispondere e va in salotto. Alla luce della stufa trova la busta verde e la brucia con la lettera e lo straccio. La scatola finisce nel sottoscala.
+- 19:03. Torna la luce. Sasha si siede sul tappeto. Alle 19:05 Vale trova Sasha in meditazione.
 
 ## Come ci si arrivava
 - **Il video di Gabri.** Alle 18:54 in cantina cade il coperchio: chi ha ucciso è ancora lì sotto. Nello stesso minuto il tappeto di Sasha è vuoto e Fede parla all'ingresso. Un minuto prima Dani era in cucina, dove è avvenuto lo scontro. Un minuto dopo, al piano di sopra, si sentono Vale nella camera di Ludo e Alex nel ripostiglio. Gabri sta filmando. Resta una persona.
-- **L'inchiostro verde e i soli.** Il biglietto sul frigo, la tazza di Respira, la busta del Fondo, il foglio bruciato, l'angolo di carta nella mano di Ludo.
-- **Le lettere.** Alle 9:14 erano sette. Quella di Gabri era in camera di Ludo. Quella di Sasha era nella stufa, e i giornali erano ancora legati.
-- **Gli undici minuti di Alex.** Non era in cantina: rispondeva a un cliente.
+- **I soli.** Il biglietto sul frigo, la tazza di Respira, la busta verde nella foto delle 9:14, il foglio bruciato.
+- **Le lettere.** Nella scatola ne mancavano tre. Ludo ne aveva tolte due, e lo aveva scritto nella scaletta: quella di Gabri era nella cartellina, quella di Alex in tasca ad Alex, intera. L'angolo verde nella mano di Ludo veniva dalla terza.
+- **Perché non Alex.** Alle 16:00 voleva ancora dividere il Fondo: non sapeva che era vuoto. Era questo che Ludo doveva «dirgli a voce». Negli undici minuti rispondeva a un cliente.
 
 ## I segreti degli altri
+Chi ha scritto giusto il segreto del proprio bersaglio prende 2 punti, chi ne ha scritto metà 1.
+
 - **Alex**: BaitBot non è un'intelligenza artificiale. Risponde Alex, e di notte il cugino Ivano.
 - **Dani**: non è vegan, mangia carne di nascosto (lo speck travestito da tofu).
 - **Gabri**: «Neve a dicembre» l'ha scritta Ludo. (Il blackout non basta per la missione di Dani.)
@@ -860,8 +865,8 @@ Nel 2016 fu Sasha a creare il portafoglio del Fondo e a scrivere le dodici parol
 
 - l'alibi falso: alle 18:54 il tappeto era vuoto;
 - per esclusione: nel video gli altri cinque sono tutti da un'altra parte;
-- la lettera di Sasha bruciata nella stufa;
-- la stessa scrittura, verde con i soli, su due o più fogli;
+- la lettera di Sasha, l'unica che manca, bruciata nella stufa;
+- gli stessi soli sul biglietto, sulla tazza, sulla busta verde o sul foglio bruciato;
 - l'angolo di carta verde nella mano di Ludo;
 - l'appuntamento delle 18:45 in cantina;
 - i colpi con il ferro durante il blackout;
@@ -869,9 +874,9 @@ Nel 2016 fu Sasha a creare il portafoglio del Fondo e a scrivere le dodici parol
 
 **Fiuto.** +1 per l'Atto 1 e +1 per l'Atto 2 a chi nel verbale aveva indicato Sasha.
 
-**Missioni.** A turno ognuno legge le proprie e dichiara quali ha completato. Sasha non prende punti dalla scheda né dal verbale, solo dalle missioni.
+**Missioni.** A turno ognuno legge le proprie e dichiara quali ha completato. Sasha non prende punti dalla scheda né dal verbale, solo dalle missioni. Alex non ha ucciso nessuno: +1 a chi ha firmato la sua lettera d'intenti prima dell'Atto 3.
 
-**Parità.** Vince chi aveva indicato Sasha già nel Prologo; poi ex aequo.
+**Spareggio.** Sommate i punti di tutti e sei: a parità vince chi sulla scheda ha scritto il numero più vicino.
 
 ## Dopo
 - **Alex** fa la demo il 7 gennaio. Ivano risponde in maiuscolo, gli investitori la trovano una scelta di stile e firmano.
@@ -895,9 +900,9 @@ Una delle prese è annerita e mezza sciolta, e puzza ancora di plastica bruciata
     "O2": {"atto": "atto2", "title": "Reperto: la capsula del tempo", "html": """
 È la capsula del tempo: la scatola di latta dei biscotti, con il coperchio scritto a pennarello, «BANDA DELLA BAITA, NON APRIRE FINO AL 30/12/2026».
 
-Era in cantina; qualcuno l'ha nascosta in salotto. Il nastro adesivo del 2016 è secco e strappato lungo tutto il bordo.
+Era in cantina. Nella storia l'avete trovata nel sottoscala, tra il salotto e la scala per il piano di sopra, dietro le coperte. Il nastro adesivo del 2016 è secco e strappato lungo tutto il bordo.
 
-Dentro ci sono i fogli **D3** e **D4**. Nel 2016 ognuno di voi ci aveva messo una lettera.
+Dentro ci sono i fogli **D3** e **D4**, e nient'altro. Nel 2016 ci avevate messo una lettera a testa, Ludo compreso, e la busta verde del Fondo.
 """},
     "O3": {"atto": "atto2", "title": "Reperto: il mazzo di chiavi", "html": """
 Un mazzo di chiavi con un portachiavi di stoffa **rosso con una croce bianca**, di quelli che si comprano in montagna. Una chiave è uguale a quella della porta della baita: una copia, consumata dall'uso.
