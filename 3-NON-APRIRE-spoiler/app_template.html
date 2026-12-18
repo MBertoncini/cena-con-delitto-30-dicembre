@@ -372,8 +372,8 @@ function sfide(){
   if(tmr){ clearInterval(tmr); tmr=null; }
   app.innerHTML='<div class="top"><button class="btn ghost" id="bk">← Indietro</button></div>'+
    '<div class="card"><h2>Timer</h2><div class="timer" id="tv">00:00</div>'+
-   '<div class="row"><button class="btn ghost" data-t="420">7 min</button><button class="btn ghost" data-t="60">1 min</button></div>'+
-   '<button class="btn ghost" id="ts">Stop</button><p style="color:var(--muted);font-size:.9em">7 minuti per la perquisizione, 1 minuto per le arringhe.</p></div>';
+   '<div class="row"><button class="btn ghost" data-t="420">7 min</button><button class="btn ghost" data-t="240">4 min</button><button class="btn ghost" data-t="60">1 min</button></div>'+
+   '<button class="btn ghost" id="ts">Stop</button><p style="color:var(--muted);font-size:.9em">7 minuti per la perquisizione (4 nell\'Atto 3), 1 minuto per le arringhe.</p></div>';
   document.getElementById("bk").onclick=function(){ if(tmr){clearInterval(tmr);tmr=null;} dash(); };
   var tv=document.getElementById("tv");
   function fmt(s){ return ("0"+Math.floor(s/60)).slice(-2)+":"+("0"+(s%60)).slice(-2); }

@@ -79,3 +79,86 @@ Riferimento: `simulazione/analisi.md` (numeri tra parentesi = voci della sezione
 - Poi versione su carta in fronte-retro: 82 pagine su 41 fogli (51 pagine stampate, 31 retri bianchi). Ogni pacchetto comincia su una pagina dispari; sul retro il testo si ferma prima del terzo in basso, che dopo la piega resta all'esterno. I due fogli del TELEFONO hanno il retro bianco, così chi controlla il PIN non mostra il contenuto.
 - Ultima versione su carta: tutto a colori (le foto dei Prologhi privati non sono più in grigio), foto più grandi e quelle scure schiarite per la stampa, mezzi fogli tutti in fondo (pagine 61-82). Sempre 41 fogli fronte-retro; 52 pagine stampate, 30 retri bianchi.
 - Istruzioni sugli oggetti completate (prima pagina, Regole, LEGGIMI): dove sta il sacchetto, 8 pezzi (5 nel turno 1, 3 nel turno 2), cosa è segreto, gli oggetti veri come segnaposto, reperti grandi accanto alla ciotola.
+
+---
+
+# Correzioni dopo la seconda simulazione (versione 4, 18 dicembre 2026)
+
+Riferimento: `simulazione-2/analisi.md`. Colpevole e movente non cambiano.
+
+## Indagine più aperta
+- **Fede secondo sospetto vero.** Sei minuti di silenzio durante il delitto, lite delle 16:30 riferita per intero, 6.000 € «entro stasera» accanto all'appuntamento delle 18:45 nel nuovo foglietto dell'Atto 2. Cercava le chiavi nelle giacche.
+- **Fede non sa più dove è andata la persona delle 18:58.** Tolti palo santo e passi leggeri.
+- **Il video di Gabri** (Atto 3) smentisce Sasha e scagiona Fede nello stesso momento.
+- **Sasha ha una seconda versione** (bagno di sopra) e risposte pronte. Tre persone hanno aperto un'attività nel 2022: Alex, Vale, Sasha.
+- **Tolto** il ricordo di Vale che vede Sasha scrivere al frigo. La nota vocale di Ludo dà solo il movente, non la calligrafia.
+
+## Niente più ricordi a rate
+- Fede, Dani e Vale sanno tutto dal Prologo e scelgono quando parlare; gli atti dicono solo entro quando. Gabri sa dal Prologo che il telefono registrava e può tacerlo.
+
+## Errori
+- **Il ferro**: Sasha lo toglie dalla porta alle 18:46 e lo porta giù; la porta si chiude allora. Pochissimo sangue, ferro strofinato: combacia con la foto.
+- Capsula non più murata: nicchia nascosta da una cassetta, che spiega il rettangolo senza polvere.
+- Regola nuova per quando la verità su un altro scopre il proprio segreto. Istruzioni del telefono uguali su tutti i fogli. Prove valide elencate una per una.
+- Gabri nasconde solo la ciabatta: la stufetta è troppo grande, la presa bruciata è vuota come nella foto.
+- Alex e Vale hanno lasciato i cassetti aperti, come nella foto.
+
+## Immagini e documenti
+- Testi e didascalie adattati alle foto: ferro, nicchia, camera, chiavi (croce bianca, non Soccorso Alpino), vaschetta, sagra di ottobre, telefono di Alex senza ora.
+- **D6 rifatto**: foglio a righe con due lati integri e il fuoco che taglia davvero il testo e il sole (`bruciatura.py`, `immagini/bruciatura.png`).
+- Scrittura a mano irregolare (`mano()` in `stampe.py`), carattere diverso per Ludo.
+
+## Tagli
+- Missione sul primo sospetto, doppio punteggio del segreto, secondo spareggio, ragionamenti già fatti nei fogli di Dani e Fede, domande obbligatorie (ora sono suggerimenti).
+- D5 e D6 si tengono in tasca e si nascondono prima del dolce: niente ritrovamenti in anticipo.
+
+## Tecnica
+- `stampe_carta.py` funziona con pymupdf oppure con pypdfium2.
+
+## Verifica in partita
+- Equilibrio provato con una partita simulata: vedi `simulazione-3/analisi.md`. Il Prologo regge, dall'Atto 1 il sospetto torna su una persona sola.
+
+---
+
+# Correzioni dopo la terza simulazione (versione 5, 18 dicembre 2026)
+
+Riferimento: `simulazione-3/analisi.md`. Colpevole e movente non cambiano.
+
+## Tre sospettati fino al dolce
+- **L'alibi di Alex e Vale ha un buco di undici minuti** (18:49-19:00). Alex è nel ripostiglio di sopra a fare BaitBot. Lo sanno entrambi dal Prologo; Vale deve dirlo entro l'Atto 2.
+- **La scala parte dal salotto**: chi sale alle 18:58 può essere tornato al piano di sopra.
+- **Foglietto di Ludo**: nuova riga su Alex. Tolta la frase che spiegava l'ambiguità.
+- **Sasha ha un alibi che regge**: può confermare i passi di Gabri. Seconda versione nuova: sul divano, non nel bagno di sopra.
+- **La carta bruciata** esce solo nell'Atto 3: tolta dalle 19:05 di Vale e dal foglio di Fede dell'Atto 2.
+- **Il video di Gabri** scagiona insieme Fede, Alex e Vale. Alex si salva con la frase di BaitBot.
+
+## Errori
+- Coperchio: la foto del telefono è ritagliata, le cerniere non si vedono più.
+- Buste con una sola calligrafia: i nomi li ha scritti Ludo.
+- Parti private dell'Atto 3 dopo il telefono. Aiuto per il PIN dopo cinque minuti.
+- Foglio bruciato: Sasha ne parla solo dopo che è uscito.
+- «Solo due chiavi»: lo dice Ludo all'arrivo. Le chiavi erano in un'altra giacca, al piano di sopra.
+- Fede non parla più di sovraccarico: racconta quello che ha visto.
+- «Scusa» in cucina uguale nei due fogli. Domande del Prologo corrette.
+- Ferro posato per terra; straccio bruciato con la lettera; spiegato perché Sasha prende tutta la scatola e come Ludo ha scoperto il Fondo vuoto.
+- Su carta i voti si contano prima di aprire la busta finale (lo dice l'etichetta).
+
+## Regole e punti
+- Primo giro: una domanda a testa, ognuno a una persona diversa. Le sei domande suggerite formano un cerchio.
+- La stessa domanda non si ripete nello stesso capitolo. Nell'arringa si dice anche un secondo nome.
+- Chiariti: domanda diretta, «non te lo dico», che cos'è una prova, confessione.
+- Segreto: +1 se non lo ammetti, +1 se non lo scoprono. Fiuto: +1 per Atto 1 e Atto 2. Nuovo spareggio.
+- Missioni nuove: il tormentone (Gabri), l'avvocato (Sasha, al posto del furto del foglio).
+- Reperti letti a tutti a fine ricerca. Terza perquisizione di quattro minuti.
+
+## Tagli
+- Frasi segnalate, contenuto della lettera di Gabri nei fogli di Alex e Vale (ora lo rivela D5), prova del rumore con la scatola, un DEVI di Dani, sole nella scaletta, «con i miei soli» in D6.
+
+## Aspetto
+- Scritture a mano irregolari lettera per lettera. Foto di scena con luce meno uniforme, grana e colori meno accesi (`ritocco_foto.py`).
+
+## Non corretto
+- I segreti dei personaggi restano costruiti allo stesso modo: cambiarli vuol dire riscrivere il gioco.
+
+## Non verificato
+- La versione 5 non è stata provata con una partita.

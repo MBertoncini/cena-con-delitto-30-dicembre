@@ -10,7 +10,7 @@ Una cena con delitto per **6 persone**, tutte giocanti, senza master. È ambient
 - Una persona tra voi è colpevole e lo scopre leggendo il proprio personaggio. Può capitare anche a te.
 - La storia avanza per capitoli, uno per portata, con una busta da aprire all'arrivo di ciascuna.
 - All'inizio ognuno nasconde in casa uno o due oggetti, seguendo istruzioni segrete. Durante la cena si cercano.
-- Ogni personaggio ha quattro missioni legate alla storia. Si verificano alla fine con il verbale, le schede di voto, gli oggetti e i testimoni, e valgono punti insieme al voto finale.
+- Ogni personaggio ha alcune missioni legate alla storia. Si verificano alla fine con il verbale, le schede di voto, gli oggetti e i testimoni, e valgono punti insieme al voto finale.
 - Durata realistica: **quattro ore, quattro ore e mezza**, dall'aperitivo al conteggio dei punti. Nessuna parte del gioco richiede alcol.
 
 ## 2. Due modi di giocare: scegline uno
@@ -42,9 +42,9 @@ Nella cartella `3-NON-APRIRE-spoiler/` ci sono trama, soluzione e script. Non ap
 ### Gli oggetti: cosa farne
 1. **Prima della cena** procura i 4 oggetti della lista. Attacca a ciascuno con il nastro il suo foglio REPERTO, piegato e chiuso (versione con l'app: il suo cartellino).
 2. Metti i fogli D3 e D4, piegati, nella scatola di latta.
-3. Metti nel sacchetto i 4 oggetti e i fogli D1, D2, D5, D6: **8 pezzi**. Non nascondere niente tu.
+3. Metti nel sacchetto i 4 oggetti e i fogli D1, D2, D5, D6: **8 pezzi**.
 4. **La sera** appoggia il sacchetto in salotto. Dopo l'estrazione dei personaggi, la scheda di ognuno dice che cosa prendere (una o due cose, non uno a testa), in quale zona nasconderlo e in quale turno.
-5. Si nasconde in due turni da tre persone, mentre le altre tre aspettano in un'altra stanza. Dopo il primo turno nel sacchetto restano 3 pezzi, dopo il secondo nessuno.
+5. Si nasconde in due turni da tre persone, mentre le altre tre aspettano in un'altra stanza. Dopo il primo turno nel sacchetto restano 3 pezzi, dopo il secondo nessuno. Due persone tengono in tasca un foglio chiuso e lo nascondono più tardi, mentre si sparecchia il secondo: lo dice la loro scheda.
 6. **Durante la cena** si cercano: in ogni atto la busta dice in quali zone e quante cose ci sono. Chi trova un oggetto apre il foglio attaccato.
 
 Quali sono gli oggetti non è un segreto, quindi puoi portarli e vederli anche se giochi. Sono segreti il posto dove vengono nascosti e quello che c'è scritto nei fogli. Gli oggetti veri fanno solo da segnaposto: non devono somigliare alle foto.
@@ -82,7 +82,7 @@ Gli oggetti veri non sono nel PDF: cosa farne è spiegato nella sezione 3.
 - Ognuno pesca una busta PERSONAGGIO, la apre in disparte e prende il mazzetto con la propria lettera.
 - La busta comune si legge tutti insieme, ad alta voce. Poi ognuno apre il proprio pacchetto con lo stesso nome e lo legge in silenzio.
 - Una delle buste comuni si apre a una condizione scritta sull'etichetta: chi la apre legge solo la prima riga per controllare, come spiegato nella busta dell'atto.
-- Per i 7 minuti delle perquisizioni basta il timer di un telefono qualsiasi o un orologio.
+- Per le perquisizioni (7 minuti, 4 nell'Atto 3) basta il timer di un telefono qualsiasi o un orologio.
 
 ## 6. La serata
 
@@ -91,26 +91,28 @@ Gli oggetti veri non sono nel PDF: cosa farne è spiegato nella sezione 3.
 | 19:30 | Arrivo | Si legge il riquadro iniziale delle Regole (due minuti). |
 | 19:45 | Estrazione | Ognuno pesca una busta PERSONAGGIO e apre la propria scheda. |
 | 19:55 | Nascondigli | Due turni da tre persone, tre minuti ciascuno. Le schede dicono turno e zona. |
-| 20:05 | Aperitivo, Prologo | Busta del Prologo, lettura, parti private, presentazioni, un giro di domande (una a testa), verbale. |
+| 20:05 | Aperitivo, Prologo | Busta del Prologo, lettura, parti private, presentazioni, un giro di domande (una a testa, ognuno a una persona diversa), verbale. |
 | 20:45 | Primo, Atto 1 | Busta, lettura, parti private. Prima del secondo: perquisizione e verbale. |
-| 21:35 | Secondo, Atto 2 | Come sopra. |
-| 22:20 | Dolce, Atto 3 | Busta, lettura, telefono, perquisizione, verbale. |
-| 23:05 | Arringhe e voto | Un minuto a testa, poi le schede nella ciotola. |
-| 23:25 | Rivelazione | Busta finale, lettura dei voti, soluzione, conteggio dei punti. Fine verso le 23:50. |
+| 21:35 | Secondo, Atto 2 | Come sopra. Mentre si sparecchia si nascondono gli ultimi due fogli. |
+| 22:20 | Dolce, Atto 3 | Busta, lettura, telefono. Solo dopo il telefono le parti private. Poi perquisizione breve (4 minuti) e verbale. |
+| 23:05 | Arringhe e voto | Un minuto a testa: chi accusi, perché, e il tuo secondo nome. Poi le schede nella ciotola. |
+| 23:25 | Rivelazione | Prima si leggono le schede e si contano i voti, poi busta finale, soluzione, conteggio dei punti. Fine verso le 23:50. |
 
 Gli orari li decide la cena. Perquisizioni e verbale stanno bene nei tempi morti, mentre si prepara la portata successiva. Gli orari della storia non coincidono con quelli veri.
 
 ## 7. Regole da sapere (le complete sono nell'app o nei fogli delle Regole)
-- Chi è innocente può mentire solo sul proprio segreto. Su ciò che ha visto, sentito o toccato degli altri può tacere, ma se glielo chiedono direttamente risponde il vero. Chi è colpevole può mentire su tutto.
+- Chi è innocente può mentire solo sul proprio segreto. Su ciò che ha visto, sentito o toccato degli altri può tacere, ma se glielo chiedono direttamente risponde il vero. Se quella verità scopre anche il suo segreto, dice il vero su chi o cosa ha visto e può mentire su cosa faceva. Chi è colpevole può mentire su tutto.
 - Su nascondigli, regole e punteggio nessuno mente, nemmeno chi è colpevole.
 - Il posto dove un oggetto è stato nascosto stasera non è un indizio.
-- In perquisizione chi trova qualcosa dice subito «trovato» e l'etichetta; il contenuto può tenerlo per sé fino alla portata successiva. Chi ha nascosto qualcosa può cercare, ma non tocca il proprio nascondiglio.
+- In perquisizione chi trova qualcosa dice subito «trovato» e l'etichetta; finita la ricerca lo legge a tutti. Chi ha nascosto qualcosa può cercare, ma non tocca il proprio nascondiglio.
 - Durante perquisizioni e voto i reperti stanno al centro del tavolo (nella ciotola o accanto, se sono grandi) e non si toccano.
-- Le indicazioni «DEVI» vanno eseguite entro la fine della portata; se sono già state fatte, sono fatte.
+- Le indicazioni «DEVI» vanno eseguite entro la fine della portata; se sono già state fatte, sono fatte. «Una domanda per te» è solo un suggerimento.
 - Verbale: alla fine di ogni capitolo, al tre, ognuno indica chi sospetta di più. Si scrive l'indicazione di ciascuno.
-- Voto: colpevole +3, movente +2, prove fino a +3. Anche chi è colpevole compila la scheda, ma non ne prende punti.
-- Ammettere il proprio segreto dopo che le schede sono nella ciotola non toglie punti.
-- Spareggio: chi ha indicato la persona colpevole in più capitoli del verbale; poi chi ha più prove giuste; poi ex aequo.
+- Voto: colpevole +3, movente +2, fino a tre prove (+1 ciascuna). Anche chi è colpevole compila la scheda, ma non ne prende punti.
+- Il proprio segreto si può confessare quando si vuole: costa solo i punti di quella missione.
+- Fiuto: +1 per l'Atto 1 e +1 per l'Atto 2 a chi nel verbale aveva indicato la persona colpevole.
+- Parità: vince chi l'aveva indicata già nel Prologo; poi ex aequo.
+- La stessa domanda non si fa due volte alla stessa persona nello stesso capitolo.
 
 ## 8. La casa
 I testi parlano di ambienti generici e nel Prologo c'è una pianta della baita della storia con i percorsi che contano: valgono quelli, anche se la vostra casa è fatta diversamente.
@@ -120,7 +122,7 @@ Niente nascondigli vicino a stufe, camini, candele accese, forni, prese elettric
 ## 9. Problemi
 - **L'app non si apre**: vedi la sezione 4, oppure versione su carta.
 - **Telefono scarico (app)**: si usa quello di un'altra persona con «Ricomincia», il proprio codice e le parole d'ordine già uscite.
-- **Un oggetto non salta fuori**: dopo 7 minuti chi l'ha nascosto guida la ricerca con «acqua, fuochino, fuoco».
+- **Un oggetto non salta fuori**: a tempo scaduto chi l'ha nascosto guida la ricerca con «acqua, fuochino, fuoco».
 - **Si trova un oggetto di un atto successivo**: si dice «trovato, è dell'Atto N» e lo si rimette dov'era, chiuso.
 - **Una persona in meno**: il gioco funziona solo in sei. Serve un sostituto; il personaggio si impara in cinque minuti.
 - **La cena va lunga**: nessun problema, il gioco non ha scadenze interne.

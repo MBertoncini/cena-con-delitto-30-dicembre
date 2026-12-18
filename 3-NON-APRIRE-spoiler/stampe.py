@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Costruisce stampe.html (A4, una pagina per foglio, piegatura in tre con etichetta in alto)."""
-import html as H
+import html as H, random, re
 import contenuto as C
 
 def e(s):
@@ -12,6 +12,19 @@ SUN = ('<svg class="sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" 
 HALFSUN = ('<svg class="sun" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 13 A7 7 0 0 0 20 27" fill="none" stroke="currentColor" stroke-width="2.4"/>'
            + "".join('<line x1="20" y1="3" x2="20" y2="9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" transform="rotate(%d 20 20)"/>' % a for a in (180, 225, 270, 315))
            + '</svg>')
+
+def mano(txt, seme=1, forza=1.0):
+    """Scrittura a mano meno regolare: ogni parola e' un po' storta e un po' fuori riga."""
+    rnd = random.Random(seme)
+    def lettera(m):
+        return (f'<i style="transform:rotate({rnd.uniform(-5, 5) * forza:.1f}deg) translateY({rnd.uniform(-.22, .22) * forza:.2f}mm) '
+                f'scale({rnd.uniform(.93, 1.06):.2f},{rnd.uniform(.92, 1.1):.2f})">{m.group(0)}</i>')
+    def parola(m):
+        r, y, x = rnd.uniform(-1.6, 1.6) * forza, rnd.uniform(-.55, .55) * forza, rnd.uniform(.97, 1.035)
+        dentro = re.sub(r"&\w+;|[^\s&]", lettera, m.group(0))
+        return f'<span class="w" style="transform:rotate({r:.2f}deg) translateY({y:.2f}mm) scale({x:.3f})">{dentro}</span>'
+    pezzi = re.split(r"(<svg.*?</svg>|<[^>]+>)", txt, flags=re.S)
+    return "".join(p if p.startswith("<") else re.sub(r"[^\s]+", parola, p) for p in pezzi)
 
 CSS = r"""
 @page { size: A4; margin: 0; }
@@ -63,7 +76,7 @@ h1 { font-family: Georgia, serif; margin: 0 0 3mm; }
 .receipt { width: 78mm; margin: 2mm auto 0; padding: 6mm 6mm 8mm; background: #fbfbf7; border: .3mm solid #ccc; font-family: Consolas, "Courier New", monospace; font-size: 8.6pt; line-height: 1.32; position: relative; }
 .receipt .c { text-align: center; } .receipt .r { display: flex; justify-content: space-between; }
 .receipt hr { border: 0; border-top: .3mm dashed #888; margin: 2mm 0; }
-.scribble { font-family: "Lucida Handwriting", cursive; color: #1a2a7a; font-size: 10pt; transform: rotate(-4deg); margin-top: 3mm; }
+.scribble { font-family: "Mistral", "Rage Italic", cursive; color: #1a2a7a; font-size: 14pt; line-height: 1.15; transform: rotate(-4deg); margin-top: 3mm; }
 .letters { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
 .letter { padding: 5mm 5mm 4mm; background: #fffdf6; border: .3mm solid #d8d2c0; box-shadow: .6mm .8mm 1.2mm rgba(0,0,0,.18); font-size: 11.2pt; line-height: 1.32; }
 .letter .who { font-family: "Segoe UI", sans-serif; font-size: 7.5pt; letter-spacing: .15em; text-transform: uppercase; color: #777; margin-bottom: 1.5mm; }
@@ -71,7 +84,8 @@ h1 { font-family: Georgia, serif; margin: 0 0 3mm; }
 .lt-dani { font-family: "Comic Sans MS", sans-serif; color: #555; text-transform: uppercase; font-size: 9.6pt; transform: rotate(.7deg); }
 .lt-vale { font-family: "Kristen ITC", cursive; color: #6a2a8a; font-size: 10.4pt; transform: rotate(.5deg); }
 .lt-fede { font-family: "Segoe Print", cursive; color: #111; font-size: 10.2pt; transform: rotate(-.6deg); }
-.lt-ludo { font-family: "Lucida Handwriting", cursive; color: #111; font-size: 9.6pt; transform: rotate(.4deg); }
+.w, .w i { display: inline-block; font-style: normal; }
+.lt-ludo { font-family: "Mistral", "Rage Italic", cursive; color: #111; font-size: 13.2pt; line-height: 1.18; transform: rotate(.4deg); }
 .lt-gabri { font-family: "Segoe Script", cursive; color: #c0186a; font-size: 11pt; }
 .green-env { background: #1f7a3f; color: #fff; padding: 4mm 5mm; border-radius: 1mm; box-shadow: .6mm .8mm 1.2mm rgba(0,0,0,.25); }
 .green-env .top { font-family: "Bradley Hand ITC", cursive; font-size: 15pt; font-weight: 700; }
@@ -79,20 +93,21 @@ h1 { font-family: Georgia, serif; margin: 0 0 3mm; }
 .seed .sun { width: 5mm; height: 5mm; }
 .capsule-h { text-align: center; font-family: Georgia, serif; font-size: 12pt; letter-spacing: .2em; text-transform: uppercase; margin-bottom: 4mm; }
 .notebook { background: #fffef8; border: .3mm solid #d8d2c0; border-left: 1mm solid #e88; padding: 3mm 5mm 3mm 7mm; box-shadow: .6mm .8mm 1.2mm rgba(0,0,0,.18);
-  font-family: "Lucida Handwriting", cursive; font-size: 9.2pt; line-height: 1.75; color: #111; }
+  font-family: "Mistral", "Rage Italic", cursive; font-size: 13.4pt; line-height: 1.42; color: #111; }
 .burn-wrap { display: flex; justify-content: center; margin-top: 6mm; }
 .burn { width: 150mm; padding: 14mm 16mm 16mm; background: radial-gradient(ellipse at 50% 45%, #f4ead2 0%, #eadbb5 55%, #b98a4a 78%, #4a2a10 92%, #120800 100%);
   clip-path: polygon(3% 12%, 10% 4%, 22% 8%, 31% 1%, 44% 6%, 57% 2%, 66% 9%, 79% 3%, 93% 10%, 98% 24%, 95% 38%, 99% 52%, 94% 66%, 97% 81%, 88% 93%, 74% 97%, 61% 92%, 48% 99%, 33% 94%, 20% 98%, 9% 90%, 2% 76%, 5% 60%, 1% 45%, 4% 30%);
   font-family: "Bradley Hand ITC", cursive; color: #13803a; font-size: 15pt; font-weight: 700; line-height: 1.45; }
 .fridge { zoom: 1.22; position: relative; width: 150mm; height: 112.5mm; margin: 0 auto; overflow: hidden; border-radius: 2mm; }
-.fridge img, .burnphoto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.burnphoto img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fridge img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .fridge .pt { position: absolute; left: 42.5mm; top: 27mm; width: 67mm; height: 64mm; display: flex; flex-direction: column; justify-content: center;
   font-family: "Bradley Hand ITC", "Segoe Print", cursive; color: #0f7a33; font-size: 19pt; line-height: 1.2; font-weight: 700; transform: rotate(-1deg); }
-.burnphoto { position: relative; width: 176mm; height: 132mm; margin: -2mm auto 0; overflow: hidden; }
-.burnphoto .bt { position: absolute; left: 27mm; right: 27mm; top: 25mm; bottom: 25mm; display: flex; flex-direction: column; justify-content: center;
-  font-family: "Bradley Hand ITC", cursive; color: #13803a; font-size: 14.5pt; font-weight: 700; line-height: 1.38; }
-.burnphoto .gap { color: #6b4a22; font-family: Georgia, serif; font-weight: 400; font-size: 11pt; }
-.burnphoto .faded { opacity: .45; }
+.burnphoto { position: relative; width: 168mm; height: 126mm; margin: -2mm auto 0; overflow: hidden;
+  background: repeating-linear-gradient(#f6efdd 0 9.6mm, #cfd8dc 9.6mm 9.8mm); }
+.burnphoto .bt { position: absolute; left: 4mm; right: -30mm; top: 12.2mm; white-space: nowrap;
+  font-family: "Bradley Hand ITC", cursive; color: #13803a; font-size: 18pt; font-weight: 700; line-height: 9.8mm; }
+.burnphoto .sun { width: 10mm; height: 10mm; }
 .burn .gap { color: #6b4a22; font-family: Georgia, serif; font-weight: 400; font-size: 11pt; }
 .burn .faded { opacity: .45; }
 table.score { border-collapse: collapse; width: 100%; font-size: 10pt; }
@@ -196,20 +211,32 @@ def pages_buste():
     out.append(page_busta("Neve Rossa · busta", "ATTO 2", "Si apre quando arriva il SECONDO", "Non prima", "atto2", """
 <ol class="steps"><li>App, capitolo <b>Atto 2</b>, parola d'ordine.</li><li>Una persona legge ad alta voce. Poi ognuno legge la propria parte privata.</li><li>Prima del dolce: perquisizione e verbale.</li></ol>"""))
     out.append(page_busta("Neve Rossa · busta", "ATTO 3", "Si apre quando arriva il DOLCE", "Non prima", "atto3", """
-<ol class="steps"><li>App, capitolo <b>Atto 3</b>, parola d'ordine.</li><li>Una persona legge ad alta voce. Poi ognuno legge la propria parte privata.</li><li>Poi: perquisizione, verbale, un minuto di arringa a testa, voto sulle schede.</li></ol>"""))
-    out.append(page_busta("Neve Rossa · busta", "FINALE", "Si apre SOLO DOPO IL VOTO", "Quando tutte le schede di voto sono nella ciotola", "finale", """
-<ol class="steps"><li>App, capitolo <b>Rivelazione</b>, parola d'ordine.</li><li>Leggete ad alta voce le schede di voto e contate i voti.</li><li>Una persona preme il pulsante e legge a tutti.</li><li>Conteggio dei punti sul tabellone (ultima pagina del materiale).</li></ol>"""))
+<ol class="steps"><li>App, capitolo <b>Atto 3</b>, parola d'ordine.</li><li>Una persona legge ad alta voce. Si sblocca il telefono e si legge a tutti. <b>Solo dopo</b> ognuno legge la propria parte privata.</li><li>Poi: perquisizione (4 minuti), verbale, un minuto di arringa a testa, voto sulle schede.</li></ol>"""))
+    out.append(page_busta("Neve Rossa · busta", "FINALE", "Si apre SOLO DOPO IL VOTO", "Prima di aprirla leggete le schede ad alta voce e contate i voti", "finale", """
+<ol class="steps"><li>App, capitolo <b>Rivelazione</b>, parola d'ordine.</li><li>Una persona preme il pulsante e legge a tutti.</li><li>Conteggio dei punti sul tabellone (ultima pagina del materiale).</li></ol>"""))
     return out
 
 # ---------------------------------------------------------------------------
 def doc_page(code, sub, note, content):
     return fold_page("Neve Rossa · documento", code, sub, note, content)
 
+def lettera(m):
+    return m.group(1) + mano(m.group(2), len(m.group(2)), .8) + "</div>"
+
+def a_mano(pagina):
+    """Applica mano() al testo delle lettere e del quaderno di Ludo (non alle etichette)."""
+    pagina = re.sub(r'(<div class="letter [^>]*><div class="who"[^>]*>[^<]*</div>)(.*?)</div>', lettera, pagina, flags=re.S)
+    pagina = re.sub(r'(<div class="notebook">)(.*?)</div>', lettera, pagina, flags=re.S)
+    return re.sub(r'(<div class="scribble">)(.*?)</div>', lettera, pagina, flags=re.S)
+
 def pages_documenti():
+    return [a_mano(p) for p in _pages_documenti()]
+
+def _pages_documenti():
     out = []
     # D1 biglietto frigo
     out.append(doc_page("D1", "Si apre dall'ATTO 1", "Non aprire prima dell'Atto 1. Se lo trovi prima, rimettilo dov'era.", f"""
-<div class="fridge"><img src="immagini/frigo.jpg"><div class="pt"><div>Il latte d'avena nel frigo è MIO.<br>Non è una richiesta,<br>è un'informazione.<br>Grazie. {SUN}</div></div></div>
+<div class="fridge"><img src="immagini/frigo.jpg"><div class="pt"><div>{mano("Il latte d'avena nel frigo è MIO.<br>Non è una richiesta,<br>è un'informazione.<br>Grazie. " + SUN, 11)}</div></div></div>
 <p class="note" style="text-align:center;margin-top:5mm">Biglietto trovato in cucina. Scritto a penna, inchiostro verde. Niente firma: al suo posto, un piccolo sole disegnato.</p>"""))
     # D2 scontrino
     righe = [("TORTA DELLA NONNA SURG. 900G", "4,99")] * 4 + [("ZUCCHERO A VELO 250G", "0,79")] * 3 + [("PINOLI \"SCELTA PREMIUM\" 100G", "3,49")]
@@ -233,7 +260,7 @@ def pages_documenti():
 <p class="note">Lettere trovate nella capsula, ognuna nella sua busta bianca con il nome. Continua nel foglio D4.</p>"""))
     # D4 lettere (Fede, Ludo) + busta verde
     words = ["baita", "slitta", "fiocco", "mirtillo", "stufa", "cometa", "abete", "rifugio", "cioccolata", "scintilla", "lanterna", "polenta"]
-    seed = "".join('<div>%d%s %s</div>' % (i + 1, SUN, w) for i, w in enumerate(words))
+    seed = "".join('<div>%s</div>' % mano('%d%s %s' % (i + 1, SUN, w), 40 + i) for i, w in enumerate(words))
     out.append(doc_page("D4", "Si apre dall'ATTO 2", "Sta dentro la scatola di latta. Si apre quando la scatola viene trovata.", f"""
 <div class="capsule-h">Capsula del tempo · Banda della Baita · 30/12/2016</div>
 <div class="letters">
@@ -252,22 +279,25 @@ def pages_documenti():
 1) ALEX: chi c'è davvero dietro il bot?<br>
 2) VALE: lo scontrino!!<br>
 3) DANI: porchetta-gate<br>
-4) FEDE: febbraio?<br>
+4) FEDE: bolletta di febbraio?!<br>
 5) GABRI: la canzone (lettera presa)<br>
-6) FINALE: la busta verde ☀ e il FONDO.<br>&nbsp;&nbsp;&nbsp;ultima possibilità alle 18:45, se no in diretta<br>
-chiusura: «Dieci anni dopo, siamo ancora una banda?»</div>
+6) FINALE: la busta verde e il FONDO.<br>&nbsp;&nbsp;&nbsp;ultima possibilità alle 18:45, se no in diretta<br>
+chiusura: salutare mamma, ringraziare lo sponsor (materassi)</div>
 <div class="letter lt-gabri"><div class="who">lettera · Gabri</div>30.12.2016 ♡ La cosa che non ho mai detto a nessuno: stasera Ludo ha suonato una canzone sua, «Neve a dicembre», ed è la cosa più bella che abbia mai sentito. Mentre tutti cantavano l'ho ricopiata sul diario, parola per parola.<br><i>«Neve a dicembre, cadi piano, / che domani non c'è, / tieni il tempo nella mano / come un fiocco su di te»</i><br>Un giorno la canterò io, su un palco vero, e Ludo non se lo ricorderà nemmeno. Scusa Ludo. Pentimento: zero. ♡ Gabri</div>
 </div>
 <p class="note">Cartellina trovata nella camera di Ludo: dentro, un foglio di quaderno scritto da Ludo e una lettera del 2016 nella sua busta bianca.</p>"""))
-    # D6 frammento bruciato
+    # D6 frammento bruciato: il testo continua sotto la bruciatura, che lo taglia davvero
+    righe = ["La cosa che non ho mai detto a nessuno. Mentre Ludo dettava",
+             "ridendo e tutti ballavano, le dodici parole le scrivevo io,",
+             "con la penna buona. Prima di chiudere la busta verde",
+             "le ho fotografate. Di nascosto. Non so nemmeno perch\u00e9.",
+             "Forse per paura di dimenticarle. O forse perch\u00e9 se tra dieci",
+             "anni il Fondo varr\u00e0 tanto e io avr\u00f2 bisogno di soldi,",
+             "qualcuno potrebbe anche prenderli senza dirlo.",
+             "Scherzo. Tanto nessuno lo sapr\u00e0 mai. Ciao, " + SUN]
     out.append(doc_page("D6", "Si apre dall'ATTO 3", "Non aprire prima dell'Atto 3. Se lo trovi prima, rimettilo dov'era.", f"""
-<div class="burnphoto"><img src="immagini/carta-bruciata.jpg"><div class="bt"><div>
-<span class="gap">[…]</span> <span class="faded">…sa che non ho mai detto a nessuno.</span> Mentre Ludo dettava le dodici parole e tutti ballavano, io le scrivevo <span class="gap">[…]</span><br>
-<span class="gap">[…]</span> e prima di chiudere la busta verde ho fatto una foto. Di nascosto. Non so nemmeno perché. Forse per <span class="gap">[…]</span><br>
-<span class="gap">[…]</span> se tra dieci anni il Fondo varrà tanto, e io avrò bisogno <span class="gap">[…]</span><br>
-<span class="gap">[…]</span> nessuno lo saprà mai. {HALFSUN} <span class="gap">[… bruciato …]</span>
-</div></div></div>
-<p class="note" style="text-align:center">Questo foglio rappresenta un frammento di carta recuperato con l'attizzatoio nella cenere della stufa del salotto, dietro la griglia, mezzo bruciato. Inchiostro verde.</p>"""))
+<div class="burnphoto"><div class="bt">{"<br>".join(mano(r, 60 + n, .6) for n, r in enumerate(righe))}</div><img src="immagini/bruciatura.png"></div>
+<p class="note" style="text-align:center">Recuperato dalla stufa del salotto, dietro la griglia. Inchiostro verde.</p>"""))
     return out
 
 # ---------------------------------------------------------------------------
@@ -276,7 +306,7 @@ def ballots_html():
     for i in range(6):
         b += """<div class="ballot"><b>SCHEDA DI VOTO</b><div class="small">Il mio personaggio:</div><div class="ln"></div>
 <div class="small">Chi è colpevole (+3). Se sei tu: la persona che cerchi di far accusare.</div><div class="ln"></div><div class="small">Movente (+2):</div><div class="ln"></div>
-<div class="small">Prove o passaggi della dinamica (fino a tre, +1 ciascuno):</div><div class="ln"></div><div class="ln"></div><div class="small">Sul retro: le risposte richieste dalle missioni.</div></div>"""
+<div class="small">Tre prove (+1 l'una): oggetti, orari, testimoni.</div><div class="ln"></div><div class="ln"></div><div class="small">Sul retro: le risposte richieste dalle missioni.</div></div>"""
     return b
 
 def verbale_tabellone_page(titolo):
@@ -287,16 +317,16 @@ def verbale_tabellone_page(titolo):
     return f"""<section class="page"><div class="free" style="padding:9mm 11mm">
 <h1 style="font-size:15pt">{titolo}</h1>
 <h3 style="margin:1mm 0">Verbale per i carabinieri</h3>
-<p class="small">Alla fine di ogni capitolo, prima della portata successiva: al tre ognuno indica con il dito la persona che sospetta di più. Nella riga del capitolo si scrive, sotto il nome di ciascuno, chi ha indicato. Nell'ultima colonna il nome più indicato (a pari merito, tutti). Il foglio resta sul tavolo: serve per missioni e spareggio.</p>
+<p class="small">Alla fine di ogni capitolo, prima della portata successiva: al tre ognuno indica con il dito la persona che sospetta di più. Nella riga del capitolo si scrive, sotto il nome di ciascuno, chi ha indicato. Nell'ultima colonna il nome più indicato (a pari merito, tutti). Il foglio resta sul tavolo: alla fine serve per i punti.</p>
 <table class="score" style="font-size:9pt"><tr><th style="width:18mm">Capitolo</th>{head}<th>A verbale</th></tr>{vrows}</table>
 <h3 style="margin:5mm 0 1mm">Tabellone dei punti</h3>
-<table class="score" style="font-size:9.5pt"><tr><th>Personaggio</th><th>Colpevole<br>(+3)</th><th>Movente<br>(+2)</th><th>Prove<br>(max +3)</th><th>Missioni</th><th>Totale</th><th>Spareggio:<br>colpevole a verbale</th></tr>{rows}</table>
+<table class="score" style="font-size:9.5pt"><tr><th>Personaggio</th><th>Colpevole<br>(+3)</th><th>Movente<br>(+2)</th><th>Prove<br>(max +3)</th><th>Fiuto, Atti 1 e 2<br>(max +2)</th><th>Missioni</th><th>Totale</th></tr>{rows}</table>
 <ul class="steps" style="margin-top:3mm;font-size:9.5pt">
 <li><b>Scheda di voto</b>: confrontata con la Rivelazione. Chi è colpevole non prende punti dalla scheda: conta solo per la sua missione.</li>
-<li><b>Missioni</b>: ognuno legge le proprie e dichiara quali ha completato; si applica il criterio scritto nella missione (verbale, schede, oggetti mostrati, due testimoni, conferma della persona coinvolta).</li>
-<li><b>Segreti</b>: «non ammettere» fallisce se due persone testimoniano un'ammissione fatta prima che le schede fossero nella ciotola. Dopo il voto si può confessare liberamente.</li>
+<li><b>Fiuto</b>: un punto per l'Atto 1 e uno per l'Atto 2, se nel verbale hai indicato la persona colpevole.</li>
+<li><b>Missioni</b>: ognuno legge le proprie e dichiara quali ha completato; si applica il criterio scritto nella missione.</li>
 <li><b>Reperti presi dal tavolo</b>: valgono solo se nessuno ha detto subito «ti ho visto». Durante perquisizioni e voto i reperti stanno nella ciotola e non si toccano.</li>
-<li><b>Spareggio</b>: vince chi ha indicato la persona colpevole in più capitoli del verbale; poi chi ha più prove giuste; poi ex aequo.</li>
+<li><b>Parità</b>: vince chi aveva indicato la persona colpevole già nel Prologo; poi ex aequo.</li>
 </ul>
 </div></section>"""
 

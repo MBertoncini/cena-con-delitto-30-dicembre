@@ -65,7 +65,7 @@ async function run(){
   q('#bk').click(); await wait(50);
   q('#pw4').value=EXP.pw.finale; q('[data-un="4"]').click(); await wait(300);
   ok(q('[data-pr="4"]')===null, 'UI: rivelazione senza parte privata');
-  q('[data-sh="4"]').click(); await wait(50); q('#rvb').click(); await wait(30); ok(/Le prove/.test(txt()), 'UI: rivelazione mostrata');
+  q('[data-sh="4"]').click(); await wait(50); q('#rvb').click(); await wait(30); ok(/Come ci si arrivava/.test(txt()), 'UI: rivelazione mostrata');
   q('#bk').click(); await wait(50);
   q('#rep').click(); await wait(50); q('#rc').value=EXP.rep.O1.code.toLowerCase(); q('#rb').click(); await wait(300); ok(/Reperto/.test(txt()), 'UI: reperto O1 da UI');
   q('#bk').click(); await wait(50); q('#bk').click(); await wait(50);

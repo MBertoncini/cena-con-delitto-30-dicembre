@@ -130,8 +130,8 @@ def foto(nome, h, cap=""):
     return f'<div class="foto"><img src="immagini/{nome}.jpg" style="height:{h}mm">{c}</div>'
 
 MEMO = {
-    "alex": ("alex", "Ore 3:12. BaitBot non dorme mai.", 72),
-    "dani": ("dani", "Ariccia, agosto. «Il corpo è un tempio.»", 100),
+    "alex": ("alex", "BaitBot non dorme mai. Tu ogni tanto sì.", 72),
+    "dani": ("dani", "La sagra, ottobre. «Il corpo è un tempio.»", 100),
     "gabri": ("gabri", "30 dicembre 2016. Il diario era il tuo, la canzone no.", 84),
     "vale": ("vale", "Prima e dopo. La differenza è 27 euro.", 74),
     "fede": ("fede", "L'armadio della cantina. Roba tua.", 96),
@@ -198,8 +198,8 @@ def instructions(z):
 <ol class="steps" style="font-size:9.6pt;line-height:1.35">
 <li><b>Procura:</b> una ciabatta multipresa o prolunga vecchia (non si collega), una scatola di latta con coperchio, 2-4 chiavi vecchie su un anello, una vaschetta di plastica da affettato vuota e lavata. Poi 6 buste uguali, 6 elastici, nastro, forbici, 6 penne, 6 spille da balia, un sacchetto e una ciotola.</li>
 <li><b>Prima della cena</b> attacca a ogni oggetto il suo foglio REPERTO piegato e chiuso, e metti D3 e D4 piegati nella scatola di latta.</li>
-<li><b>Nel sacchetto</b> metti i 4 oggetti e i fogli D1, D2, D5, D6: 8 pezzi in tutto. Non nascondere niente tu.</li>
-<li><b>La sera</b> appoggia il sacchetto in salotto. Dopo l'estrazione dei personaggi ognuno prende di nascosto le cose scritte sulla propria scheda e le nasconde in casa. Durante la cena si cercano.</li>
+<li><b>Nel sacchetto</b> metti i 4 oggetti e i fogli D1, D2, D5, D6: 8 pezzi in tutto.</li>
+<li><b>La sera</b> appoggia il sacchetto in salotto. Dopo l'estrazione dei personaggi ognuno prende di nascosto le cose scritte sulla propria scheda e le nasconde in casa, subito o prima del dolce. Durante la cena si cercano.</li>
 </ol>
 </div></section>"""
 
@@ -245,21 +245,21 @@ def build():
     crime = ('<div class="crime"><div class="in"><div class="b">SCENA DEL CRIMINE</div><div style="font-size:16pt;font-weight:800">LA CANTINA</div>'
              '<div style="font-size:10pt;margin-top:2mm">Qui, alle 19:40 del 30 dicembre 2026, è stato trovato Ludovico «Ludo» Zanardi.<br>Non toccare niente. I carabinieri arrivano all\'alba.</div></div></div>')
     parts.append(pkt("PUB-PROLOGO", comune, "PROLOGO", "Si apre all'APERITIVO", "Quando tutti hanno aperto il proprio personaggio e i nascondigli sono fatti",
-                     "<h2>Prologo</h2>" + foto("baita", 96) + adatta(md(C.PROLOGO_SHARED)) + "<p class='small'>Ritagliate il cartello qui sotto.</p>" + crime) + RETRO)
+                     "<h2>Prologo</h2>" + foto("baita", 70) + adatta(md(C.PROLOGO_SHARED)) + "<p class='small'>Ritagliate il cartello qui sotto.</p>" + crime) + RETRO)
     a1 = md(C.ATTO1_SHARED)
     fatti = re.search(r'<div class="box gold">(?:(?!</div>).)*Fatti accertati.*?</div>', a1, re.S).group(0)
-    a1 = sub(a1, [(fatti, ""), ("<h3>Prima del secondo</h3>", fatti + foto("scale", 72, "La cantina alle 19:41. Foto fatta con il telefono di Dani.")
-                  + foto("nicchia", 72, "Lo scaffale e la nicchia dietro i barattoli.") + "<h3>Prima del secondo</h3>")])
+    a1 = sub(a1, [(fatti, ""), ("<h3>Prima del secondo</h3>", fatti + foto("scale", 72, "Il ferro da stiro in fondo alle scale. Foto fatta da Dani: Ludo è a sinistra, fuori dall'inquadratura.")
+                  + foto("nicchia", 72, "La nicchia aperta e il segno lasciato dalla cassetta di marmellate.") + "<h3>Prima del secondo</h3>")])
     parts.append(pkt("PUB-ATTO1", comune, "ATTO 1", "Si apre quando arriva il PRIMO", "Non prima", "<h2>Atto 1. La cantina</h2>" + a1))
     a2 = sub(md(C.ATTO2_SHARED), [("<h3>Prima del dolce</h3>", foto("camera", 118, "La camera di Ludo, come l'avete trovata.") + "<h3>Prima del dolce</h3>")])
     parts.append(pkt("PUB-ATTO2", comune, "ATTO 2", "Si apre quando arriva il SECONDO", "Non prima", "<h2>Atto 2. Dieci anni dopo</h2>" + a2))
     parts.append(pkt("PUB-ATTO3", comune, "ATTO 3", "Si apre quando arriva il DOLCE", "Non prima",
                      "<h2>Atto 3. Prima di mezzanotte</h2>" + adatta(md(sub(C.ATTO3_SHARED, [("Chi pensa di avere il PIN lo prova. Dopo tre errori la stessa persona aspetta due minuti. Chi lo sblocca legge a tutti quello che trova.", "")])))) + RETRO)
     parts.append(pkt("PUB-TELEFONO", comune, "TELEFONO", "Si apre solo nell'Atto 3", "Quando qualcuno dice ad alta voce un PIN di sei cifre. Chi apre legge solo la prima riga.",
-                     f'<div class="big">PIN giusto: {C.PIN}</div><p style="text-align:center"><b>Se il PIN detto ad alta voce non è questo, richiudete subito senza leggere oltre.</b></p><p style="text-align:center">Se è giusto, il contenuto è sul foglio successivo.</p></section>' + RETRO + '<section class="pkt"><h2>Il telefono di Ludo</h2><p>Chi ha detto il PIN giusto legge ad alta voce.</p>'
-                     + md(C.PHONE) + foto("telefono", 132)) + RETRO)
-    parts.append(pkt("PUB-FINALE", comune, "FINALE", "Si apre SOLO DOPO IL VOTO", "Quando tutte le schede di voto sono nella ciotola",
-                     "<h2>Rivelazione</h2>" + adatta(md(C.FINALE_SHARED)) + md(C.FINALE_REVEAL)) + RETRO)
+                     f'<div class="big">PIN giusto: {C.PIN}</div><p style="text-align:center"><b>Se il PIN detto ad alta voce non è questo, richiudete subito senza leggere oltre.</b></p><p style="text-align:center">Se è giusto, il contenuto è sul foglio successivo.</p></section>' + RETRO + '<section class="pkt"><h2>Il telefono di Ludo</h2><p>Chi ha aperto la busta legge tutto ad alta voce.</p>'
+                     + md(C.PHONE) + foto("telefono", 108)) + RETRO)
+    parts.append(pkt("PUB-FINALE", comune, "FINALE", "Si apre SOLO DOPO IL VOTO", "Prima di aprirla leggete le schede ad alta voce e contate i voti",
+                     "<h2>Rivelazione</h2>" + adatta(md(C.FINALE_SHARED.split("!w")[0])) + sub(md(C.FINALE_REVEAL), [("<h3>Dopo</h3>", '<h3 style="break-before:page">Dopo</h3>')])) + RETRO)
     for i, d in enumerate(stampe.pages_documenti()):
         parts.append(con_mark(d, f"DOC-D{i + 1}") + RETRO)
     # ---- 3. mezzi fogli, da tagliare
@@ -267,7 +267,7 @@ def build():
     for c in by_letter:
         L = letters[c]
         for n in (1, 2, 3):
-            pezzi.append((f"P{L}-atto{n}", "Neve Rossa · pacchetto " + L, f"{L} · ATTO {n}", f"Si apre quando si apre la busta comune dell'Atto {n}",
+            pezzi.append((f"P{L}-atto{n}", "Neve Rossa · pacchetto " + L, f"{L} · ATTO {n}", "Si apre DOPO aver letto a tutti il telefono" if n == 3 else f"Si apre quando si apre la busta comune dell'Atto {n}",
                           "Solo per chi ha pescato il personaggio del pacchetto " + L, f"<h2>Atto {n}: parte privata</h2>" + md(C.PRIV[f"atto{n}"][c])))
     parts.append(duo(pezzi))
     nomi = {"O1": "ciabatta", "O2": "latta", "O3": "chiavi", "O4": "vaschetta"}
@@ -285,16 +285,27 @@ def render(doc_html, pdf):
         f.write(doc_html)
     stampa_pdf(CARTA_HTML, pdf)
 
+def testi(pdf):
+    """Testo di ogni pagina, con pymupdf o con pypdfium2 (quello che c'e')."""
+    try:
+        import pymupdf
+        with pymupdf.open(pdf) as d:
+            return [p.get_text() for p in d]
+    except ImportError:
+        import pypdfium2
+        d = pypdfium2.PdfDocument(pdf)
+        try:
+            return [p.get_textpage().get_text_range() for p in d]
+        finally:
+            d.close()
+
 def page_index(pdf):
-    import pymupdf
-    d = pymupdf.open(pdf)
     starts = {}
-    for i in range(len(d)):
-        for m in re.finditer(r"PKTID-(\S+?)-END", d[i].get_text()):
+    pagine = testi(pdf)
+    for i, t in enumerate(pagine):
+        for m in re.finditer(r"PKTID-(\S+?)-END", t):
             starts[m.group(1)] = i
-    n = len(d)
-    d.close()
-    return starts, n
+    return starts, len(pagine)
 
 def lengths(starts, total):
     items = sorted(starts.items(), key=lambda kv: kv[1])
@@ -328,10 +339,8 @@ def controlla(doc_html):
     return H.unescape(m.group(1)) if m else "controllo non eseguito"
 
 def zone(pdf):
-    import pymupdf
     st, tot = page_index(pdf)
-    with pymupdf.open(pdf) as d:
-        bianche = sum("retro lasciato bianco" in p.get_text() for p in d)
+    bianche = sum("retro lasciato bianco" in t for t in testi(pdf))
     primo_mezzo = min(v for k, v in st.items() if re.fullmatch(r"P[A-F]-atto\d", k))
     z = {"libere": st["SCHEDE"] + 2, "interi": primo_mezzo, "tot": tot, "bianche": bianche}
     return z, st
