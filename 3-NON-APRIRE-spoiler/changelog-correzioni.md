@@ -232,4 +232,4 @@ Riferimento: `simulazione-5/analisi.md`. Colpevole, movente e catena dei fatti n
 - Restano la simmetria tra i personaggi, le foto troppo pulite e le scritture da carattere tipografico.
 
 ## Non verificato
-- La versione 7 non è stata provata con una partita. Controllati: app, stampe, testi tagliati, coerenza dei fogli cambiati.
+- La versione 7 è stata provata il 19 dicembre 2026: vedi `simulazione-6/analisi.md`. Il dubbio non arriva al dolce, per colpa degli orari. Le correzioni proposte lì non sono ancora applicate.

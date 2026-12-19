@@ -58,4 +58,4 @@ I sei giocatori sono lo stesso modello di intelligenza artificiale con caratteri
 
 ## Dopo questa serata
 
-Le correzioni sono state applicate: è la versione 7. Nessuno l'ha ancora provata con una partita, quindi i voti qui sopra valgono per la versione 6. I dettagli, con spoiler completi, sono in `3-NON-APRIRE-spoiler/`.
+Le correzioni sono state applicate: è la versione 7. I voti qui sopra valgono per la versione 6; la 7 è stata provata nella sesta serata, vedi `recensione-simulazione-6.md`. I dettagli, con spoiler completi, sono in `3-NON-APRIRE-spoiler/`.
