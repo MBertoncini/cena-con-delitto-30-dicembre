@@ -197,4 +197,39 @@ Riferimento: `simulazione-4/analisi.md`. Colpevole e movente non cambiano.
 - Restano la simmetria tra i personaggi, le foto di ferro e camera, i grassetti nei fogli privati e le scritture da carattere tipografico.
 
 ## Non verificato
-- La versione 6 non è stata provata con una partita.
+- La versione 6 è stata provata il 19 dicembre 2026: vedi `simulazione-5/analisi.md`. Il dubbio non arriva al dolce. Le correzioni sono nella versione 7.
+
+
+# Versione 7, dopo la quinta simulazione (SPOILER)
+
+Riferimento: `simulazione-5/analisi.md`. Colpevole, movente e catena dei fatti non cambiano.
+
+## Il dubbio fino al dolce
+- **Alex non ha più l'alibi della corsa.** Il foglio di Alex diceva di aver sentito correre alle 18:55, come Vale: bastava confrontarsi per scagionare Alex. Ora la sente solo Vale. Sasha può farlo notare.
+- **Il biglietto del frigo non ha più il sole.** Restano penna verde e scrittura. Sasha può negare di averlo scritto.
+- **La tazza di Respira** passa da Gabri (Atto 2) a Vale (Atto 3), che nel finale aveva poco da dire.
+- **La lettera di Alex** si legge solo nell'Atto 3. Nell'Atto 2 il testo non c'è.
+- **Atto 3**: telefono, racconti, video di Gabri per ultimo, poi la perquisizione. Così i fogli trovati confermano e non anticipano.
+
+## Errori
+- Sasha diceva «Mi sembra Ludo» sulle dodici parole, ma la lettera di Ludo lo smentisce.
+- Il sole sulla busta verde nella foto del telefono aveva sedici raggi, quello del foglio bruciato otto: ora sono uguali.
+- Perché Fede non sente le voci in cantina (bagno, acqua aperta) né il coperchio (testa tra le giacche): scritto.
+- Perché nessuno nota la puzza di carta bruciata: ciabatta e palo santo.
+- Coperta su Ludo: frase chiarita. Scontrino: scritto da dove viene.
+- «La stufa vera non si apre» tolto dall'Atto 3, dove sembrava un indizio. È nelle Regole, valido sempre.
+
+## Regole e punti
+- «Fumo negli occhi»: +1 per ogni indicazione altrui nel verbale che non cade su Sasha. Con la regola vecchia la missione dava quasi sempre zero.
+- Niente spareggio: a pari punti si vince insieme.
+- Segreti di Alex e di Fede: scritto nella Rivelazione che cosa basta per i due punti.
+- Scheda di voto: una riga per ogni prova. Il retro rimanda al foglio del Prologo. Scadenza delle firme detta anche da Alex.
+
+## Tagli
+- «Come ci si arrivava» si può saltare. «Dopo» si legge alla fine, dopo i punti.
+
+## Non corretto
+- Restano la simmetria tra i personaggi, le foto troppo pulite e le scritture da carattere tipografico.
+
+## Non verificato
+- La versione 7 non è stata provata con una partita. Controllati: app, stampe, testi tagliati, coerenza dei fogli cambiati.

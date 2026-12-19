@@ -94,8 +94,8 @@ Gli oggetti veri non sono nel PDF: cosa farne è spiegato nella sezione 3.
 | 20:05 | Aperitivo, Prologo | Busta del Prologo, lettura, parti private, presentazioni, un giro di domande (una a testa, ognuno a una persona diversa), verbale. |
 | 20:45 | Primo, Atto 1 | Busta, lettura, parti private. Prima del secondo: perquisizione e verbale. |
 | 21:35 | Secondo, Atto 2 | Come sopra. Mentre si sparecchia si nascondono gli ultimi due fogli. |
-| 22:20 | Dolce, Atto 3 | Busta, lettura, telefono. Solo dopo il telefono le parti private. Poi perquisizione breve (4 minuti). Niente verbale: si passa alle arringhe. |
-| 23:05 | Arringhe e voto | Fino a un minuto a testa: chi accusi e perché, senza ripetere le prove già dette. Poi le schede nella ciotola. |
+| 22:20 | Dolce, Atto 3 | Busta, lettura, telefono. Solo dopo il telefono le parti private. Poi ognuno racconta quello che deve, e alla fine la perquisizione breve (4 minuti). Niente verbale: si passa alle arringhe. |
+| 23:05 | Arringhe e voto | Fino a un minuto a testa: chi accusi e perché, senza ripetere le prove già dette. Poi le schede nella ciotola. Per il retro serve il foglio privato del Prologo: tenetelo da parte. |
 | 23:25 | Rivelazione | Prima si leggono i nomi sulle schede e si contano i voti, poi busta finale, soluzione, conteggio dei punti. Fine verso le 23:50. |
 
 Gli orari li decide la cena. Perquisizioni e verbale stanno bene nei tempi morti, mentre si prepara la portata successiva. Gli orari della storia non coincidono con quelli veri.
@@ -112,7 +112,7 @@ Gli orari li decide la cena. Perquisizioni e verbale stanno bene nei tempi morti
 - Il proprio segreto si può confessare quando si vuole: costa solo i punti di quella missione.
 - Fiuto: +1 per l'Atto 1 e +1 per l'Atto 2 a chi nel verbale aveva indicato la persona colpevole.
 - Segreto di un altro scritto giusto: +2. Giusto a metà: +1. Nei casi dubbi decide il tavolo.
-- Spareggio: sulla scheda ognuno scrive quanto farà la somma dei punti di tutti e sei. A parità vince chi ci è andato più vicino.
+- A pari punti si vince insieme.
 - La stessa domanda non si fa due volte alla stessa persona nello stesso capitolo.
 
 ## 8. La casa

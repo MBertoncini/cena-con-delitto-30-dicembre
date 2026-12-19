@@ -63,4 +63,4 @@ I sei giocatori sono lo stesso modello di intelligenza artificiale con caratteri
 I dettagli sono in `3-NON-APRIRE-spoiler/simulazione-4/`, con spoiler completi. 
 
 ## Dopo questa serata
-Le correzioni sono state applicate: il dubbio è costruito per arrivare fino al dolce, il passaggio non spiegato ora è spiegato, le battute suggerite che facevano danni sono cambiate. Via il secondo nome e il verbale dell'Atto 3. Nuovo spareggio, e la missione senza speranza ora conviene anche a chi aiuta. I voti in alto si riferiscono alla versione precedente: quella attuale non è ancora stata provata con una partita.
+Le correzioni sono state applicate: il dubbio è costruito per arrivare fino al dolce, il passaggio non spiegato ora è spiegato, le battute suggerite che facevano danni sono cambiate. Via il secondo nome e il verbale dell'Atto 3. Nuovo spareggio, e la missione senza speranza ora conviene anche a chi aiuta. I voti in alto si riferiscono alla versione precedente: la versione corretta è stata provata nella quinta serata, vedi `recensione-simulazione-5.md`.

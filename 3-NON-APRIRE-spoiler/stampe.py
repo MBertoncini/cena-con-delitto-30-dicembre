@@ -233,8 +233,8 @@ def _pages_documenti():
     out = []
     # D1 biglietto frigo
     out.append(doc_page("D1", "Si apre dall'ATTO 1", "Non aprire prima dell'Atto 1. Se lo trovi prima, rimettilo dov'era.", f"""
-<div class="fridge"><img src="immagini/frigo.jpg"><div class="pt"><div>{mano("Il latte d'avena nel frigo è MIO.<br>Non è una richiesta,<br>è un'informazione.<br>Grazie. " + SUN, 11)}</div></div></div>
-<p class="note" style="text-align:center;margin-top:5mm">Biglietto trovato in cucina. Scritto a penna, inchiostro verde. Niente firma: al suo posto, un piccolo sole disegnato.</p>"""))
+<div class="fridge"><img src="immagini/frigo.jpg"><div class="pt"><div>{mano("Il latte d'avena nel frigo è MIO.<br>Non è una richiesta,<br>è un'informazione.<br>Grazie.", 11)}</div></div></div>
+<p class="note" style="text-align:center;margin-top:5mm">Biglietto trovato in cucina. Scritto a penna, inchiostro verde. Niente firma.</p>"""))
     # D2 scontrino
     righe = [("TORTA DELLA NONNA SURG. 900G", "4,99")] * 4 + [("ZUCCHERO A VELO 250G", "0,79")] * 3 + [("PINOLI \"SCELTA PREMIUM\" 100G", "3,49")]
     r = "".join(f'<div class="r"><span>{e(a)}</span><span>{b}</span></div>' for a, b in righe)
@@ -245,7 +245,7 @@ def _pages_documenti():
 <div class="r"><b>TOTALE EURO</b><b>25,82</b></div><div class="r"><span>CONTANTI</span><span>30,00</span></div><div class="r"><span>RESTO</span><span>4,18</span></div><hr>
 <div class="c">CARTA FEDELTÀ: BONETTI V.<br>Punti 2026: 18.420<br>Livello: CLIENTE PLATINO ★<br>Grazie per la fedeltà!<br>«Il vero lusso è risparmiare»</div></div>
 <div style="width:60mm"><div class="scribble">trovato nel cestino sul retro di Dolce Vale<br>puntata: «Dolce Vita?»<br>L.</div>
-<p class="note">Scontrino trovato in cucina. Sul retro, una scritta a penna blu.</p></div></div>"""))
+<p class="note">Scontrino trovato in cucina, infilato da Ludo in un libro di ricette. Sul retro, una scritta a penna blu.</p></div></div>"""))
     # D3 lettere (Dani, Vale)
     out.append(doc_page("D3", "Si apre dall'ATTO 2", "Sta dentro la scatola di latta. Si apre quando la scatola viene trovata.", """
 <div class="capsule-h">Capsula del tempo · Banda della Baita · 30/12/2016</div>
@@ -296,9 +296,9 @@ chiusura: salutare mamma, ringraziare lo sponsor (materassi)</div>
 def ballots_html():
     b = ""
     for i in range(6):
-        b += """<div class="ballot"><b>SCHEDA DI VOTO</b> <span class="small">(sul retro le risposte delle missioni)</span><div class="small">Il mio personaggio:</div><div class="ln"></div>
+        b += """<div class="ballot"><b>SCHEDA DI VOTO</b> <span class="small">(retro: risposte delle missioni, foglio del Prologo)</span><div class="small">Il mio personaggio: ______________________</div>
 <div class="small">Chi è colpevole (+3). Se sei tu: la persona che cerchi di far accusare.</div><div class="ln"></div><div class="small">Movente (+2):</div><div class="ln"></div>
-<div class="small">Tre prove (+1 l'una): oggetti, orari, testimoni.</div><div class="ln"></div><div class="ln"></div><div class="small">Spareggio, somma dei sei totali (30-90): __________</div></div>"""
+<div class="small">Tre prove (+1 l'una):</div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div>"""
     return b
 
 def verbale_tabellone_page(titolo):
@@ -319,7 +319,7 @@ def verbale_tabellone_page(titolo):
 <li><b>Missioni</b>: ognuno legge le proprie e dichiara quali ha completato; si applica il criterio scritto nella missione.</li>
 <li><b>Reperti presi dal tavolo</b>: valgono solo se nessuno ha detto subito «ti ho visto». Durante perquisizioni e voto i reperti stanno nella ciotola e non si toccano.</li>
 <li><b>Segreti</b>: scritto giusto +2, giusto a metà +1. Nei casi dubbi decide il tavolo.</li>
-<li><b>Spareggio</b>: si sommano i punti di tutti e sei. A parità vince chi sulla scheda ha scritto il numero più vicino.</li>
+<li>A pari punti si vince insieme.</li>
 </ul>
 </div></section>"""
 
