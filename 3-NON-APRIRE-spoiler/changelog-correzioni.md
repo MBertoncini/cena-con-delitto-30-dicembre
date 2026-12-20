@@ -232,4 +232,40 @@ Riferimento: `simulazione-5/analisi.md`. Colpevole, movente e catena dei fatti n
 - Restano la simmetria tra i personaggi, le foto troppo pulite e le scritture da carattere tipografico.
 
 ## Non verificato
-- La versione 7 è stata provata il 19 dicembre 2026: vedi `simulazione-6/analisi.md`. Il dubbio non arriva al dolce, per colpa degli orari. Le correzioni proposte lì non sono ancora applicate.
+- La versione 7 è stata provata il 19 dicembre 2026: vedi `simulazione-6/analisi.md`. Il dubbio non arriva al dolce, per colpa degli orari. Le correzioni sono nella versione 8.
+
+
+# Versione 8: correzioni dopo la sesta simulazione (SPOILER)
+
+Riferimento: `simulazione-6/analisi.md`.
+
+## Gli orari non escludono più Alex
+- Alex lascia la camera di Ludo alle 18:47, non alle 18:49: tredici minuti senza testimoni, e il tempo di scendere prima che Fede arrivi nell'ingresso.
+- L'appuntamento in cantina non ha più un'ora nei testi comuni (notifiche, Fatti accertati, nota vocale, scaletta D5). L'ora resta nel foglio di Sasha e nella Rivelazione.
+- Il foglietto «OGGI» non ha più la riga «18:45 cantina», che da sola escludeva chi aveva già una riga.
+- Vale deve dire nell'Atto 1 che Alex non era con Vale, e nell'Atto 2 della lettera in tasca. Nell'Atto 3 non ha più un DEVI.
+
+## Le lettere
+- Nella cartellina Alex e Vale vedono «delle lettere», senza contarle. Che mancasse solo quella di Sasha lo dice D5, nell'Atto 3.
+- La lettera di Alex ha un angolo strappato, rimasto sotto la molletta della cartellina. Insieme a quello nella mano di Ludo fa di Alex il sospetto principale fino al video. Lo scagionano il video e poi D5.
+- Tolto «la sto rubando a Sasha».
+
+## Il sole
+- Tolto dalla busta verde nella foto delle 9:14. Resta su D6 e sulla tazza, che Vale racconta quando si trova D6.
+
+## Errori
+- Cuffiette e passi: «la musica era bassa».
+- Ferro: l'Atto 1 dice che, quando Ludo registrava, il ferro finiva giù. Niente più premeditazione.
+- Referto: si capisce perché il corpo è stato spostato. Poco sangue.
+- Il telefono di Ludo resta sotto il corpo: da lì Sasha fa tutto al buio.
+- Domanda di Fede ad Alex resa comprensibile a chi non sa cosa sia Baitly.
+
+## Voto
+- Chi è colpevole confessa solo quando le schede sono nella ciotola.
+- Tra le prove valide, i soldi per lo studio al posto dell'appuntamento delle 18:45.
+
+## App e carta
+- Aiuto per il PIN in fondo alla pagina, capovolto.
+
+## Provata
+- La versione 8 è stata provata il 20 dicembre 2026: vedi `simulazione-7/analisi.md`. Controllati anche app (0 errori), stampe e testi tagliati. Le nuove correzioni proposte lì non sono applicate.

@@ -272,12 +272,12 @@ def _pages_documenti():
 3) DANI: porchetta-gate<br>
 4) FEDE: bolletta di febbraio?!<br>
 5) GABRI: la canzone<br>
-6) FINALE: la busta verde e il FONDO.<br>&nbsp;&nbsp;&nbsp;ultima possibilità alle 18:45, se no in diretta<br>
+6) FINALE: la busta verde e il FONDO.<br>&nbsp;&nbsp;&nbsp;ultima possibilità in cantina, se no in diretta<br>
 da leggere in onda: le lettere di Alex e di Gabri. Le altre restano giù<br>
 chiusura: salutare mamma, ringraziare lo sponsor (materassi)</div>
 <div class="letter lt-gabri"><div class="who">lettera · Gabri</div>30.12.2016 ♡ La cosa che non ho mai detto a nessuno: stasera Ludo ha suonato una canzone sua, «Neve a dicembre», ed è la cosa più bella che abbia mai sentito. Mentre tutti cantavano l'ho ricopiata sul diario, parola per parola.<br><i>«Neve a dicembre, cadi piano, / che domani non c'è, / tieni il tempo nella mano / come un fiocco su di te»</i><br>Un giorno la canterò io, su un palco vero, e Ludo non se lo ricorderà nemmeno. Scusa Ludo. Pentimento: zero. ♡ Gabri</div>
 </div>
-<p class="note">Cartellina trovata nella camera di Ludo: dentro, un foglio di quaderno scritto da Ludo e una sola lettera del 2016, nella sua busta bianca.</p>"""))
+<p class="note">Cartellina trovata nella camera di Ludo: dentro, un foglio di quaderno scritto da Ludo e una sola lettera del 2016. Sotto la molletta è rimasto l'angolo strappato di un'altra lettera: sopra c'è scritto «30/12/», in verde.</p>"""))
     # D6 frammento bruciato: il testo continua sotto la bruciatura, che lo taglia davvero
     righe = ["La cosa che non ho mai detto a nessuno. Mentre Ludo dettava",
              "ridendo e tutti ballavano, le dodici parole le scrivevo io,",

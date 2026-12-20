@@ -4,14 +4,14 @@ Parte sempre dagli originali del commit 74975ef, quindi si puo' rilanciare. Serv
 import io, os, subprocess, sys
 import numpy as np
 from scipy.ndimage import gaussian_filter
-from PIL import Image, ImageDraw
+from PIL import Image
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 FOTO = ["scale", "nicchia", "camera", "telefono", "ciabatta", "latta", "chiavi", "vaschetta"]
 rnd = np.random.default_rng(1230)
 
-def sole(im):
-    """Busta verde: al posto del sole della foto, lo stesso sole a otto raggi di stampe.SUN."""
+def togli_sole(im):
+    """Busta verde: toglie il sole dalla foto (dalla versione 8 il sole si vede solo su D6)."""
     x0, y0, x1, y1 = 914, 415, 994, 493                           # riquadro del sole nella foto gia' tagliata
     a = np.asarray(im).astype(float)
     pezzo = a[y0:y1, x0:x1]
@@ -24,23 +24,13 @@ def sole(im):
         res = pezzo[..., c] - (k[0] + k[1] * u + k[2] * v)
         pezzo[..., c] = k[0] + k[1] * u + k[2] * v + rnd.standard_normal((h, w)) * max(res[bordo].std() * .8, 1)
     a[y0:y1, x0:x1] = pezzo
-    im = Image.fromarray(np.clip(a, 0, 255).astype("uint8"))
-    z = 4                                                         # tratto morbido: si disegna in grande e si riduce
-    m = Image.new("L", (im.width * z, im.height * z), 0); d = ImageDraw.Draw(m)
-    cx, cy, r = 954 * z, 454 * z, 12 * z
-    d.ellipse([cx - r, cy - r * .9, cx + r, cy + r * .9], outline=215, width=int(2.4 * z))
-    for n in range(8):
-        t = n * np.pi / 4; s, c = np.sin(t), np.cos(t)
-        d.line([cx + c * r * 1.6, cy + s * r * 1.45, cx + c * r * 2.45, cy + s * r * 2.2], fill=215, width=int(2.4 * z))
-    m = m.resize(im.size, Image.LANCZOS)
-    im.paste(Image.new("RGB", im.size, (24, 46, 34)), (0, 0), m)
-    return im
+    return Image.fromarray(np.clip(a, 0, 255).astype("uint8"))
 
 for nome in FOTO:
     dati = subprocess.run(["git", "show", f"74975ef:./immagini/{nome}.jpg"], cwd=QUI, capture_output=True, check=True).stdout
     im = Image.open(io.BytesIO(dati)).convert("RGB")
     if nome == "telefono":          # si taglia via il coperchio con le cerniere: nella storia il coperchio e' staccato
-        im = sole(im.crop((0, 148, im.width, im.height - 20)))
+        im = togli_sole(im.crop((0, 148, im.width, im.height - 20)))
     a = np.asarray(im).astype(float)
     h, w, _ = a.shape
     y, x = np.mgrid[0:h, 0:w]

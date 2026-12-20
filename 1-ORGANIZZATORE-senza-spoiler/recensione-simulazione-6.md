@@ -50,4 +50,4 @@ La stessa storia no, perché ormai la sanno. Un altro caso così sì. Lo consigl
 
 I sei giocatori sono lo stesso modello di intelligenza artificiale con caratteri diversi, e una sola partita per versione è poco. Mezzo voto in più o in meno può essere caso. Che il dubbio finisca presto invece no: è successo in cinque serate su sei e il motivo è stato trovato nei testi.
 
-I testi del gioco non sono stati cambiati dopo questa prova. Le correzioni proposte sono in `3-NON-APRIRE-spoiler/simulazione-6/analisi.md`, con spoiler completi.
+Le correzioni sono state applicate: è la versione 8, provata nella settima serata (`recensione-simulazione-7.md`). I dettagli sono in `3-NON-APRIRE-spoiler/simulazione-6/analisi.md`, con spoiler completi.
